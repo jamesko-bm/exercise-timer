@@ -2561,6 +2561,1290 @@
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/close-grip-bench-press.blend"
       },
       "renderedAt": "2026-12-28T13:54:57.507Z"
+    },
+    {
+      "id": "pec-deck-fly",
+      "nameKo": "팩덱 플라이",
+      "nameEn": "Pec Deck Fly",
+      "category": "chest",
+      "equipmentId": "pec-deck",
+      "equipmentNameKo": "팩덱 머신",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "등을 붙이고 앉아 팔꿈치를 굽힌 채 패드를 가슴 앞으로 모았다가 천천히 벌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "pec-deck-fly/loop.mp4",
+        "posterPath": "pec-deck-fly/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 120106,
+        "checksum": "4aa45a41dfbc2e36138765fdf67390ffda81d811ecf8a7cdd568959313c0af80",
+        "posterChecksum": "47b3564d2b1585d4c153254fe9744e21e5ed9a3d0906697f8a64755c107ff73b",
+        "assetVersion": "4aa45a41dfbc",
+        "views": [
+          {
+            "path": "pec-deck-fly/view-1.mp4",
+            "checksum": "e40f7c524f6d8a28abcba0a0d4cffd8ce49deca4d4cc9c1d3177693313392abf",
+            "bytes": 52292
+          },
+          {
+            "path": "pec-deck-fly/view-2.mp4",
+            "checksum": "4ff32b0b199dd367df513338713ea6426f392fba6f6b6af0e0fe830350150866",
+            "bytes": 46561
+          },
+          {
+            "path": "pec-deck-fly/view-3.mp4",
+            "checksum": "cda40965a5bfa581e17e0d697c8d4a0448868de3e9ee8629f4e8dc04ece694d6",
+            "bytes": 41912
+          },
+          {
+            "path": "pec-deck-fly/view-4.mp4",
+            "checksum": "317007d86da2c214dc4a41983d71203b83ea5b319e26a78ac700aedf750e9b5c",
+            "bytes": 45340
+          },
+          {
+            "path": "pec-deck-fly/view-5.mp4",
+            "checksum": "aad9989d13c572637b5d5f4f6607bb65eec9f42a91f88f8fec49554d0da0b4d2",
+            "bytes": 50897
+          },
+          {
+            "path": "pec-deck-fly/view-6.mp4",
+            "checksum": "6c403ca9e052b01f1a7c97c15a3690bec71ecb8705ac43e355e40e8e596f19e4",
+            "bytes": 62036
+          },
+          {
+            "path": "pec-deck-fly/view-7.mp4",
+            "checksum": "ddae2048c7fed820905a3fc2e60b851b8b0781f2c5545a5aaa479776dd86a315",
+            "bytes": 58728
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pec-deck-fly.blend"
+      },
+      "renderedAt": "2026-12-28T14:20:54.850Z"
+    },
+    {
+      "id": "cable-fly",
+      "nameKo": "케이블 플라이",
+      "nameEn": "Cable Fly",
+      "category": "chest",
+      "equipmentId": "cable",
+      "equipmentNameKo": "케이블 머신",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "양쪽 손잡이를 잡고 팔꿈치를 살짝 굽힌 채 큰 원을 그리며 가슴 앞에서 모읍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "cable-fly/loop.mp4",
+        "posterPath": "cable-fly/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 100969,
+        "checksum": "a2a535f9f49a04c57d908f56abd29b69716e7de332cb54c71b82de011fb0fd9d",
+        "posterChecksum": "bfe5407d8be6c0dd2c76cd1c72c282ede1d908bb2afddd21797b687f4325f0ff",
+        "assetVersion": "a2a535f9f49a",
+        "views": [
+          {
+            "path": "cable-fly/view-1.mp4",
+            "checksum": "a916f15ba98a121e178442d344a8f0b729592adc62437733a3784aa3bcb0c78a",
+            "bytes": 44980
+          },
+          {
+            "path": "cable-fly/view-2.mp4",
+            "checksum": "fcd8557fbf00c2d5afea2e3a90b097bf54caef84672c9207838bdb82ea969545",
+            "bytes": 31187
+          },
+          {
+            "path": "cable-fly/view-3.mp4",
+            "checksum": "6cdf7b851dd87c575ef4ac6950aa25a82f0fe8da552cff224b7d077fd42973c0",
+            "bytes": 37100
+          },
+          {
+            "path": "cable-fly/view-4.mp4",
+            "checksum": "1a95c9ea603ce112eb07a0ef9b95d4921cce7c50745a49a28221c55923500365",
+            "bytes": 37575
+          },
+          {
+            "path": "cable-fly/view-5.mp4",
+            "checksum": "1f51f778ebd19363c1929640157201b6dd0bf149f6a20e17f1ee11c63341c230",
+            "bytes": 33023
+          },
+          {
+            "path": "cable-fly/view-6.mp4",
+            "checksum": "9e4382e3d8152ac1e35e24f6bac37dcaba81f7987e166e91c6d79482f6e0571e",
+            "bytes": 42042
+          },
+          {
+            "path": "cable-fly/view-7.mp4",
+            "checksum": "2e1f76e8344d54570db9fec2615d88cf39e742e5eba67ffe54aed5dd3a080456",
+            "bytes": 53481
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-fly.blend"
+      },
+      "renderedAt": "2026-12-28T14:41:46.431Z"
+    },
+    {
+      "id": "push-up",
+      "nameKo": "푸시업",
+      "nameEn": "Push-up",
+      "category": "chest",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "anterior_deltoid"
+      ],
+      "descriptionKo": "머리부터 발끝까지 곧게 유지하고 가슴이 바닥에 가까워질 때까지 내려갔다가 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "push-up/loop.mp4",
+        "posterPath": "push-up/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 153142,
+        "checksum": "6bc1876a9c5361f46000b9f66d1bd58c5081d3a19cd99345aef0783c7d57b86d",
+        "posterChecksum": "a6079c50b460d9a960d0365dc82f660a82995b0564f4b0585bdc9e31d16156ac",
+        "assetVersion": "6bc1876a9c53",
+        "views": [
+          {
+            "path": "push-up/view-1.mp4",
+            "checksum": "58605094f245150986873888b69f332f976e22be5a8cddefd8c934b055afafce",
+            "bytes": 70644
+          },
+          {
+            "path": "push-up/view-2.mp4",
+            "checksum": "34e10d69ce6c70f7edaee46c1c303b4f2e2a21047b7c9ad867815895cfbc13e5",
+            "bytes": 62142
+          },
+          {
+            "path": "push-up/view-3.mp4",
+            "checksum": "5a1172dbac3b53d25a68e2fae6c4766974a1258d027e0586fc441fa51715b3c8",
+            "bytes": 58854
+          },
+          {
+            "path": "push-up/view-4.mp4",
+            "checksum": "66e8d90c4209667d62de43f8a3b2279440aa43065055fbdb35771e51f9816ac3",
+            "bytes": 68288
+          },
+          {
+            "path": "push-up/view-5.mp4",
+            "checksum": "6bab9d48cd87e48af8a2f8142c8710e60092ad8284e634220b09684f2c060cb1",
+            "bytes": 78293
+          },
+          {
+            "path": "push-up/view-6.mp4",
+            "checksum": "2b7477de4464ca685ab1f113c3f6d9bf368ac57346f15894570d012746bad9a5",
+            "bytes": 74107
+          },
+          {
+            "path": "push-up/view-7.mp4",
+            "checksum": "3f7f4ff7bc409e72d613ba95b0b1fa1c4ab2861986df235339f0b91a0a3abcbf",
+            "bytes": 70430
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/push-up.blend"
+      },
+      "renderedAt": "2026-12-28T15:02:38.964Z"
+    },
+    {
+      "id": "incline-push-up",
+      "nameKo": "인클라인 푸시업",
+      "nameEn": "Incline Push-up",
+      "category": "chest",
+      "equipmentId": "bench",
+      "equipmentNameKo": "벤치",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "anterior_deltoid"
+      ],
+      "descriptionKo": "벤치를 짚고 몸을 곧게 유지한 채 가슴을 벤치 쪽으로 낮췄다가 밀어냅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "incline-push-up/loop.mp4",
+        "posterPath": "incline-push-up/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 132609,
+        "checksum": "b202bf421aea46f853ce4bd462e2b520e87a77400dcf0271bc7918e859041925",
+        "posterChecksum": "1c2bcc1e480b9167bc9c908374934fd9e8aed4cea60db4543e6f81a6ffc12f33",
+        "assetVersion": "b202bf421aea",
+        "views": [
+          {
+            "path": "incline-push-up/view-1.mp4",
+            "checksum": "da4d9382a37087c3ebfa1f9080052d2b34e592df122cc8bb4084f566c550d814",
+            "bytes": 65366
+          },
+          {
+            "path": "incline-push-up/view-2.mp4",
+            "checksum": "1a1cc71c04be34f36f6e51b91803bd4f47c5855d31004b8a782f2eb2e05c55c3",
+            "bytes": 63859
+          },
+          {
+            "path": "incline-push-up/view-3.mp4",
+            "checksum": "3d4f9116b3b30e5a884c030b2b3120da842cc26e08475fa6be4585ac0083958b",
+            "bytes": 59410
+          },
+          {
+            "path": "incline-push-up/view-4.mp4",
+            "checksum": "33ce38e4e3c98a444a35237d1bb99659348f8ac15c556e58fc92fdaba44385a1",
+            "bytes": 66441
+          },
+          {
+            "path": "incline-push-up/view-5.mp4",
+            "checksum": "91e3f68775ee9a652a667c78b7d82e2e86753b575c5c4973abe976e396dab2c6",
+            "bytes": 69366
+          },
+          {
+            "path": "incline-push-up/view-6.mp4",
+            "checksum": "fd2a3af1528fe4a30dfe68bb86ae30eda3fc2516f4aa1a58946ff552ceee711d",
+            "bytes": 66753
+          },
+          {
+            "path": "incline-push-up/view-7.mp4",
+            "checksum": "3aba665f5066336e17c1ddc58e574faf60b0c2d6fa16dacb46f2400116fac433",
+            "bytes": 64598
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-push-up.blend"
+      },
+      "renderedAt": "2026-12-28T15:25:25.734Z"
+    },
+    {
+      "id": "pike-push-up",
+      "nameKo": "파이크 푸시업",
+      "nameEn": "Pike Push-up",
+      "category": "shoulders",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "anterior_deltoid"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "descriptionKo": "엉덩이를 높이 들고 머리를 손 쪽으로 낮췄다가 어깨 힘으로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "pike-push-up/loop.mp4",
+        "posterPath": "pike-push-up/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 130182,
+        "checksum": "d6dbc2382d294b7ed4bba79518601c3f9432c1c4bfb467249eefed7c7926836e",
+        "posterChecksum": "21ff37deb5b0d0c7db6134238b2ca01b98b76d9e0b84b5a09f9d704ece7f926c",
+        "assetVersion": "d6dbc2382d29",
+        "views": [
+          {
+            "path": "pike-push-up/view-1.mp4",
+            "checksum": "8e0278b3ba0cdf301f299cbba01d0cabcd2c53bf49d8c9ef33b8fb5c30d432bd",
+            "bytes": 62034
+          },
+          {
+            "path": "pike-push-up/view-2.mp4",
+            "checksum": "7d8874f12ce030276e168afdf221d3b7d722ba19b2437913d3e9e610143075d6",
+            "bytes": 57824
+          },
+          {
+            "path": "pike-push-up/view-3.mp4",
+            "checksum": "525a6c56eda43df9e2d3912f7ad34bab8f75ec5b4a20c82774ad81a8fd4b61a7",
+            "bytes": 55803
+          },
+          {
+            "path": "pike-push-up/view-4.mp4",
+            "checksum": "f16245ec9017711308fb1c4a92d35db898be89d96d8fecd3d80f6ecf2d251364",
+            "bytes": 63094
+          },
+          {
+            "path": "pike-push-up/view-5.mp4",
+            "checksum": "bb2c673f891ef70046b8080878fbb6ffd8ad63a81e0164c7c6b366c31c92c418",
+            "bytes": 65873
+          },
+          {
+            "path": "pike-push-up/view-6.mp4",
+            "checksum": "2a8b6a768bf6f1864d708daf3da8fa736e1feae7bcedb5f84b5558ee9a682083",
+            "bytes": 69488
+          },
+          {
+            "path": "pike-push-up/view-7.mp4",
+            "checksum": "e678fa313a914323933a67f086fba0054aec277020ccb9f0f23ae3d8b0b45791",
+            "bytes": 67641
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pike-push-up.blend"
+      },
+      "renderedAt": "2026-12-28T15:48:09.400Z"
+    },
+    {
+      "id": "lateral-raise",
+      "nameKo": "레터럴 레이즈",
+      "nameEn": "Lateral Raise",
+      "category": "shoulders",
+      "equipmentId": "dumbbell",
+      "equipmentNameKo": "덤벨",
+      "primaryMuscles": [
+        "anterior_deltoid"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "덤벨을 잡고 팔을 옆으로 어깨높이까지 들었다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "lateral-raise/loop.mp4",
+        "posterPath": "lateral-raise/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 90410,
+        "checksum": "c17d776294fae2a9a91355475215dcd4e46d61c3021d922317255e42ea9e9b27",
+        "posterChecksum": "c6037cece483601dfb665d957b2c1bf29461397aef3f6f86dc045b977a662415",
+        "assetVersion": "c17d776294fa",
+        "views": [
+          {
+            "path": "lateral-raise/view-1.mp4",
+            "checksum": "1a6ad862ec1bfe08ca1efd5e38d4931c19d6e36263150469f2d90453d64a7738",
+            "bytes": 41088
+          },
+          {
+            "path": "lateral-raise/view-2.mp4",
+            "checksum": "07ec55ce0d0f5b853f690b70337097182b59002f04bb6e2f4af14617414c05a1",
+            "bytes": 37829
+          },
+          {
+            "path": "lateral-raise/view-3.mp4",
+            "checksum": "71fac41a022fbf7d0a5be5dc2540bc3ca7022161abcd4a2a67f05efbc8f6cf8c",
+            "bytes": 42487
+          },
+          {
+            "path": "lateral-raise/view-4.mp4",
+            "checksum": "535b6257de26bd9e763570cf36a341d459c416574609ccd892773b65005cd0aa",
+            "bytes": 41997
+          },
+          {
+            "path": "lateral-raise/view-5.mp4",
+            "checksum": "9d044eb059c7bed94c9f601045fb48e8412f60a5d7baeadfccbced35772bd8c3",
+            "bytes": 38938
+          },
+          {
+            "path": "lateral-raise/view-6.mp4",
+            "checksum": "4104f5879538ef88a2659a709cff2a8c59d68c4d1a660b4ebfdc8a5a999fc96a",
+            "bytes": 39858
+          },
+          {
+            "path": "lateral-raise/view-7.mp4",
+            "checksum": "c4dd7861d60ee821172283b7a0d2d289de973c86e7b726639fc7fbb5b67bf718",
+            "bytes": 46521
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lateral-raise.blend"
+      },
+      "renderedAt": "2026-12-28T16:09:58.360Z"
+    },
+    {
+      "id": "barbell-shoulder-press",
+      "nameKo": "숄더 프레스(바벨)",
+      "nameEn": "Barbell Shoulder Press",
+      "category": "shoulders",
+      "equipmentId": "barbell",
+      "equipmentNameKo": "바벨",
+      "primaryMuscles": [
+        "anterior_deltoid"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "descriptionKo": "선 자세에서 바를 쇄골 앞에 두고 머리 위로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "barbell-shoulder-press/loop.mp4",
+        "posterPath": "barbell-shoulder-press/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 81975,
+        "checksum": "8d41c10d1ee4ba5d00dec77817e7b04ade2761e64c5554be166018db0b346941",
+        "posterChecksum": "26ae1478509d8513cdfb06a17f65e8f70a74577dc93b37fc8e2fdfe343d94c02",
+        "assetVersion": "8d41c10d1ee4",
+        "views": [
+          {
+            "path": "barbell-shoulder-press/view-1.mp4",
+            "checksum": "568d349dd0ba76d7ebe9d4d31778e53d7335c6a933716eb986fe34f5810ea8ca",
+            "bytes": 32423
+          },
+          {
+            "path": "barbell-shoulder-press/view-2.mp4",
+            "checksum": "46e9d9ff1581ee2c20c2a1060044f382176289304ae6ed4af194e70d0610d2cd",
+            "bytes": 43112
+          },
+          {
+            "path": "barbell-shoulder-press/view-3.mp4",
+            "checksum": "98afe236c1a3080a03e4cb5b1c585efffd4c047d0eabb37e5ea607902c2799f9",
+            "bytes": 41141
+          },
+          {
+            "path": "barbell-shoulder-press/view-4.mp4",
+            "checksum": "f03f716af9762776b0a689e340901510aa595f631955d0695fcc49e6ce4e6c96",
+            "bytes": 43708
+          },
+          {
+            "path": "barbell-shoulder-press/view-5.mp4",
+            "checksum": "aa94bd3a04ef270f240b4332a64f9ef10722db40388a21419905f08a53217794",
+            "bytes": 32475
+          },
+          {
+            "path": "barbell-shoulder-press/view-6.mp4",
+            "checksum": "8f3774c488337cf02ff34c3a97b3ac51e1fb96cff54610f21cbdcc8cc0e2693b",
+            "bytes": 45821
+          },
+          {
+            "path": "barbell-shoulder-press/view-7.mp4",
+            "checksum": "f0b1ee4768fd3bbe4dd094befa6fd3efb3d6bfe7d819ad6289e3e4abc67bf8ca",
+            "bytes": 44958
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-shoulder-press.blend"
+      },
+      "renderedAt": "2026-12-28T16:29:32.402Z"
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "nameKo": "숄더 프레스(덤벨)",
+      "nameEn": "Dumbbell Shoulder Press",
+      "category": "shoulders",
+      "equipmentId": "dumbbell",
+      "equipmentNameKo": "덤벨·벤치",
+      "primaryMuscles": [
+        "anterior_deltoid"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "descriptionKo": "앉아서 덤벨을 어깨 옆에 두고 머리 위로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "dumbbell-shoulder-press/loop.mp4",
+        "posterPath": "dumbbell-shoulder-press/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 90405,
+        "checksum": "bf0c635bf7f743e69654b7ffa7555840a271b89da245556844c2e923a41ff540",
+        "posterChecksum": "127f2631c19d8150852c8611d0cc14e4a26223083445a84acd3b36e4c9dcf2b8",
+        "assetVersion": "bf0c635bf7f7",
+        "views": [
+          {
+            "path": "dumbbell-shoulder-press/view-1.mp4",
+            "checksum": "a52342b127eee1b28e5342275867df2a2350cd55da7df9c07ccca49324a8c8f2",
+            "bytes": 33068
+          },
+          {
+            "path": "dumbbell-shoulder-press/view-2.mp4",
+            "checksum": "5878c1c3aabbf3f5ee45612757bc7f151ffbf5e2461c74f61a74fbed74629ec2",
+            "bytes": 37161
+          },
+          {
+            "path": "dumbbell-shoulder-press/view-3.mp4",
+            "checksum": "d568df8f14d121d8db7082e29b17f461bf4e85656814c616cf4fb634083dd134",
+            "bytes": 38185
+          },
+          {
+            "path": "dumbbell-shoulder-press/view-4.mp4",
+            "checksum": "9bb3d6be342e6028c6e4f62cedd43639746eac62e955ad22293cf38333910253",
+            "bytes": 38326
+          },
+          {
+            "path": "dumbbell-shoulder-press/view-5.mp4",
+            "checksum": "6e3ec11ebd29927b1119a412d335d2f892ec6479fe022ff76e487d066cc7c597",
+            "bytes": 32265
+          },
+          {
+            "path": "dumbbell-shoulder-press/view-6.mp4",
+            "checksum": "e86239de921f386935e95567a77dd7f5609e76e587a5b7a13b413ed88b1db72f",
+            "bytes": 42643
+          },
+          {
+            "path": "dumbbell-shoulder-press/view-7.mp4",
+            "checksum": "24878662fe2117f99273cd385fb26083e77f9145f163a8371004ff8a3c676ab8",
+            "bytes": 47876
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-shoulder-press.blend"
+      },
+      "renderedAt": "2026-12-28T16:49:23.779Z"
+    },
+    {
+      "id": "machine-shoulder-press",
+      "nameKo": "숄더 프레스(머신)",
+      "nameEn": "Machine Shoulder Press",
+      "category": "shoulders",
+      "equipmentId": "shoulder-press-machine",
+      "equipmentNameKo": "숄더 프레스 머신",
+      "primaryMuscles": [
+        "anterior_deltoid"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "descriptionKo": "등을 붙이고 앉아 손잡이를 머리 위로 밀었다가 어깨 높이로 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "machine-shoulder-press/loop.mp4",
+        "posterPath": "machine-shoulder-press/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 98672,
+        "checksum": "14233dad7f958a0388c69e8aabee887e4208b51f81b99c404ab22e5a35cc5545",
+        "posterChecksum": "f94de5f1408a4e182a6ee27f7c7bb13e587d30e6f3f9caca81838e4591e418d3",
+        "assetVersion": "14233dad7f95",
+        "views": [
+          {
+            "path": "machine-shoulder-press/view-1.mp4",
+            "checksum": "1ccd140ab833fe0588d398a5bf70eda9df9c19766f94b5d66a1214d1f47d9448",
+            "bytes": 41096
+          },
+          {
+            "path": "machine-shoulder-press/view-2.mp4",
+            "checksum": "2c3d646ee7cf5b1f243b9fb0b8474a87cbf10f9186dbdc4f1f7cf36684106ff7",
+            "bytes": 40701
+          },
+          {
+            "path": "machine-shoulder-press/view-3.mp4",
+            "checksum": "26a8346e40185cd5ea013f0cb83e8c494b9b3f7e19facf86263480301cf716f9",
+            "bytes": 41418
+          },
+          {
+            "path": "machine-shoulder-press/view-4.mp4",
+            "checksum": "3bc628a668c59d6389d44b3a53de25191cad58ceaae38fd719463674928fcb07",
+            "bytes": 40006
+          },
+          {
+            "path": "machine-shoulder-press/view-5.mp4",
+            "checksum": "21feb7e8375b2b408a24a5e007d7e2d0ac9ab46cfa816aee0437746c2402ebac",
+            "bytes": 40887
+          },
+          {
+            "path": "machine-shoulder-press/view-6.mp4",
+            "checksum": "74d8f2d2fd31067d4924c9298efec3b479c69cb75dcf7079b60e5d82a3c40098",
+            "bytes": 50684
+          },
+          {
+            "path": "machine-shoulder-press/view-7.mp4",
+            "checksum": "6447f6b10b87848ee206c1fcb7427b223806a0520ae5547a6a00d4913684faf8",
+            "bytes": 52159
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/machine-shoulder-press.blend"
+      },
+      "renderedAt": "2026-12-28T17:09:27.726Z"
+    },
+    {
+      "id": "incline-barbell-press",
+      "nameKo": "인클라인 프레스(바벨)",
+      "nameEn": "Incline Barbell Press",
+      "category": "chest",
+      "equipmentId": "barbell",
+      "equipmentNameKo": "바벨·인클라인 벤치",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "anterior_deltoid"
+      ],
+      "descriptionKo": "기울인 벤치에 누워 바를 윗가슴 위에서 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "incline-barbell-press/loop.mp4",
+        "posterPath": "incline-barbell-press/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 138326,
+        "checksum": "45b1dc49e5a188e91af3beceb7db4de0b49ee2bb2ae1a67e6d34255f3da82137",
+        "posterChecksum": "8b0604bcfb05754c2c99a969494949f7aca4023c07006ed1a25b94a3b30c95b9",
+        "assetVersion": "45b1dc49e5a1",
+        "views": [
+          {
+            "path": "incline-barbell-press/view-1.mp4",
+            "checksum": "9cd683559f1b0f0afdffa6d2d187dc2997742b993521bb59319eb1bdeaacca90",
+            "bytes": 50882
+          },
+          {
+            "path": "incline-barbell-press/view-2.mp4",
+            "checksum": "9d27a707eb0f4b2fe61adc006d8c6bc37d192d1e33c2da26c88144a5c9a71203",
+            "bytes": 65335
+          },
+          {
+            "path": "incline-barbell-press/view-3.mp4",
+            "checksum": "66f0c4a932e4b06a93c7c9466028129ad1b34b5f8dbf21c274c674b9007053dc",
+            "bytes": 62690
+          },
+          {
+            "path": "incline-barbell-press/view-4.mp4",
+            "checksum": "b11a1a8beee84d368549cd1a15b74f9aa367d8af8502b8677953d7c67e0fe2aa",
+            "bytes": 61811
+          },
+          {
+            "path": "incline-barbell-press/view-5.mp4",
+            "checksum": "95cb52a3f55c941f5ddf4c03734aaf8fe094448f25c5c4d00f5988493e210919",
+            "bytes": 53194
+          },
+          {
+            "path": "incline-barbell-press/view-6.mp4",
+            "checksum": "72177ce6c2a605db75144be31a77b6d3009965a445e01ba83f070bad3279a0e5",
+            "bytes": 77674
+          },
+          {
+            "path": "incline-barbell-press/view-7.mp4",
+            "checksum": "e460756da4b84ecf4dd07cdeba271a12059aa6db489086cc93d574f08e31d47b",
+            "bytes": 65871
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-barbell-press.blend"
+      },
+      "renderedAt": "2026-12-28T17:29:46.642Z"
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "nameKo": "인클라인 프레스(덤벨)",
+      "nameEn": "Incline Dumbbell Press",
+      "category": "chest",
+      "equipmentId": "dumbbell",
+      "equipmentNameKo": "덤벨·인클라인 벤치",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "anterior_deltoid"
+      ],
+      "descriptionKo": "기울인 벤치에 누워 덤벨을 가슴 옆에서 위로 모으며 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "incline-dumbbell-press/loop.mp4",
+        "posterPath": "incline-dumbbell-press/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 97611,
+        "checksum": "434bbe40cd1f35af4ea1ad8d98d569394ec980265814da0d52b58e4f3c21dd82",
+        "posterChecksum": "87dfdb2658ab800baeaffb2bb1bb9ecb5b3e377c9f7f021914c7dbf92175d601",
+        "assetVersion": "434bbe40cd1f",
+        "views": [
+          {
+            "path": "incline-dumbbell-press/view-1.mp4",
+            "checksum": "04ab9aff3843514d7c7b465ae3a70ecb1b9d8767aeadecf38dcc0836ee7e7180",
+            "bytes": 38051
+          },
+          {
+            "path": "incline-dumbbell-press/view-2.mp4",
+            "checksum": "6008e34f3f35eaeea418abb073388c3c8a547ff3daf7137bfebabc2e318ee3bb",
+            "bytes": 44623
+          },
+          {
+            "path": "incline-dumbbell-press/view-3.mp4",
+            "checksum": "43d602533ce218130647a9faaed9753bbbb60aaa124cca6a32157ee37832bec3",
+            "bytes": 45433
+          },
+          {
+            "path": "incline-dumbbell-press/view-4.mp4",
+            "checksum": "aa802fe6ce617912106378e568f76fec3638fe580de9271c39acdb6e1d3187fb",
+            "bytes": 43034
+          },
+          {
+            "path": "incline-dumbbell-press/view-5.mp4",
+            "checksum": "be5b2f882ffd5cea118af67dfd2b48280164335112fb51f59f1228b085e2eda3",
+            "bytes": 40022
+          },
+          {
+            "path": "incline-dumbbell-press/view-6.mp4",
+            "checksum": "00f23a792b5c72239f4fd14a4e9890bc166b34088024e1000acf7292bccc2e77",
+            "bytes": 51405
+          },
+          {
+            "path": "incline-dumbbell-press/view-7.mp4",
+            "checksum": "a20264958aefc1b36c2dc9c8fc8ac76742183682270831099451cf18236881cc",
+            "bytes": 47806
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-dumbbell-press.blend"
+      },
+      "renderedAt": "2026-12-28T17:50:11.369Z"
+    },
+    {
+      "id": "incline-machine-press",
+      "nameKo": "인클라인 프레스(머신)",
+      "nameEn": "Incline Machine Press",
+      "category": "chest",
+      "equipmentId": "incline-press-machine",
+      "equipmentNameKo": "인클라인 프레스 머신",
+      "primaryMuscles": [
+        "pectoralis_major"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "anterior_deltoid"
+      ],
+      "descriptionKo": "기울인 등받이에 기대어 손잡이를 위앞으로 밀었다가 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "incline-machine-press/loop.mp4",
+        "posterPath": "incline-machine-press/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 118357,
+        "checksum": "14c2207dac13a66e9a21ea8234793e5c2e31463887cb51f93112566a1fc87b12",
+        "posterChecksum": "90472b4b18f0f302e2afefb297b4db9fdbffe0ba70dfd0817fcbe746c9ce13ae",
+        "assetVersion": "14c2207dac13",
+        "views": [
+          {
+            "path": "incline-machine-press/view-1.mp4",
+            "checksum": "e4691eacc8885fa25b086e9f1d8ddb4346dee1d6cf2c3effd68c84fcaea813a5",
+            "bytes": 53949
+          },
+          {
+            "path": "incline-machine-press/view-2.mp4",
+            "checksum": "baa808c9631e5c7a8f29ac26cd72df469dd27d91fba948398b9899ceef1deb82",
+            "bytes": 51341
+          },
+          {
+            "path": "incline-machine-press/view-3.mp4",
+            "checksum": "bcc550806aaf44faba88be8500195edd911ca98ee1da1fbe9d716aec2279a919",
+            "bytes": 52448
+          },
+          {
+            "path": "incline-machine-press/view-4.mp4",
+            "checksum": "7ff8e2cd5b617a6ce1099ff4e029c44494c7c3a4486db79dc6505de4f65c5ee6",
+            "bytes": 53228
+          },
+          {
+            "path": "incline-machine-press/view-5.mp4",
+            "checksum": "e13b7ee8f3c48abeeb7d5d368c0f378006b04017cf0cb64944ffcb3fbdfd8fad",
+            "bytes": 55608
+          },
+          {
+            "path": "incline-machine-press/view-6.mp4",
+            "checksum": "7e8f81659c91ca0d83081ad1e2e63a6127cf1dbfb7ba3db461c9cc34d4805f6e",
+            "bytes": 59712
+          },
+          {
+            "path": "incline-machine-press/view-7.mp4",
+            "checksum": "1d5557eb57593c99c1aee37c8c388c922b3ba056acf17a785ba767239490e013",
+            "bytes": 54298
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-machine-press.blend"
+      },
+      "renderedAt": "2026-12-28T18:10:32.438Z"
+    },
+    {
+      "id": "reverse-pec-deck",
+      "nameKo": "리버스 펙덱 플라이",
+      "nameEn": "Reverse Pec Deck Fly",
+      "category": "shoulders",
+      "equipmentId": "pec-deck",
+      "equipmentNameKo": "팩덱 머신",
+      "primaryMuscles": [
+        "upper_back"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "패드에 가슴을 대고 앉아 팔을 뒤로 벌렸다가 천천히 모읍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "reverse-pec-deck/loop.mp4",
+        "posterPath": "reverse-pec-deck/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 113895,
+        "checksum": "170e7efcb7e3b1ed2e1190fd3c4cb142f806418d0988814d2f2104afa044d30b",
+        "posterChecksum": "95810af7979f484446458224f6f8e1e9f4dc1013f46d55e85817879b85928e0c",
+        "assetVersion": "170e7efcb7e3",
+        "views": [
+          {
+            "path": "reverse-pec-deck/view-1.mp4",
+            "checksum": "103e63fb7063c1baba44806b5561fadb687f340b4a4afefa8c908735eac56c09",
+            "bytes": 57533
+          },
+          {
+            "path": "reverse-pec-deck/view-2.mp4",
+            "checksum": "a7c414bdabd089190c433d22e96941683aa1e63ad018f7f577f28cc3bb2c4dc4",
+            "bytes": 58213
+          },
+          {
+            "path": "reverse-pec-deck/view-3.mp4",
+            "checksum": "7da1a1eeb77e214d9708976a16bc69c829b55e5279f5fe52a55a1418fa58fc2e",
+            "bytes": 56019
+          },
+          {
+            "path": "reverse-pec-deck/view-4.mp4",
+            "checksum": "95ecf050915f64d916db5431d6618e38c02fb3ab802101bdd4b5fffcc2b6f686",
+            "bytes": 61726
+          },
+          {
+            "path": "reverse-pec-deck/view-5.mp4",
+            "checksum": "05eba1dd594b87ce7f302b6eb8b8365703f4fe7794b56b23abf826a5eaf350b9",
+            "bytes": 62645
+          },
+          {
+            "path": "reverse-pec-deck/view-6.mp4",
+            "checksum": "b2d9ccdf3fdd3e68c76d7bb4421dedf83394c5afe31b007ba298dfc4335454ab",
+            "bytes": 63022
+          },
+          {
+            "path": "reverse-pec-deck/view-7.mp4",
+            "checksum": "47a3320b82538222dc1b8d27307a8899526900533b732c46119ef1be327e7970",
+            "bytes": 56628
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-pec-deck.blend"
+      },
+      "renderedAt": "2026-12-28T18:30:53.860Z"
     }
   ]
 }

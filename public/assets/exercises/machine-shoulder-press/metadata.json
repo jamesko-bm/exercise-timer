@@ -1,0 +1,99 @@
+{
+  "id": "machine-shoulder-press",
+  "nameKo": "숄더 프레스(머신)",
+  "nameEn": "Machine Shoulder Press",
+  "category": "shoulders",
+  "equipmentId": "shoulder-press-machine",
+  "equipmentNameKo": "숄더 프레스 머신",
+  "primaryMuscles": [
+    "anterior_deltoid"
+  ],
+  "secondaryMuscles": [
+    "triceps"
+  ],
+  "descriptionKo": "등을 붙이고 앉아 손잡이를 머리 위로 밀었다가 어깨 높이로 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "machine-shoulder-press/loop.mp4",
+    "posterPath": "machine-shoulder-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 98672,
+    "checksum": "14233dad7f958a0388c69e8aabee887e4208b51f81b99c404ab22e5a35cc5545",
+    "posterChecksum": "f94de5f1408a4e182a6ee27f7c7bb13e587d30e6f3f9caca81838e4591e418d3",
+    "assetVersion": "14233dad7f95",
+    "views": [
+      {
+        "path": "machine-shoulder-press/view-1.mp4",
+        "checksum": "1ccd140ab833fe0588d398a5bf70eda9df9c19766f94b5d66a1214d1f47d9448",
+        "bytes": 41096
+      },
+      {
+        "path": "machine-shoulder-press/view-2.mp4",
+        "checksum": "2c3d646ee7cf5b1f243b9fb0b8474a87cbf10f9186dbdc4f1f7cf36684106ff7",
+        "bytes": 40701
+      },
+      {
+        "path": "machine-shoulder-press/view-3.mp4",
+        "checksum": "26a8346e40185cd5ea013f0cb83e8c494b9b3f7e19facf86263480301cf716f9",
+        "bytes": 41418
+      },
+      {
+        "path": "machine-shoulder-press/view-4.mp4",
+        "checksum": "3bc628a668c59d6389d44b3a53de25191cad58ceaae38fd719463674928fcb07",
+        "bytes": 40006
+      },
+      {
+        "path": "machine-shoulder-press/view-5.mp4",
+        "checksum": "21feb7e8375b2b408a24a5e007d7e2d0ac9ab46cfa816aee0437746c2402ebac",
+        "bytes": 40887
+      },
+      {
+        "path": "machine-shoulder-press/view-6.mp4",
+        "checksum": "74d8f2d2fd31067d4924c9298efec3b479c69cb75dcf7079b60e5d82a3c40098",
+        "bytes": 50684
+      },
+      {
+        "path": "machine-shoulder-press/view-7.mp4",
+        "checksum": "6447f6b10b87848ee206c1fcb7427b223806a0520ae5547a6a00d4913684faf8",
+        "bytes": 52159
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/machine-shoulder-press.blend"
+  },
+  "renderedAt": "2026-12-28T17:09:27.726Z"
+}

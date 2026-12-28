@@ -1,0 +1,100 @@
+{
+  "id": "incline-barbell-press",
+  "nameKo": "인클라인 프레스(바벨)",
+  "nameEn": "Incline Barbell Press",
+  "category": "chest",
+  "equipmentId": "barbell",
+  "equipmentNameKo": "바벨·인클라인 벤치",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "기울인 벤치에 누워 바를 윗가슴 위에서 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "incline-barbell-press/loop.mp4",
+    "posterPath": "incline-barbell-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 138326,
+    "checksum": "45b1dc49e5a188e91af3beceb7db4de0b49ee2bb2ae1a67e6d34255f3da82137",
+    "posterChecksum": "8b0604bcfb05754c2c99a969494949f7aca4023c07006ed1a25b94a3b30c95b9",
+    "assetVersion": "45b1dc49e5a1",
+    "views": [
+      {
+        "path": "incline-barbell-press/view-1.mp4",
+        "checksum": "9cd683559f1b0f0afdffa6d2d187dc2997742b993521bb59319eb1bdeaacca90",
+        "bytes": 50882
+      },
+      {
+        "path": "incline-barbell-press/view-2.mp4",
+        "checksum": "9d27a707eb0f4b2fe61adc006d8c6bc37d192d1e33c2da26c88144a5c9a71203",
+        "bytes": 65335
+      },
+      {
+        "path": "incline-barbell-press/view-3.mp4",
+        "checksum": "66f0c4a932e4b06a93c7c9466028129ad1b34b5f8dbf21c274c674b9007053dc",
+        "bytes": 62690
+      },
+      {
+        "path": "incline-barbell-press/view-4.mp4",
+        "checksum": "b11a1a8beee84d368549cd1a15b74f9aa367d8af8502b8677953d7c67e0fe2aa",
+        "bytes": 61811
+      },
+      {
+        "path": "incline-barbell-press/view-5.mp4",
+        "checksum": "95cb52a3f55c941f5ddf4c03734aaf8fe094448f25c5c4d00f5988493e210919",
+        "bytes": 53194
+      },
+      {
+        "path": "incline-barbell-press/view-6.mp4",
+        "checksum": "72177ce6c2a605db75144be31a77b6d3009965a445e01ba83f070bad3279a0e5",
+        "bytes": 77674
+      },
+      {
+        "path": "incline-barbell-press/view-7.mp4",
+        "checksum": "e460756da4b84ecf4dd07cdeba271a12059aa6db489086cc93d574f08e31d47b",
+        "bytes": 65871
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-barbell-press.blend"
+  },
+  "renderedAt": "2026-12-28T17:29:46.642Z"
+}

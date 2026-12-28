@@ -23,32 +23,32 @@
   "loopSeamMaxJointStepM": 0.0003,
   "unintendedIntersections": {},
   "muscles": {
-    "triceps.L": {
+    "anterior_deltoid.L": {
       "target": true,
-      "lengthMinM": 0.3027,
-      "lengthMaxM": 0.3382,
-      "relativeChange": 0.105,
+      "lengthMinM": 0.1306,
+      "lengthMaxM": 0.19,
+      "relativeChange": 0.3124,
       "colorAnimated": true,
       "shortening": {
-        "1": 1.0,
-        "31": 0.403,
-        "61": 0.002,
-        "91": 0.403,
-        "120": 0.999
+        "1": 0.0,
+        "31": 0.424,
+        "61": 1.0,
+        "91": 0.424,
+        "120": 0.001
       }
     },
-    "triceps.R": {
+    "anterior_deltoid.R": {
       "target": true,
-      "lengthMinM": 0.3018,
-      "lengthMaxM": 0.3393,
-      "relativeChange": 0.1107,
+      "lengthMinM": 0.1321,
+      "lengthMaxM": 0.1888,
+      "relativeChange": 0.3004,
       "colorAnimated": true,
       "shortening": {
-        "1": 1.0,
-        "31": 0.403,
-        "61": 0.0,
-        "91": 0.403,
-        "120": 0.999
+        "1": 0.0,
+        "31": 0.425,
+        "61": 1.0,
+        "91": 0.425,
+        "120": 0.001
       }
     },
     "pectoralis_major.L": {
@@ -79,32 +79,32 @@
         "120": 0.001
       }
     },
-    "anterior_deltoid.L": {
+    "triceps.L": {
       "target": true,
-      "lengthMinM": 0.1306,
-      "lengthMaxM": 0.19,
-      "relativeChange": 0.3124,
+      "lengthMinM": 0.3027,
+      "lengthMaxM": 0.3382,
+      "relativeChange": 0.105,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.0,
-        "31": 0.424,
-        "61": 1.0,
-        "91": 0.424,
-        "120": 0.001
+        "1": 1.0,
+        "31": 0.403,
+        "61": 0.002,
+        "91": 0.403,
+        "120": 0.999
       }
     },
-    "anterior_deltoid.R": {
+    "triceps.R": {
       "target": true,
-      "lengthMinM": 0.1321,
-      "lengthMaxM": 0.1888,
-      "relativeChange": 0.3004,
+      "lengthMinM": 0.3018,
+      "lengthMaxM": 0.3393,
+      "relativeChange": 0.1107,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.0,
-        "31": 0.425,
-        "61": 1.0,
-        "91": 0.425,
-        "120": 0.001
+        "1": 1.0,
+        "31": 0.403,
+        "61": 0.0,
+        "91": 0.403,
+        "120": 0.999
       }
     }
   }

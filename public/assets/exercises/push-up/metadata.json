@@ -1,0 +1,100 @@
+{
+  "id": "push-up",
+  "nameKo": "푸시업",
+  "nameEn": "Push-up",
+  "category": "chest",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "머리부터 발끝까지 곧게 유지하고 가슴이 바닥에 가까워질 때까지 내려갔다가 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "push-up/loop.mp4",
+    "posterPath": "push-up/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 153142,
+    "checksum": "6bc1876a9c5361f46000b9f66d1bd58c5081d3a19cd99345aef0783c7d57b86d",
+    "posterChecksum": "a6079c50b460d9a960d0365dc82f660a82995b0564f4b0585bdc9e31d16156ac",
+    "assetVersion": "6bc1876a9c53",
+    "views": [
+      {
+        "path": "push-up/view-1.mp4",
+        "checksum": "58605094f245150986873888b69f332f976e22be5a8cddefd8c934b055afafce",
+        "bytes": 70644
+      },
+      {
+        "path": "push-up/view-2.mp4",
+        "checksum": "34e10d69ce6c70f7edaee46c1c303b4f2e2a21047b7c9ad867815895cfbc13e5",
+        "bytes": 62142
+      },
+      {
+        "path": "push-up/view-3.mp4",
+        "checksum": "5a1172dbac3b53d25a68e2fae6c4766974a1258d027e0586fc441fa51715b3c8",
+        "bytes": 58854
+      },
+      {
+        "path": "push-up/view-4.mp4",
+        "checksum": "66e8d90c4209667d62de43f8a3b2279440aa43065055fbdb35771e51f9816ac3",
+        "bytes": 68288
+      },
+      {
+        "path": "push-up/view-5.mp4",
+        "checksum": "6bab9d48cd87e48af8a2f8142c8710e60092ad8284e634220b09684f2c060cb1",
+        "bytes": 78293
+      },
+      {
+        "path": "push-up/view-6.mp4",
+        "checksum": "2b7477de4464ca685ab1f113c3f6d9bf368ac57346f15894570d012746bad9a5",
+        "bytes": 74107
+      },
+      {
+        "path": "push-up/view-7.mp4",
+        "checksum": "3f7f4ff7bc409e72d613ba95b0b1fa1c4ab2861986df235339f0b91a0a3abcbf",
+        "bytes": 70430
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/push-up.blend"
+  },
+  "renderedAt": "2026-12-28T15:02:38.964Z"
+}

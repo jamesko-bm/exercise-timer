@@ -1,0 +1,100 @@
+{
+  "id": "incline-machine-press",
+  "nameKo": "인클라인 프레스(머신)",
+  "nameEn": "Incline Machine Press",
+  "category": "chest",
+  "equipmentId": "incline-press-machine",
+  "equipmentNameKo": "인클라인 프레스 머신",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "기울인 등받이에 기대어 손잡이를 위앞으로 밀었다가 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "incline-machine-press/loop.mp4",
+    "posterPath": "incline-machine-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 118357,
+    "checksum": "14c2207dac13a66e9a21ea8234793e5c2e31463887cb51f93112566a1fc87b12",
+    "posterChecksum": "90472b4b18f0f302e2afefb297b4db9fdbffe0ba70dfd0817fcbe746c9ce13ae",
+    "assetVersion": "14c2207dac13",
+    "views": [
+      {
+        "path": "incline-machine-press/view-1.mp4",
+        "checksum": "e4691eacc8885fa25b086e9f1d8ddb4346dee1d6cf2c3effd68c84fcaea813a5",
+        "bytes": 53949
+      },
+      {
+        "path": "incline-machine-press/view-2.mp4",
+        "checksum": "baa808c9631e5c7a8f29ac26cd72df469dd27d91fba948398b9899ceef1deb82",
+        "bytes": 51341
+      },
+      {
+        "path": "incline-machine-press/view-3.mp4",
+        "checksum": "bcc550806aaf44faba88be8500195edd911ca98ee1da1fbe9d716aec2279a919",
+        "bytes": 52448
+      },
+      {
+        "path": "incline-machine-press/view-4.mp4",
+        "checksum": "7ff8e2cd5b617a6ce1099ff4e029c44494c7c3a4486db79dc6505de4f65c5ee6",
+        "bytes": 53228
+      },
+      {
+        "path": "incline-machine-press/view-5.mp4",
+        "checksum": "e13b7ee8f3c48abeeb7d5d368c0f378006b04017cf0cb64944ffcb3fbdfd8fad",
+        "bytes": 55608
+      },
+      {
+        "path": "incline-machine-press/view-6.mp4",
+        "checksum": "7e8f81659c91ca0d83081ad1e2e63a6127cf1dbfb7ba3db461c9cc34d4805f6e",
+        "bytes": 59712
+      },
+      {
+        "path": "incline-machine-press/view-7.mp4",
+        "checksum": "1d5557eb57593c99c1aee37c8c388c922b3ba056acf17a785ba767239490e013",
+        "bytes": 54298
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-machine-press.blend"
+  },
+  "renderedAt": "2026-12-28T18:10:32.438Z"
+}

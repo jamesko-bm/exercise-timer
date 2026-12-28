@@ -1,0 +1,97 @@
+{
+  "id": "cable-fly",
+  "nameKo": "케이블 플라이",
+  "nameEn": "Cable Fly",
+  "category": "chest",
+  "equipmentId": "cable",
+  "equipmentNameKo": "케이블 머신",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "양쪽 손잡이를 잡고 팔꿈치를 살짝 굽힌 채 큰 원을 그리며 가슴 앞에서 모읍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "cable-fly/loop.mp4",
+    "posterPath": "cable-fly/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 100969,
+    "checksum": "a2a535f9f49a04c57d908f56abd29b69716e7de332cb54c71b82de011fb0fd9d",
+    "posterChecksum": "bfe5407d8be6c0dd2c76cd1c72c282ede1d908bb2afddd21797b687f4325f0ff",
+    "assetVersion": "a2a535f9f49a",
+    "views": [
+      {
+        "path": "cable-fly/view-1.mp4",
+        "checksum": "a916f15ba98a121e178442d344a8f0b729592adc62437733a3784aa3bcb0c78a",
+        "bytes": 44980
+      },
+      {
+        "path": "cable-fly/view-2.mp4",
+        "checksum": "fcd8557fbf00c2d5afea2e3a90b097bf54caef84672c9207838bdb82ea969545",
+        "bytes": 31187
+      },
+      {
+        "path": "cable-fly/view-3.mp4",
+        "checksum": "6cdf7b851dd87c575ef4ac6950aa25a82f0fe8da552cff224b7d077fd42973c0",
+        "bytes": 37100
+      },
+      {
+        "path": "cable-fly/view-4.mp4",
+        "checksum": "1a95c9ea603ce112eb07a0ef9b95d4921cce7c50745a49a28221c55923500365",
+        "bytes": 37575
+      },
+      {
+        "path": "cable-fly/view-5.mp4",
+        "checksum": "1f51f778ebd19363c1929640157201b6dd0bf149f6a20e17f1ee11c63341c230",
+        "bytes": 33023
+      },
+      {
+        "path": "cable-fly/view-6.mp4",
+        "checksum": "9e4382e3d8152ac1e35e24f6bac37dcaba81f7987e166e91c6d79482f6e0571e",
+        "bytes": 42042
+      },
+      {
+        "path": "cable-fly/view-7.mp4",
+        "checksum": "2e1f76e8344d54570db9fec2615d88cf39e742e5eba67ffe54aed5dd3a080456",
+        "bytes": 53481
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-fly.blend"
+  },
+  "renderedAt": "2026-12-28T14:41:46.431Z"
+}

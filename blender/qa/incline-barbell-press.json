@@ -51,34 +51,6 @@
         "120": 0.0
       }
     },
-    "pectoralis_major.L": {
-      "target": true,
-      "lengthMinM": 0.2498,
-      "lengthMaxM": 0.2585,
-      "relativeChange": 0.0337,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.742,
-        "31": 0.499,
-        "61": 0.532,
-        "91": 0.499,
-        "120": 0.743
-      }
-    },
-    "pectoralis_major.R": {
-      "target": true,
-      "lengthMinM": 0.2473,
-      "lengthMaxM": 0.2555,
-      "relativeChange": 0.0323,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.713,
-        "31": 0.51,
-        "61": 0.534,
-        "91": 0.51,
-        "120": 0.715
-      }
-    },
     "triceps.L": {
       "target": true,
       "lengthMinM": 0.3232,
@@ -105,6 +77,34 @@
         "61": 0.174,
         "91": 0.352,
         "120": 1.0
+      }
+    },
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.2498,
+      "lengthMaxM": 0.2585,
+      "relativeChange": 0.0337,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.742,
+        "31": 0.499,
+        "61": 0.532,
+        "91": 0.499,
+        "120": 0.743
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.2473,
+      "lengthMaxM": 0.2555,
+      "relativeChange": 0.0323,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.713,
+        "31": 0.51,
+        "61": 0.534,
+        "91": 0.51,
+        "120": 0.715
       }
     }
   }

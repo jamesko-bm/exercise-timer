@@ -1,0 +1,100 @@
+{
+  "id": "incline-push-up",
+  "nameKo": "인클라인 푸시업",
+  "nameEn": "Incline Push-up",
+  "category": "chest",
+  "equipmentId": "bench",
+  "equipmentNameKo": "벤치",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "벤치를 짚고 몸을 곧게 유지한 채 가슴을 벤치 쪽으로 낮췄다가 밀어냅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "incline-push-up/loop.mp4",
+    "posterPath": "incline-push-up/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 132609,
+    "checksum": "b202bf421aea46f853ce4bd462e2b520e87a77400dcf0271bc7918e859041925",
+    "posterChecksum": "1c2bcc1e480b9167bc9c908374934fd9e8aed4cea60db4543e6f81a6ffc12f33",
+    "assetVersion": "b202bf421aea",
+    "views": [
+      {
+        "path": "incline-push-up/view-1.mp4",
+        "checksum": "da4d9382a37087c3ebfa1f9080052d2b34e592df122cc8bb4084f566c550d814",
+        "bytes": 65366
+      },
+      {
+        "path": "incline-push-up/view-2.mp4",
+        "checksum": "1a1cc71c04be34f36f6e51b91803bd4f47c5855d31004b8a782f2eb2e05c55c3",
+        "bytes": 63859
+      },
+      {
+        "path": "incline-push-up/view-3.mp4",
+        "checksum": "3d4f9116b3b30e5a884c030b2b3120da842cc26e08475fa6be4585ac0083958b",
+        "bytes": 59410
+      },
+      {
+        "path": "incline-push-up/view-4.mp4",
+        "checksum": "33ce38e4e3c98a444a35237d1bb99659348f8ac15c556e58fc92fdaba44385a1",
+        "bytes": 66441
+      },
+      {
+        "path": "incline-push-up/view-5.mp4",
+        "checksum": "91e3f68775ee9a652a667c78b7d82e2e86753b575c5c4973abe976e396dab2c6",
+        "bytes": 69366
+      },
+      {
+        "path": "incline-push-up/view-6.mp4",
+        "checksum": "fd2a3af1528fe4a30dfe68bb86ae30eda3fc2516f4aa1a58946ff552ceee711d",
+        "bytes": 66753
+      },
+      {
+        "path": "incline-push-up/view-7.mp4",
+        "checksum": "3aba665f5066336e17c1ddc58e574faf60b0c2d6fa16dacb46f2400116fac433",
+        "bytes": 64598
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-push-up.blend"
+  },
+  "renderedAt": "2026-12-28T15:25:25.734Z"
+}

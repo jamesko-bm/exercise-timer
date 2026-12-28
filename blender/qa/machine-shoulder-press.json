@@ -23,34 +23,6 @@
   "loopSeamMaxJointStepM": 0.0002,
   "unintendedIntersections": {},
   "muscles": {
-    "anterior_deltoid.L": {
-      "target": true,
-      "lengthMinM": 0.1768,
-      "lengthMaxM": 0.1897,
-      "relativeChange": 0.0681,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.765,
-        "61": 0.969,
-        "91": 0.765,
-        "120": 0.001
-      }
-    },
-    "anterior_deltoid.R": {
-      "target": true,
-      "lengthMinM": 0.1735,
-      "lengthMaxM": 0.1865,
-      "relativeChange": 0.0701,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.792,
-        "61": 0.952,
-        "91": 0.792,
-        "120": 0.001
-      }
-    },
     "triceps.L": {
       "target": true,
       "lengthMinM": 0.3367,
@@ -77,6 +49,34 @@
         "61": 0.192,
         "91": 0.083,
         "120": 0.999
+      }
+    },
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1768,
+      "lengthMaxM": 0.1897,
+      "relativeChange": 0.0681,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.765,
+        "61": 0.969,
+        "91": 0.765,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1735,
+      "lengthMaxM": 0.1865,
+      "relativeChange": 0.0701,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.792,
+        "61": 0.952,
+        "91": 0.792,
+        "120": 0.001
       }
     }
   }

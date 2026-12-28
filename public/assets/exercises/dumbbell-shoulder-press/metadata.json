@@ -1,0 +1,99 @@
+{
+  "id": "dumbbell-shoulder-press",
+  "nameKo": "숄더 프레스(덤벨)",
+  "nameEn": "Dumbbell Shoulder Press",
+  "category": "shoulders",
+  "equipmentId": "dumbbell",
+  "equipmentNameKo": "덤벨·벤치",
+  "primaryMuscles": [
+    "anterior_deltoid"
+  ],
+  "secondaryMuscles": [
+    "triceps"
+  ],
+  "descriptionKo": "앉아서 덤벨을 어깨 옆에 두고 머리 위로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "dumbbell-shoulder-press/loop.mp4",
+    "posterPath": "dumbbell-shoulder-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 90405,
+    "checksum": "bf0c635bf7f743e69654b7ffa7555840a271b89da245556844c2e923a41ff540",
+    "posterChecksum": "127f2631c19d8150852c8611d0cc14e4a26223083445a84acd3b36e4c9dcf2b8",
+    "assetVersion": "bf0c635bf7f7",
+    "views": [
+      {
+        "path": "dumbbell-shoulder-press/view-1.mp4",
+        "checksum": "a52342b127eee1b28e5342275867df2a2350cd55da7df9c07ccca49324a8c8f2",
+        "bytes": 33068
+      },
+      {
+        "path": "dumbbell-shoulder-press/view-2.mp4",
+        "checksum": "5878c1c3aabbf3f5ee45612757bc7f151ffbf5e2461c74f61a74fbed74629ec2",
+        "bytes": 37161
+      },
+      {
+        "path": "dumbbell-shoulder-press/view-3.mp4",
+        "checksum": "d568df8f14d121d8db7082e29b17f461bf4e85656814c616cf4fb634083dd134",
+        "bytes": 38185
+      },
+      {
+        "path": "dumbbell-shoulder-press/view-4.mp4",
+        "checksum": "9bb3d6be342e6028c6e4f62cedd43639746eac62e955ad22293cf38333910253",
+        "bytes": 38326
+      },
+      {
+        "path": "dumbbell-shoulder-press/view-5.mp4",
+        "checksum": "6e3ec11ebd29927b1119a412d335d2f892ec6479fe022ff76e487d066cc7c597",
+        "bytes": 32265
+      },
+      {
+        "path": "dumbbell-shoulder-press/view-6.mp4",
+        "checksum": "e86239de921f386935e95567a77dd7f5609e76e587a5b7a13b413ed88b1db72f",
+        "bytes": 42643
+      },
+      {
+        "path": "dumbbell-shoulder-press/view-7.mp4",
+        "checksum": "24878662fe2117f99273cd385fb26083e77f9145f163a8371004ff8a3c676ab8",
+        "bytes": 47876
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-shoulder-press.blend"
+  },
+  "renderedAt": "2026-12-28T16:49:23.779Z"
+}

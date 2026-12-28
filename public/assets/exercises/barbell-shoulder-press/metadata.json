@@ -1,0 +1,99 @@
+{
+  "id": "barbell-shoulder-press",
+  "nameKo": "숄더 프레스(바벨)",
+  "nameEn": "Barbell Shoulder Press",
+  "category": "shoulders",
+  "equipmentId": "barbell",
+  "equipmentNameKo": "바벨",
+  "primaryMuscles": [
+    "anterior_deltoid"
+  ],
+  "secondaryMuscles": [
+    "triceps"
+  ],
+  "descriptionKo": "선 자세에서 바를 쇄골 앞에 두고 머리 위로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "barbell-shoulder-press/loop.mp4",
+    "posterPath": "barbell-shoulder-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 81975,
+    "checksum": "8d41c10d1ee4ba5d00dec77817e7b04ade2761e64c5554be166018db0b346941",
+    "posterChecksum": "26ae1478509d8513cdfb06a17f65e8f70a74577dc93b37fc8e2fdfe343d94c02",
+    "assetVersion": "8d41c10d1ee4",
+    "views": [
+      {
+        "path": "barbell-shoulder-press/view-1.mp4",
+        "checksum": "568d349dd0ba76d7ebe9d4d31778e53d7335c6a933716eb986fe34f5810ea8ca",
+        "bytes": 32423
+      },
+      {
+        "path": "barbell-shoulder-press/view-2.mp4",
+        "checksum": "46e9d9ff1581ee2c20c2a1060044f382176289304ae6ed4af194e70d0610d2cd",
+        "bytes": 43112
+      },
+      {
+        "path": "barbell-shoulder-press/view-3.mp4",
+        "checksum": "98afe236c1a3080a03e4cb5b1c585efffd4c047d0eabb37e5ea607902c2799f9",
+        "bytes": 41141
+      },
+      {
+        "path": "barbell-shoulder-press/view-4.mp4",
+        "checksum": "f03f716af9762776b0a689e340901510aa595f631955d0695fcc49e6ce4e6c96",
+        "bytes": 43708
+      },
+      {
+        "path": "barbell-shoulder-press/view-5.mp4",
+        "checksum": "aa94bd3a04ef270f240b4332a64f9ef10722db40388a21419905f08a53217794",
+        "bytes": 32475
+      },
+      {
+        "path": "barbell-shoulder-press/view-6.mp4",
+        "checksum": "8f3774c488337cf02ff34c3a97b3ac51e1fb96cff54610f21cbdcc8cc0e2693b",
+        "bytes": 45821
+      },
+      {
+        "path": "barbell-shoulder-press/view-7.mp4",
+        "checksum": "f0b1ee4768fd3bbe4dd094befa6fd3efb3d6bfe7d819ad6289e3e4abc67bf8ca",
+        "bytes": 44958
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-shoulder-press.blend"
+  },
+  "renderedAt": "2026-12-28T16:29:32.402Z"
+}

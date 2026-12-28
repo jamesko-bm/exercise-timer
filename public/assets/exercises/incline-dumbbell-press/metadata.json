@@ -1,0 +1,100 @@
+{
+  "id": "incline-dumbbell-press",
+  "nameKo": "인클라인 프레스(덤벨)",
+  "nameEn": "Incline Dumbbell Press",
+  "category": "chest",
+  "equipmentId": "dumbbell",
+  "equipmentNameKo": "덤벨·인클라인 벤치",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "기울인 벤치에 누워 덤벨을 가슴 옆에서 위로 모으며 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "incline-dumbbell-press/loop.mp4",
+    "posterPath": "incline-dumbbell-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 97611,
+    "checksum": "434bbe40cd1f35af4ea1ad8d98d569394ec980265814da0d52b58e4f3c21dd82",
+    "posterChecksum": "87dfdb2658ab800baeaffb2bb1bb9ecb5b3e377c9f7f021914c7dbf92175d601",
+    "assetVersion": "434bbe40cd1f",
+    "views": [
+      {
+        "path": "incline-dumbbell-press/view-1.mp4",
+        "checksum": "04ab9aff3843514d7c7b465ae3a70ecb1b9d8767aeadecf38dcc0836ee7e7180",
+        "bytes": 38051
+      },
+      {
+        "path": "incline-dumbbell-press/view-2.mp4",
+        "checksum": "6008e34f3f35eaeea418abb073388c3c8a547ff3daf7137bfebabc2e318ee3bb",
+        "bytes": 44623
+      },
+      {
+        "path": "incline-dumbbell-press/view-3.mp4",
+        "checksum": "43d602533ce218130647a9faaed9753bbbb60aaa124cca6a32157ee37832bec3",
+        "bytes": 45433
+      },
+      {
+        "path": "incline-dumbbell-press/view-4.mp4",
+        "checksum": "aa802fe6ce617912106378e568f76fec3638fe580de9271c39acdb6e1d3187fb",
+        "bytes": 43034
+      },
+      {
+        "path": "incline-dumbbell-press/view-5.mp4",
+        "checksum": "be5b2f882ffd5cea118af67dfd2b48280164335112fb51f59f1228b085e2eda3",
+        "bytes": 40022
+      },
+      {
+        "path": "incline-dumbbell-press/view-6.mp4",
+        "checksum": "00f23a792b5c72239f4fd14a4e9890bc166b34088024e1000acf7292bccc2e77",
+        "bytes": 51405
+      },
+      {
+        "path": "incline-dumbbell-press/view-7.mp4",
+        "checksum": "a20264958aefc1b36c2dc9c8fc8ac76742183682270831099451cf18236881cc",
+        "bytes": 47806
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-dumbbell-press.blend"
+  },
+  "renderedAt": "2026-12-28T17:50:11.369Z"
+}

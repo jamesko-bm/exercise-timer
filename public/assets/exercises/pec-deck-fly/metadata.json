@@ -1,0 +1,97 @@
+{
+  "id": "pec-deck-fly",
+  "nameKo": "팩덱 플라이",
+  "nameEn": "Pec Deck Fly",
+  "category": "chest",
+  "equipmentId": "pec-deck",
+  "equipmentNameKo": "팩덱 머신",
+  "primaryMuscles": [
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "등을 붙이고 앉아 팔꿈치를 굽힌 채 패드를 가슴 앞으로 모았다가 천천히 벌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "pec-deck-fly/loop.mp4",
+    "posterPath": "pec-deck-fly/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 120106,
+    "checksum": "4aa45a41dfbc2e36138765fdf67390ffda81d811ecf8a7cdd568959313c0af80",
+    "posterChecksum": "47b3564d2b1585d4c153254fe9744e21e5ed9a3d0906697f8a64755c107ff73b",
+    "assetVersion": "4aa45a41dfbc",
+    "views": [
+      {
+        "path": "pec-deck-fly/view-1.mp4",
+        "checksum": "e40f7c524f6d8a28abcba0a0d4cffd8ce49deca4d4cc9c1d3177693313392abf",
+        "bytes": 52292
+      },
+      {
+        "path": "pec-deck-fly/view-2.mp4",
+        "checksum": "4ff32b0b199dd367df513338713ea6426f392fba6f6b6af0e0fe830350150866",
+        "bytes": 46561
+      },
+      {
+        "path": "pec-deck-fly/view-3.mp4",
+        "checksum": "cda40965a5bfa581e17e0d697c8d4a0448868de3e9ee8629f4e8dc04ece694d6",
+        "bytes": 41912
+      },
+      {
+        "path": "pec-deck-fly/view-4.mp4",
+        "checksum": "317007d86da2c214dc4a41983d71203b83ea5b319e26a78ac700aedf750e9b5c",
+        "bytes": 45340
+      },
+      {
+        "path": "pec-deck-fly/view-5.mp4",
+        "checksum": "aad9989d13c572637b5d5f4f6607bb65eec9f42a91f88f8fec49554d0da0b4d2",
+        "bytes": 50897
+      },
+      {
+        "path": "pec-deck-fly/view-6.mp4",
+        "checksum": "6c403ca9e052b01f1a7c97c15a3690bec71ecb8705ac43e355e40e8e596f19e4",
+        "bytes": 62036
+      },
+      {
+        "path": "pec-deck-fly/view-7.mp4",
+        "checksum": "ddae2048c7fed820905a3fc2e60b851b8b0781f2c5545a5aaa479776dd86a315",
+        "bytes": 58728
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pec-deck-fly.blend"
+  },
+  "renderedAt": "2026-12-28T14:20:54.850Z"
+}

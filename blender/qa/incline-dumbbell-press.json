@@ -51,34 +51,6 @@
         "120": 0.5
       }
     },
-    "triceps.L": {
-      "target": true,
-      "lengthMinM": 0.3232,
-      "lengthMaxM": 0.3753,
-      "relativeChange": 0.1388,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 1.0,
-        "31": 0.367,
-        "61": 0.076,
-        "91": 0.367,
-        "120": 1.0
-      }
-    },
-    "triceps.R": {
-      "target": true,
-      "lengthMinM": 0.3217,
-      "lengthMaxM": 0.3752,
-      "relativeChange": 0.1425,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 1.0,
-        "31": 0.357,
-        "61": 0.079,
-        "91": 0.357,
-        "120": 1.0
-      }
-    },
     "anterior_deltoid.L": {
       "target": true,
       "lengthMinM": 0.1196,
@@ -105,6 +77,34 @@
         "61": 0.979,
         "91": 0.512,
         "120": 0.0
+      }
+    },
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3232,
+      "lengthMaxM": 0.3753,
+      "relativeChange": 0.1388,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.367,
+        "61": 0.076,
+        "91": 0.367,
+        "120": 1.0
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3217,
+      "lengthMaxM": 0.3752,
+      "relativeChange": 0.1425,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.357,
+        "61": 0.079,
+        "91": 0.357,
+        "120": 1.0
       }
     }
   }
