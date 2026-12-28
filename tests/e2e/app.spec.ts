@@ -126,17 +126,23 @@ test('진행 중 +/- 로 운동·준비 시간을 바꾼다', async ({ page }) =
   await page.getByRole('button', { name: '일시정지' }).click();
   const time = page.getByTestId('time');
   const before = Number(await time.textContent());
-  await page.getByRole('button', { name: '남은 시간 10초 늘리기' }).click();
-  await expect(time).toHaveText(String(before + 10));
-  await expect(page.getByTestId('elapsed')).toContainText('전체 시간 01:20');
-  await page.getByRole('button', { name: '남은 시간 10초 줄이기' }).click();
-  await page.getByRole('button', { name: '남은 시간 10초 줄이기' }).click();
-  await expect(time).toHaveText(String(before - 10));
+  await page.getByRole('button', { name: '남은 시간 5초 늘리기' }).click();
+  await expect(time).toHaveText(String(before + 5));
+  await expect(page.getByTestId('elapsed')).toContainText('전체 시간 01:15');
+  await page.getByRole('button', { name: '남은 시간 5초 줄이기' }).click();
+  await page.getByRole('button', { name: '남은 시간 5초 줄이기' }).click();
+  await expect(time).toHaveText(String(before - 5));
   // 준비 중에도 된다
   await page.getByRole('button', { name: '다음', exact: true }).click();
   await expect(time).toHaveText('30');
-  await page.getByRole('button', { name: '남은 시간 10초 줄이기' }).click();
-  await expect(time).toHaveText('20');
+  await page.getByRole('button', { name: '남은 시간 5초 줄이기' }).click();
+  await expect(time).toHaveText('25');
+  // 총 소요시간 / 전체 시간은 화면 맨 위(전체화면 포함)
+  const top = async () => (await page.getByTestId('elapsed').boundingBox())!.y;
+  expect(await top()).toBeLessThan(80);
+  await page.getByRole('button', { name: '전체화면', exact: true }).click();
+  await expect(page.getByTestId('elapsed')).toBeVisible();
+  expect(await top()).toBeLessThan(4);
 });
 
 test('실행: 운동(주황)→준비(초록)→다음 운동→완료, 실제 영상 재생', async ({ page }, info) => {

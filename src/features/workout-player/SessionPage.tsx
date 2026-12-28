@@ -21,7 +21,7 @@ const PAUSE_TEXT: Record<string, string> = {
 };
 
 /** +/- 한 번에 바뀌는 시간 */
-const ADJUST_SEC = 10;
+const ADJUST_SEC = 5;
 
 export function SessionPage() {
   const { sessionId = '' } = useParams();
@@ -191,6 +191,9 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
           메뉴
         </button>
       )}
+      <p className="elapsed" data-testid="elapsed">
+        총 소요시간 <b>{formatClock(elapsed)}</b> / 전체 시간 <b>{formatClock(total / 1000)}</b>
+      </p>
       <header>
         <h1>{plan.name}</h1>
         <p>
@@ -245,9 +248,6 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         </section>
 
         <aside className="info">
-          <p className="elapsed" data-testid="elapsed">
-            총 소요시간 <b>{formatClock(elapsed)}</b> / 전체 시간 <b>{formatClock(total / 1000)}</b>
-          </p>
           <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} total={state.durationMs / 1000} left={seconds} />
           <div className="adjust" role="group" aria-label="남은 시간 조정">
             {[-ADJUST_SEC, ADJUST_SEC].map((sec) => (
