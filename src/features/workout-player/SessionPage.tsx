@@ -110,7 +110,8 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const orbit = useOrbit(video, src, viewsOf(step.exerciseId));
   const seconds = Math.ceil(state.remainingMs / 1000);
   const timeText = timeFormat === 'mmss' || seconds >= 60 ? formatClock(seconds) : String(seconds);
-  const stateLabel = state.status === 'paused' ? '일시정지' : state.status === 'preparing' ? '준비 중' : state.status === 'media-error' ? '영상 오류' : rest ? '휴식' : '운동';
+  const stateLabel = state.status === 'paused' ? '일시정지' : state.status === 'preparing' ? '준비 중' : state.status === 'media-error' ? '영상 오류' : rest ? '휴식' : '남은 시간';
+  const elapsed = Math.floor((state.actualWorkMs + state.actualRestMs) / 1000);
   const nextPoster = next ? media.get(next.exerciseId)?.posterUrl : null;
   const nextVideo = next ? media.get(next.exerciseId)?.videoUrl : undefined;
 
@@ -241,10 +242,14 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         </section>
 
         <aside className="info">
+          <p className="elapsed" data-testid="elapsed">
+            총 소요시간 <b>{formatClock(elapsed)}</b> / 전체 시간 <b>{formatClock(total / 1000)}</b>
+          </p>
           <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} total={state.durationMs / 1000} left={seconds} />
           <div className="info-card" data-testid="info-card">
             <p className="title">
               <small>다음: </small>
+              {!rest && step.restSec > 0 && <span className="next-rest">휴식 {step.restSec}초 → </span>}
               {next?.name ?? '운동 완료'}
             </p>
             {memo && (
@@ -357,6 +362,9 @@ function Summary({ plan, state, endedAt }: { plan: RoutineSnapshot; state: Timer
             </li>
           ))}
         </ul>
+        <p className="totals">
+          총 소요시간 {formatClock((state.actualWorkMs + state.actualRestMs) / 1000)} / 전체 시간 {formatClock(sum.total)}
+        </p>
         <p>
           실제 운동 {formatClock(state.actualWorkMs / 1000)} · 실제 휴식 {formatClock(state.actualRestMs / 1000)}
           <br />
