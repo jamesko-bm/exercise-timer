@@ -14,7 +14,7 @@ export const MUSCLE_KO: Record<string, string> = {
   hamstrings: '햄스트링',
   calves: '종아리',
 };
-export const CATEGORY_KO: Record<string, string> = { lower: '하체', chest: '가슴', back: '등', cardio: '유산소', custom: '직접 등록' };
+export const CATEGORY_KO: Record<string, string> = { lower: '하체', chest: '가슴', back: '등', cardio: '유산소', arms: '팔', shoulders: '어깨', core: '코어', stretch: '스트레칭', custom: '직접 등록' };
 export const muscleNames = (ids: string[]) => ids.map((id) => MUSCLE_KO[id] ?? id).join(', ');
 
 export function useMediaUrl(source: string | Blob | null | undefined): string | null {

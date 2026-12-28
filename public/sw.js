@@ -1,5 +1,9 @@
-/* 운영 빌드 전용 오프라인 캐시. 설치 시 앱 셸과 manifest 의 영상 전부를 받는다. */
-const VERSION = 'exercise-timer-v3';
+/*
+ * 운영 빌드 전용 오프라인 캐시. 설치 시에는 앱 셸, 모든 썸네일, 샘플 프로그램의 영상만 받고
+ * 나머지 영상은 처음 볼 때 저장한다(동작이 늘어 전부 받으면 100MB 가까이 된다).
+ */
+const VERSION = 'exercise-timer-v4';
+const SAMPLE_IDS = ['leg-extension', 'chest-press', 'lat-pulldown'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -9,9 +13,13 @@ self.addEventListener('install', (event) => {
       const shell = [...html.matchAll(/(?:src|href)="(\/[^"]+)"/g)].map((m) => m[1]);
       const manifest = await (await fetch('/assets/exercises/manifest.json', { cache: 'reload' })).json();
       const media = manifest.exercises.flatMap((e) => [
-        `/assets/exercises/${e.media.videoPath}?v=${e.media.assetVersion}`,
         `/assets/exercises/${e.media.posterPath}?v=${e.media.assetVersion}`,
-        ...(e.media.views ?? []).map((v) => `/assets/exercises/${v.path}?v=${v.checksum.slice(0, 12)}`),
+        ...(SAMPLE_IDS.includes(e.id)
+          ? [
+              `/assets/exercises/${e.media.videoPath}?v=${e.media.assetVersion}`,
+              ...(e.media.views ?? []).map((v) => `/assets/exercises/${v.path}?v=${v.checksum.slice(0, 12)}`),
+            ]
+          : []),
       ]);
       await cache.addAll(['/', '/assets/exercises/manifest.json', ...shell, ...media]);
       await self.skipWaiting();

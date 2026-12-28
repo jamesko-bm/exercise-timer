@@ -1,0 +1,98 @@
+{
+  "id": "chin-up",
+  "nameKo": "친업",
+  "nameEn": "Chin-up",
+  "category": "back",
+  "equipmentId": "pull-up-bar",
+  "equipmentNameKo": "철봉",
+  "primaryMuscles": [
+    "latissimus_dorsi",
+    "biceps"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "손바닥이 얼굴을 향하게 어깨너비로 잡고, 턱이 바에 가까워질 때까지 몸을 당겼다가 천천히 내려옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "chin-up/loop.mp4",
+    "posterPath": "chin-up/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 82197,
+    "checksum": "ea6beeb5ece7e0da0f4803316dd1cf57395eeb2613d13d09cbf40866fbb0d5c7",
+    "posterChecksum": "c66a9edb940e8e157ead094665544bf9b495b11908f11da80d4e2ceb7a5bae73",
+    "assetVersion": "ea6beeb5ece7",
+    "views": [
+      {
+        "path": "chin-up/view-1.mp4",
+        "checksum": "945ad2d6e554d7f15f1ab03eea7b9b78396930597417b98be664d1e51af59bb8",
+        "bytes": 39569
+      },
+      {
+        "path": "chin-up/view-2.mp4",
+        "checksum": "5b1e9ce172d9e04c17bf0b36ab6ac6131f3bb8c596de636e3e6bd2737ea7f606",
+        "bytes": 43831
+      },
+      {
+        "path": "chin-up/view-3.mp4",
+        "checksum": "587e1988684f6c5c355fc74eec3b9409fc1c984b784e43061fcde32abcabbc8f",
+        "bytes": 37633
+      },
+      {
+        "path": "chin-up/view-4.mp4",
+        "checksum": "f105dce4141b6783ae2796b7ee224e343211560088d6bfdadad01db08784af50",
+        "bytes": 40967
+      },
+      {
+        "path": "chin-up/view-5.mp4",
+        "checksum": "53db2b6bcad85203eed644b106573ab3a385866d6f1dd3e67c7d7113469f9348",
+        "bytes": 38149
+      },
+      {
+        "path": "chin-up/view-6.mp4",
+        "checksum": "9eb74e0e7ffc95c94db963f3136269e3b2ac074c161193aae108da3a0399db06",
+        "bytes": 43417
+      },
+      {
+        "path": "chin-up/view-7.mp4",
+        "checksum": "63fc13b2e6fa26df6d8eb3d9c0096028aca72785aa8bffbc242bd3136eabb867",
+        "bytes": 37323
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chin-up.blend"
+  },
+  "renderedAt": "2026-12-28T05:17:58.000Z"
+}

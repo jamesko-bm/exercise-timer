@@ -111,7 +111,11 @@ describe('백업', () => {
 
 describe('manifest', () => {
   const manifest = () => JSON.parse(readFileSync('public/assets/exercises/manifest.json', 'utf8'));
-  it('실제 manifest 7종을 읽는다', () => expect(parseManifest(manifest()).map((e) => e.id)).toEqual(['leg-extension', 'chest-press', 'lat-pulldown', 'squat', 'bench-press', 'pull-up', 'running']));
+  it('실제 manifest 를 읽는다(처음 7종의 순서는 고정, id 는 중복 없음)', () => {
+    const ids = parseManifest(manifest()).map((e) => e.id);
+    expect(ids.slice(0, 7)).toEqual(['leg-extension', 'chest-press', 'lat-pulldown', 'squat', 'bench-press', 'pull-up', 'running']);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
   it('경로 순회·외부 URL 거부', () => {
     for (const path of ['../secret.mp4', 'http://x/a.mp4', '/etc/a.mp4']) {
       const data = manifest();

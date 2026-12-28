@@ -6,7 +6,9 @@
     "category": "lower",
     "equipmentId": "leg-extension-machine",
     "equipmentNameKo": "레그 익스텐션 머신",
-    "primaryMuscles": ["quadriceps"],
+    "primaryMuscles": [
+      "quadriceps"
+    ],
     "secondaryMuscles": [],
     "descriptionKo": "등과 골반을 붙이고 앉아 무릎을 폈다가 천천히 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
   },
@@ -17,8 +19,13 @@
     "category": "chest",
     "equipmentId": "chest-press-machine",
     "equipmentNameKo": "체스트 프레스 머신",
-    "primaryMuscles": ["pectoralis_major", "triceps"],
-    "secondaryMuscles": ["anterior_deltoid"],
+    "primaryMuscles": [
+      "pectoralis_major",
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "anterior_deltoid"
+    ],
     "descriptionKo": "등받이에 기대어 양손 그립을 앞으로 밀었다가 가슴 옆으로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
   },
   {
@@ -28,8 +35,13 @@
     "category": "back",
     "equipmentId": "lat-pulldown-machine",
     "equipmentNameKo": "랫 풀다운 머신",
-    "primaryMuscles": ["latissimus_dorsi"],
-    "secondaryMuscles": ["biceps", "upper_back"],
+    "primaryMuscles": [
+      "latissimus_dorsi"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "upper_back"
+    ],
     "descriptionKo": "허벅지를 고정하고 바를 몸 앞쪽으로 당겼다가 위로 돌아갑니다. 목 뒤로 당기지 않습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
   },
   {
@@ -39,8 +51,13 @@
     "category": "lower",
     "equipmentId": "bodyweight",
     "equipmentNameKo": "맨몸",
-    "primaryMuscles": ["quadriceps", "gluteus"],
-    "secondaryMuscles": ["hamstrings"],
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
     "descriptionKo": "발을 어깨보다 약간 넓게 두고, 엉덩이를 뒤로 빼며 허벅지가 바닥과 평행해질 때까지 앉았다가 일어섭니다. 무릎은 발끝 방향을 따릅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
   },
   {
@@ -50,8 +67,13 @@
     "category": "chest",
     "equipmentId": "barbell-bench",
     "equipmentNameKo": "바벨과 벤치",
-    "primaryMuscles": ["pectoralis_major"],
-    "secondaryMuscles": ["triceps", "anterior_deltoid"],
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "anterior_deltoid"
+    ],
     "descriptionKo": "벤치에 누워 바를 가슴 위에서 밀어 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
   },
   {
@@ -61,8 +83,13 @@
     "category": "back",
     "equipmentId": "pull-up-bar",
     "equipmentNameKo": "풀업 바",
-    "primaryMuscles": ["latissimus_dorsi"],
-    "secondaryMuscles": ["biceps", "upper_back"],
+    "primaryMuscles": [
+      "latissimus_dorsi"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "upper_back"
+    ],
     "descriptionKo": "손등이 얼굴 쪽을 향하게 바를 잡고 매달려 몸을 끌어올렸다가 내려옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
   },
   {
@@ -72,8 +99,300 @@
     "category": "cardio",
     "equipmentId": "treadmill",
     "equipmentNameKo": "트레드밀",
-    "primaryMuscles": ["quadriceps", "hamstrings", "calves"],
-    "secondaryMuscles": ["gluteus"],
+    "primaryMuscles": [
+      "quadriceps",
+      "hamstrings",
+      "calves"
+    ],
+    "secondaryMuscles": [
+      "gluteus"
+    ],
     "descriptionKo": "상체를 살짝 앞으로 기울이고 팔을 앞뒤로 흔들며 발을 몸 아래에 가볍게 디딥니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  },
+  {
+    "id": "chin-up",
+    "nameKo": "친업",
+    "nameEn": "Chin-up",
+    "category": "back",
+    "equipmentId": "pull-up-bar",
+    "equipmentNameKo": "철봉",
+    "primaryMuscles": [
+      "latissimus_dorsi",
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "손바닥이 얼굴을 향하게 어깨너비로 잡고, 턱이 바에 가까워질 때까지 몸을 당겼다가 천천히 내려옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "split-squat",
+    "nameKo": "런지(스플릿 스쿼트)",
+    "nameEn": "Split Squat",
+    "category": "lower",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "발을 앞뒤로 벌려 고정하고 뒷무릎이 바닥에 가까워질 때까지 곧게 내려갔다가 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "front-lunge",
+    "nameKo": "런지(프론트/포워드)",
+    "nameEn": "Forward Lunge",
+    "category": "lower",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "한 발을 앞으로 크게 내디뎌 앉았다가 앞발로 밀어 선 자세로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "reverse-lunge",
+    "nameKo": "런지(스텝/백)",
+    "nameEn": "Reverse Lunge",
+    "category": "lower",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "한 발을 뒤로 빼며 앉았다가 앞발에 힘을 주어 선 자세로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "deadlift",
+    "nameKo": "데드리프트",
+    "nameEn": "Deadlift",
+    "category": "lower",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨",
+    "primaryMuscles": [
+      "hamstrings",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "upper_back"
+    ],
+    "descriptionKo": "등을 곧게 유지한 채 바를 정강이 가까이에 두고 바닥에서 들어 올려 선 뒤 다시 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "barbell-curl",
+    "nameKo": "바벨 컬",
+    "nameEn": "Barbell Curl",
+    "category": "arms",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "선 자세에서 팔꿈치를 몸 옆에 둔 채 바벨을 어깨 쪽으로 말아 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "dumbbell-curl",
+    "nameKo": "덤벨 컬",
+    "nameEn": "Dumbbell Curl",
+    "category": "arms",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "손바닥이 위를 향하게 덤벨을 잡고 팔꿈치를 고정한 채 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "hammer-curl",
+    "nameKo": "해머 컬",
+    "nameEn": "Hammer Curl",
+    "category": "arms",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "손바닥이 서로 마주 보게 덤벨을 잡고 그대로 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "incline-dumbbell-curl",
+    "nameKo": "인클라인 덤벨 컬",
+    "nameEn": "Incline Dumbbell Curl",
+    "category": "arms",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨·인클라인 벤치",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "기울인 벤치에 기대어 팔을 늘어뜨린 상태에서 덤벨을 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "preacher-curl",
+    "nameKo": "프리처 컬",
+    "nameEn": "Preacher Curl",
+    "category": "arms",
+    "equipmentId": "preacher-bench",
+    "equipmentNameKo": "프리처 벤치",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "위팔을 경사 패드에 붙이고 바를 말아 올렸다가 천천히 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "concentration-curl",
+    "nameKo": "컨센트레이션 컬",
+    "nameEn": "Concentration Curl",
+    "category": "arms",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨·벤치",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "앉아서 팔꿈치를 허벅지 안쪽에 대고 한 팔씩 덤벨을 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "cable-curl",
+    "nameKo": "케이블 컬",
+    "nameEn": "Cable Curl",
+    "category": "arms",
+    "equipmentId": "cable",
+    "equipmentNameKo": "케이블 머신",
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "아래 도르래의 바를 잡고 팔꿈치를 고정한 채 당겨 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "cable-pushdown",
+    "nameKo": "케이블 푸시다운",
+    "nameEn": "Cable Pushdown",
+    "category": "arms",
+    "equipmentId": "cable",
+    "equipmentNameKo": "케이블 머신",
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "위 도르래의 바를 잡고 팔꿈치를 옆구리에 붙인 채 아래로 눌러 팔을 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "lying-triceps-extension",
+    "nameKo": "라잉 트라이셉스 익스텐션",
+    "nameEn": "Lying Triceps Extension",
+    "category": "arms",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "EZ바·벤치",
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "벤치에 누워 위팔을 세운 채 바를 머리 쪽으로 내렸다가 팔을 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "overhead-triceps-extension",
+    "nameKo": "오버헤드 트라이셉스 익스텐션",
+    "nameEn": "Overhead Triceps Extension",
+    "category": "arms",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨",
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "덤벨 하나를 두 손으로 머리 위에 들고 팔꿈치만 굽혀 뒤로 내렸다가 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "dumbbell-kickback",
+    "nameKo": "덤벨 킥백",
+    "nameEn": "Dumbbell Kickback",
+    "category": "arms",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨·벤치",
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "상체를 숙이고 위팔을 몸통 옆에 고정한 채 팔꿈치를 뒤로 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "bench-dips",
+    "nameKo": "벤치 딥스",
+    "nameEn": "Bench Dips",
+    "category": "arms",
+    "equipmentId": "bench",
+    "equipmentNameKo": "벤치",
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "벤치를 뒤로 짚고 팔꿈치를 굽혀 내려갔다가 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "parallel-bar-dips",
+    "nameKo": "패러렐 바 딥스",
+    "nameEn": "Parallel Bar Dips",
+    "category": "arms",
+    "equipmentId": "dip-bars",
+    "equipmentNameKo": "평행봉",
+    "primaryMuscles": [
+      "triceps",
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "평행봉을 잡고 상체를 약간 숙여 내려갔다가 팔을 펴 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "close-grip-bench-press",
+    "nameKo": "클로즈 그립 벤치 프레스",
+    "nameEn": "Close-Grip Bench Press",
+    "category": "arms",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨·벤치",
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "pectoralis_major"
+    ],
+    "descriptionKo": "어깨너비보다 좁게 바를 잡고 팔꿈치를 몸 가까이 둔 채 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
   }
 ]

@@ -16,14 +16,27 @@ for (const exercise of source) {
   const { id } = exercise;
   const frames = join(root, 'blender', 'renders', id, 'frames');
   const count = existsSync(frames) ? readdirSync(frames).filter((f) => f.endsWith('.png')).length : 0;
+  // 추가 동작은 묶음별로 렌더하므로, 8개 시점이 다 끝나지 않은 것은 건너뛴다
+  if (exercise.lite) {
+    const done = ['frames', ...[1, 2, 3, 4, 5, 6, 7].map((k) => `frames_v${k}`)].every((name) => {
+      const path = join(root, 'blender', 'renders', id, name);
+      return existsSync(path) && readdirSync(path).filter((f) => f.endsWith('.png')).length === 120;
+    });
+    if (!done) {
+      console.log(id, '렌더 미완료 - 건너뜀');
+      continue;
+    }
+  }
   if (count !== 120) throw new Error(`${id}: 프레임 120개가 필요합니다(현재 ${count})`);
   const qa = JSON.parse(readFileSync(join(root, 'blender', 'qa', `${id}.json`), 'utf8'));
   const dir = join(outRoot, id);
   mkdirSync(dir, { recursive: true });
+  // 배포 용량 한도(100MB) 때문에 나중에 추가한 동작은 더 압축한다
+  const [mainCrf, viewCrf] = exercise.lite ? ['25', '27'] : ['20', '22'];
   const video = join(dir, 'loop.mp4');
   const poster = join(dir, 'poster.webp');
   run('ffmpeg', ['-loglevel', 'error', '-y', '-framerate', '30', '-start_number', '1', '-i', join(frames, '%04d.png'),
-    '-c:v', 'libx264', '-crf', '20', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', video]);
+    '-c:v', 'libx264', '-crf', mainCrf, '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', video]);
   run('ffmpeg', ['-loglevel', 'error', '-y', '-i', join(frames, '0046.png'), '-c:v', 'libwebp', '-quality', '85', poster]);
   // 45도 간격 회전 시점 7개
   const views = [1, 2, 3, 4, 5, 6, 7].map((k) => {
@@ -32,7 +45,7 @@ for (const exercise of source) {
     if (found !== 120) throw new Error(`${id}: 시점 ${k} 프레임 120개가 필요합니다(현재 ${found})`);
     const out = join(dir, `view-${k}.mp4`);
     run('ffmpeg', ['-loglevel', 'error', '-y', '-framerate', '30', '-start_number', '1', '-i', join(source, '%04d.png'),
-      '-c:v', 'libx264', '-crf', '22', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', out]);
+      '-c:v', 'libx264', '-crf', viewCrf, '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', out]);
     return { path: `${id}/view-${k}.mp4`, checksum: sha256(out), bytes: statSync(out).size };
   });
   const stream = JSON.parse(run('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-count_frames', '-show_entries',
@@ -40,6 +53,7 @@ for (const exercise of source) {
   const info = stream.streams[0];
   const metadata = {
     ...exercise,
+    lite: undefined,
     status: 'ready',
     media: {
       videoPath: `${id}/loop.mp4`,

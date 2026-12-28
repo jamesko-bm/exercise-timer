@@ -32,6 +32,10 @@ out = ROOT / "blender" / "renders" / args.exercise / (("preview" if preview else
 out.mkdir(parents=True, exist_ok=True)
 scene.render.resolution_percentage = 50 if preview else 100
 scene.render.image_settings.file_format = "PNG"
+lite = bool(scene.get("lite"))  # 2026-12 추가 동작: 기본 720p, 회전 540p
+if lite:
+    scene.render.resolution_x, scene.render.resolution_y = 1280, 720
+    scene.eevee.taa_render_samples = 24
 if args.view:
     # 카메라와 조명을 시선 중심(x=0)의 수직축 둘레로 함께 돌린다. 회전 시점은 720p.
     camera = scene.camera
@@ -41,8 +45,8 @@ if args.view:
     turn = Matrix.Translation(pivot) @ Matrix.Rotation(math.radians(45 * args.view), 4, "Z") @ Matrix.Translation(-pivot)
     for obj in [camera, *(o for o in bpy.data.collections["Lighting"].objects if o.type == "LIGHT")]:
         obj.matrix_world = turn @ obj.matrix_world
-    scene.render.resolution_x, scene.render.resolution_y = 1280, 720
-    scene.eevee.taa_render_samples = 32
+    scene.render.resolution_x, scene.render.resolution_y = (960, 540) if lite else (1280, 720)
+    scene.eevee.taa_render_samples = 24 if lite else 32
 frames = [int(f) for f in args.frames.split(",")] if preview else range(scene.frame_start, scene.frame_end + 1)
 for frame in frames:
     path = out / f"{frame:04d}.png"

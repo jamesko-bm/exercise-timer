@@ -1,0 +1,100 @@
+{
+  "id": "deadlift",
+  "nameKo": "데드리프트",
+  "nameEn": "Deadlift",
+  "category": "lower",
+  "equipmentId": "barbell",
+  "equipmentNameKo": "바벨",
+  "primaryMuscles": [
+    "hamstrings",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "upper_back"
+  ],
+  "descriptionKo": "등을 곧게 유지한 채 바를 정강이 가까이에 두고 바닥에서 들어 올려 선 뒤 다시 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "deadlift/loop.mp4",
+    "posterPath": "deadlift/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 152960,
+    "checksum": "2c91ff17c95cb117941ada159b4eaa6ec1c92288d5898f523ac5d4a85f4da7e2",
+    "posterChecksum": "3afc40a52797600e64ac8fc807311d915471dd19dace40dbbaf83c0bb365114a",
+    "assetVersion": "2c91ff17c95c",
+    "views": [
+      {
+        "path": "deadlift/view-1.mp4",
+        "checksum": "054455cee24e2ebc00b8a7521ec63024af566e1878fd2789da88ee5704dced6f",
+        "bytes": 63823
+      },
+      {
+        "path": "deadlift/view-2.mp4",
+        "checksum": "9f47a4e64b62a916907c0db6e67c503c891e43f228492016813948f9cda24445",
+        "bytes": 77304
+      },
+      {
+        "path": "deadlift/view-3.mp4",
+        "checksum": "d21db47016538f216982944b3fc85e1fa1c9c519c09f375082eee9802a9d09ff",
+        "bytes": 73398
+      },
+      {
+        "path": "deadlift/view-4.mp4",
+        "checksum": "1ea9e8172c7f080513cd8164a4175233f1cf3c57804a5e15c4cead3ba2209657",
+        "bytes": 72626
+      },
+      {
+        "path": "deadlift/view-5.mp4",
+        "checksum": "3e879389de604e6e300f4b2191b579ed2297a51bbefb8a5f17f1c1a5a70fbb51",
+        "bytes": 64924
+      },
+      {
+        "path": "deadlift/view-6.mp4",
+        "checksum": "ffd7cefbf2ec56aca2635d52cbab9698acb1e2044306c4e73cf8d7f52ddbeb5f",
+        "bytes": 83845
+      },
+      {
+        "path": "deadlift/view-7.mp4",
+        "checksum": "b7952853b9b6e0be40f0face1de5dafe48d92e687d06a413322c8960b066bef4",
+        "bytes": 80028
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/deadlift.blend"
+  },
+  "renderedAt": "2026-12-28T06:50:32.102Z"
+}

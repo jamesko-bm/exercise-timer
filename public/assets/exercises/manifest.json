@@ -698,6 +698,504 @@
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/running.blend"
       },
       "renderedAt": "2026-12-28T00:55:29.427Z"
+    },
+    {
+      "id": "chin-up",
+      "nameKo": "친업",
+      "nameEn": "Chin-up",
+      "category": "back",
+      "equipmentId": "pull-up-bar",
+      "equipmentNameKo": "철봉",
+      "primaryMuscles": [
+        "latissimus_dorsi",
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "손바닥이 얼굴을 향하게 어깨너비로 잡고, 턱이 바에 가까워질 때까지 몸을 당겼다가 천천히 내려옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "chin-up/loop.mp4",
+        "posterPath": "chin-up/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 82197,
+        "checksum": "ea6beeb5ece7e0da0f4803316dd1cf57395eeb2613d13d09cbf40866fbb0d5c7",
+        "posterChecksum": "c66a9edb940e8e157ead094665544bf9b495b11908f11da80d4e2ceb7a5bae73",
+        "assetVersion": "ea6beeb5ece7",
+        "views": [
+          {
+            "path": "chin-up/view-1.mp4",
+            "checksum": "945ad2d6e554d7f15f1ab03eea7b9b78396930597417b98be664d1e51af59bb8",
+            "bytes": 39569
+          },
+          {
+            "path": "chin-up/view-2.mp4",
+            "checksum": "5b1e9ce172d9e04c17bf0b36ab6ac6131f3bb8c596de636e3e6bd2737ea7f606",
+            "bytes": 43831
+          },
+          {
+            "path": "chin-up/view-3.mp4",
+            "checksum": "587e1988684f6c5c355fc74eec3b9409fc1c984b784e43061fcde32abcabbc8f",
+            "bytes": 37633
+          },
+          {
+            "path": "chin-up/view-4.mp4",
+            "checksum": "f105dce4141b6783ae2796b7ee224e343211560088d6bfdadad01db08784af50",
+            "bytes": 40967
+          },
+          {
+            "path": "chin-up/view-5.mp4",
+            "checksum": "53db2b6bcad85203eed644b106573ab3a385866d6f1dd3e67c7d7113469f9348",
+            "bytes": 38149
+          },
+          {
+            "path": "chin-up/view-6.mp4",
+            "checksum": "9eb74e0e7ffc95c94db963f3136269e3b2ac074c161193aae108da3a0399db06",
+            "bytes": 43417
+          },
+          {
+            "path": "chin-up/view-7.mp4",
+            "checksum": "63fc13b2e6fa26df6d8eb3d9c0096028aca72785aa8bffbc242bd3136eabb867",
+            "bytes": 37323
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chin-up.blend"
+      },
+      "renderedAt": "2026-12-28T05:17:58.000Z"
+    },
+    {
+      "id": "split-squat",
+      "nameKo": "런지(스플릿 스쿼트)",
+      "nameEn": "Split Squat",
+      "category": "lower",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "quadriceps",
+        "gluteus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "descriptionKo": "발을 앞뒤로 벌려 고정하고 뒷무릎이 바닥에 가까워질 때까지 곧게 내려갔다가 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "split-squat/loop.mp4",
+        "posterPath": "split-squat/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 88315,
+        "checksum": "3b9691e0f31e3098d92c48aeadf8c9c1dc16769baa4eaa31a71f016c91ee4537",
+        "posterChecksum": "287612f861d1d16ebeda915eb44d1343b18dc3b6cea8592864380bd67c41504e",
+        "assetVersion": "3b9691e0f31e",
+        "views": [
+          {
+            "path": "split-squat/view-1.mp4",
+            "checksum": "fc3987fab0c18bf629d97f7a503afe780b47dfb0a7c29ce12e8c340f0a297b2a",
+            "bytes": 45407
+          },
+          {
+            "path": "split-squat/view-2.mp4",
+            "checksum": "bdd2c48241fd5f83420c722d9cd70328e84dc26f629c787a5a580d70ea0c31db",
+            "bytes": 50090
+          },
+          {
+            "path": "split-squat/view-3.mp4",
+            "checksum": "108b316ca48ae06d4b84c97131085635a30b5836f41e15b3de390d5aaaa0b298",
+            "bytes": 45870
+          },
+          {
+            "path": "split-squat/view-4.mp4",
+            "checksum": "d3a35de2d46278da63b3b95b82e4c687f2d0f4dbad57c7001c60cef30b537449",
+            "bytes": 43468
+          },
+          {
+            "path": "split-squat/view-5.mp4",
+            "checksum": "814e9e9c1da75082aa725efce3e43b1097c34a0c73c9c4e0eef6d986ce3d0145",
+            "bytes": 46580
+          },
+          {
+            "path": "split-squat/view-6.mp4",
+            "checksum": "ede1412f5bfae61de4bce8e2e8f48a5f5dc4050aa0d79fec86cc8755c6e7b7d0",
+            "bytes": 49967
+          },
+          {
+            "path": "split-squat/view-7.mp4",
+            "checksum": "b76a6123dca274ba835e853f59e9513c6f0280c4912e0b166d8c472b48711f06",
+            "bytes": 43457
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/split-squat.blend"
+      },
+      "renderedAt": "2026-12-28T05:38:40.641Z"
+    },
+    {
+      "id": "front-lunge",
+      "nameKo": "런지(프론트/포워드)",
+      "nameEn": "Forward Lunge",
+      "category": "lower",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "quadriceps",
+        "gluteus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "descriptionKo": "한 발을 앞으로 크게 내디뎌 앉았다가 앞발로 밀어 선 자세로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "front-lunge/loop.mp4",
+        "posterPath": "front-lunge/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 112998,
+        "checksum": "9c1de3c296f3ece5ae2ec2511e583f55d5dd550b9412250a03029af1b77114f6",
+        "posterChecksum": "652fc4d36d898689b017413480aa2a4d2a61ed789ef1227b5c07da70cb65e693",
+        "assetVersion": "9c1de3c296f3",
+        "views": [
+          {
+            "path": "front-lunge/view-1.mp4",
+            "checksum": "c43dfd24652bac9a63b76c621b845b767e94198aa0ee1b147aba75e95b1ce41b",
+            "bytes": 57840
+          },
+          {
+            "path": "front-lunge/view-2.mp4",
+            "checksum": "baf3467d1c7b64b1b72c2b21ae7d1978e32590d26ed969e079eeeb9ebcf77d89",
+            "bytes": 59261
+          },
+          {
+            "path": "front-lunge/view-3.mp4",
+            "checksum": "4b530f109270bd30cf9ff7381b20919342b84565a043a19a1920a77e580ad6d4",
+            "bytes": 55368
+          },
+          {
+            "path": "front-lunge/view-4.mp4",
+            "checksum": "ca7a900dda9eba9e99c7a09b62efd289b54a1c0999738f45996a186cb77ee7c0",
+            "bytes": 54733
+          },
+          {
+            "path": "front-lunge/view-5.mp4",
+            "checksum": "53e9ee4b8166e8ce46a99cfa87c32f0cb867aeeeb3bbef830fb4b2215614a8ca",
+            "bytes": 60232
+          },
+          {
+            "path": "front-lunge/view-6.mp4",
+            "checksum": "2e9f59b930810918deb6fb52ac6d4661c271967c5bc9a84374a45bd2e8c4e0ce",
+            "bytes": 60116
+          },
+          {
+            "path": "front-lunge/view-7.mp4",
+            "checksum": "04925f0e035cb3105258ab1563d7e01f090c6f3822f35254e277debb2da46955",
+            "bytes": 56622
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/front-lunge.blend"
+      },
+      "renderedAt": "2026-12-28T05:59:29.885Z"
+    },
+    {
+      "id": "reverse-lunge",
+      "nameKo": "런지(스텝/백)",
+      "nameEn": "Reverse Lunge",
+      "category": "lower",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "quadriceps",
+        "gluteus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "descriptionKo": "한 발을 뒤로 빼며 앉았다가 앞발에 힘을 주어 선 자세로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "reverse-lunge/loop.mp4",
+        "posterPath": "reverse-lunge/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 103149,
+        "checksum": "7bd4351e842ba899861c87219145fe213d1b947a8625cc48e13506577ac94b6b",
+        "posterChecksum": "58cd03eb11c61b3c7cf51e9c648e8161ad0d4920c386674cf423d3ea27270bd9",
+        "assetVersion": "7bd4351e842b",
+        "views": [
+          {
+            "path": "reverse-lunge/view-1.mp4",
+            "checksum": "157187e1890911988f423f502a18d873ff5f067148b3dc43df2253f442e979da",
+            "bytes": 50656
+          },
+          {
+            "path": "reverse-lunge/view-2.mp4",
+            "checksum": "2c7fd21c0b7abe34e58195a8ebf0ded02c27c18f9fc4541629c6e7ddc69b07be",
+            "bytes": 54083
+          },
+          {
+            "path": "reverse-lunge/view-3.mp4",
+            "checksum": "1b47fce9e53ad548f2d2cb809d2b594e0a9474a49c4ae90f7a788144690ee870",
+            "bytes": 51866
+          },
+          {
+            "path": "reverse-lunge/view-4.mp4",
+            "checksum": "86cf1dad0887546cd1bceb998187326dff24ae634c0cde3e02d496b01efe6138",
+            "bytes": 51936
+          },
+          {
+            "path": "reverse-lunge/view-5.mp4",
+            "checksum": "93dc72027fa060c699f8bedeba6bc405a7690e7cfc2cb61276b56d3a5905c43b",
+            "bytes": 55066
+          },
+          {
+            "path": "reverse-lunge/view-6.mp4",
+            "checksum": "edd1c4aab1db8ed2d2f684ee75b3e44336c22149d11ee4b440e85c7259e738c7",
+            "bytes": 59751
+          },
+          {
+            "path": "reverse-lunge/view-7.mp4",
+            "checksum": "888480612370ac297ac5702dcde33b85a89cf834ee7c3e47bef09a405276c088",
+            "bytes": 56147
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-lunge.blend"
+      },
+      "renderedAt": "2026-12-28T06:21:41.106Z"
+    },
+    {
+      "id": "deadlift",
+      "nameKo": "데드리프트",
+      "nameEn": "Deadlift",
+      "category": "lower",
+      "equipmentId": "barbell",
+      "equipmentNameKo": "바벨",
+      "primaryMuscles": [
+        "hamstrings",
+        "gluteus"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "descriptionKo": "등을 곧게 유지한 채 바를 정강이 가까이에 두고 바닥에서 들어 올려 선 뒤 다시 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "deadlift/loop.mp4",
+        "posterPath": "deadlift/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 152960,
+        "checksum": "2c91ff17c95cb117941ada159b4eaa6ec1c92288d5898f523ac5d4a85f4da7e2",
+        "posterChecksum": "3afc40a52797600e64ac8fc807311d915471dd19dace40dbbaf83c0bb365114a",
+        "assetVersion": "2c91ff17c95c",
+        "views": [
+          {
+            "path": "deadlift/view-1.mp4",
+            "checksum": "054455cee24e2ebc00b8a7521ec63024af566e1878fd2789da88ee5704dced6f",
+            "bytes": 63823
+          },
+          {
+            "path": "deadlift/view-2.mp4",
+            "checksum": "9f47a4e64b62a916907c0db6e67c503c891e43f228492016813948f9cda24445",
+            "bytes": 77304
+          },
+          {
+            "path": "deadlift/view-3.mp4",
+            "checksum": "d21db47016538f216982944b3fc85e1fa1c9c519c09f375082eee9802a9d09ff",
+            "bytes": 73398
+          },
+          {
+            "path": "deadlift/view-4.mp4",
+            "checksum": "1ea9e8172c7f080513cd8164a4175233f1cf3c57804a5e15c4cead3ba2209657",
+            "bytes": 72626
+          },
+          {
+            "path": "deadlift/view-5.mp4",
+            "checksum": "3e879389de604e6e300f4b2191b579ed2297a51bbefb8a5f17f1c1a5a70fbb51",
+            "bytes": 64924
+          },
+          {
+            "path": "deadlift/view-6.mp4",
+            "checksum": "ffd7cefbf2ec56aca2635d52cbab9698acb1e2044306c4e73cf8d7f52ddbeb5f",
+            "bytes": 83845
+          },
+          {
+            "path": "deadlift/view-7.mp4",
+            "checksum": "b7952853b9b6e0be40f0face1de5dafe48d92e687d06a413322c8960b066bef4",
+            "bytes": 80028
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/deadlift.blend"
+      },
+      "renderedAt": "2026-12-28T06:50:32.102Z"
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "id": "front-lunge",
+  "nameKo": "런지(프론트/포워드)",
+  "nameEn": "Forward Lunge",
+  "category": "lower",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "한 발을 앞으로 크게 내디뎌 앉았다가 앞발로 밀어 선 자세로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "front-lunge/loop.mp4",
+    "posterPath": "front-lunge/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 112998,
+    "checksum": "9c1de3c296f3ece5ae2ec2511e583f55d5dd550b9412250a03029af1b77114f6",
+    "posterChecksum": "652fc4d36d898689b017413480aa2a4d2a61ed789ef1227b5c07da70cb65e693",
+    "assetVersion": "9c1de3c296f3",
+    "views": [
+      {
+        "path": "front-lunge/view-1.mp4",
+        "checksum": "c43dfd24652bac9a63b76c621b845b767e94198aa0ee1b147aba75e95b1ce41b",
+        "bytes": 57840
+      },
+      {
+        "path": "front-lunge/view-2.mp4",
+        "checksum": "baf3467d1c7b64b1b72c2b21ae7d1978e32590d26ed969e079eeeb9ebcf77d89",
+        "bytes": 59261
+      },
+      {
+        "path": "front-lunge/view-3.mp4",
+        "checksum": "4b530f109270bd30cf9ff7381b20919342b84565a043a19a1920a77e580ad6d4",
+        "bytes": 55368
+      },
+      {
+        "path": "front-lunge/view-4.mp4",
+        "checksum": "ca7a900dda9eba9e99c7a09b62efd289b54a1c0999738f45996a186cb77ee7c0",
+        "bytes": 54733
+      },
+      {
+        "path": "front-lunge/view-5.mp4",
+        "checksum": "53e9ee4b8166e8ce46a99cfa87c32f0cb867aeeeb3bbef830fb4b2215614a8ca",
+        "bytes": 60232
+      },
+      {
+        "path": "front-lunge/view-6.mp4",
+        "checksum": "2e9f59b930810918deb6fb52ac6d4661c271967c5bc9a84374a45bd2e8c4e0ce",
+        "bytes": 60116
+      },
+      {
+        "path": "front-lunge/view-7.mp4",
+        "checksum": "04925f0e035cb3105258ab1563d7e01f090c6f3822f35254e277debb2da46955",
+        "bytes": 56622
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/front-lunge.blend"
+  },
+  "renderedAt": "2026-12-28T05:59:29.885Z"
+}

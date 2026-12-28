@@ -1,0 +1,111 @@
+{
+  "exercise": "front-lunge",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    93.644,
+    93.93
+  ],
+  "kneeFlexDeg": [
+    21.994,
+    104.66
+  ],
+  "handTwistDeg": [
+    20.795,
+    21.218
+  ],
+  "loopSeamMaxJointStepM": 0.0007,
+  "unintendedIntersections": {},
+  "muscles": {
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.2606,
+      "lengthMaxM": 0.3501,
+      "relativeChange": 0.2558,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.137,
+        "61": 0.0,
+        "91": 0.137,
+        "120": 0.999
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.2614,
+      "lengthMaxM": 0.2924,
+      "relativeChange": 0.106,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.0,
+        "61": 0.664,
+        "91": 0.0,
+        "120": 0.996
+      }
+    },
+    "quadriceps.L": {
+      "target": true,
+      "lengthMinM": 0.5041,
+      "lengthMaxM": 0.546,
+      "relativeChange": 0.0768,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.086,
+        "31": 0.901,
+        "61": 0.994,
+        "91": 0.901,
+        "120": 0.084
+      }
+    },
+    "quadriceps.R": {
+      "target": true,
+      "lengthMinM": 0.5427,
+      "lengthMaxM": 0.5715,
+      "relativeChange": 0.0504,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.557,
+        "61": 0.0,
+        "91": 0.557,
+        "120": 0.998
+      }
+    },
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4321,
+      "lengthMaxM": 0.4865,
+      "relativeChange": 0.1119,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.896,
+        "31": 0.19,
+        "61": 0.303,
+        "91": 0.19,
+        "120": 0.897
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.387,
+      "lengthMaxM": 0.4381,
+      "relativeChange": 0.1167,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.676,
+        "61": 1.0,
+        "91": 0.676,
+        "120": 0.001
+      }
+    }
+  }
+}

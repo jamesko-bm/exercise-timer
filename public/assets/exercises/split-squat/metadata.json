@@ -1,0 +1,100 @@
+{
+  "id": "split-squat",
+  "nameKo": "런지(스플릿 스쿼트)",
+  "nameEn": "Split Squat",
+  "category": "lower",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "발을 앞뒤로 벌려 고정하고 뒷무릎이 바닥에 가까워질 때까지 곧게 내려갔다가 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "split-squat/loop.mp4",
+    "posterPath": "split-squat/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 88315,
+    "checksum": "3b9691e0f31e3098d92c48aeadf8c9c1dc16769baa4eaa31a71f016c91ee4537",
+    "posterChecksum": "287612f861d1d16ebeda915eb44d1343b18dc3b6cea8592864380bd67c41504e",
+    "assetVersion": "3b9691e0f31e",
+    "views": [
+      {
+        "path": "split-squat/view-1.mp4",
+        "checksum": "fc3987fab0c18bf629d97f7a503afe780b47dfb0a7c29ce12e8c340f0a297b2a",
+        "bytes": 45407
+      },
+      {
+        "path": "split-squat/view-2.mp4",
+        "checksum": "bdd2c48241fd5f83420c722d9cd70328e84dc26f629c787a5a580d70ea0c31db",
+        "bytes": 50090
+      },
+      {
+        "path": "split-squat/view-3.mp4",
+        "checksum": "108b316ca48ae06d4b84c97131085635a30b5836f41e15b3de390d5aaaa0b298",
+        "bytes": 45870
+      },
+      {
+        "path": "split-squat/view-4.mp4",
+        "checksum": "d3a35de2d46278da63b3b95b82e4c687f2d0f4dbad57c7001c60cef30b537449",
+        "bytes": 43468
+      },
+      {
+        "path": "split-squat/view-5.mp4",
+        "checksum": "814e9e9c1da75082aa725efce3e43b1097c34a0c73c9c4e0eef6d986ce3d0145",
+        "bytes": 46580
+      },
+      {
+        "path": "split-squat/view-6.mp4",
+        "checksum": "ede1412f5bfae61de4bce8e2e8f48a5f5dc4050aa0d79fec86cc8755c6e7b7d0",
+        "bytes": 49967
+      },
+      {
+        "path": "split-squat/view-7.mp4",
+        "checksum": "b76a6123dca274ba835e853f59e9513c6f0280c4912e0b166d8c472b48711f06",
+        "bytes": 43457
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/split-squat.blend"
+  },
+  "renderedAt": "2026-12-28T05:38:40.641Z"
+}

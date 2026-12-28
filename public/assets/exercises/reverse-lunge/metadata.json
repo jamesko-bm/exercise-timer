@@ -1,0 +1,100 @@
+{
+  "id": "reverse-lunge",
+  "nameKo": "런지(스텝/백)",
+  "nameEn": "Reverse Lunge",
+  "category": "lower",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "한 발을 뒤로 빼며 앉았다가 앞발에 힘을 주어 선 자세로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "reverse-lunge/loop.mp4",
+    "posterPath": "reverse-lunge/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 103149,
+    "checksum": "7bd4351e842ba899861c87219145fe213d1b947a8625cc48e13506577ac94b6b",
+    "posterChecksum": "58cd03eb11c61b3c7cf51e9c648e8161ad0d4920c386674cf423d3ea27270bd9",
+    "assetVersion": "7bd4351e842b",
+    "views": [
+      {
+        "path": "reverse-lunge/view-1.mp4",
+        "checksum": "157187e1890911988f423f502a18d873ff5f067148b3dc43df2253f442e979da",
+        "bytes": 50656
+      },
+      {
+        "path": "reverse-lunge/view-2.mp4",
+        "checksum": "2c7fd21c0b7abe34e58195a8ebf0ded02c27c18f9fc4541629c6e7ddc69b07be",
+        "bytes": 54083
+      },
+      {
+        "path": "reverse-lunge/view-3.mp4",
+        "checksum": "1b47fce9e53ad548f2d2cb809d2b594e0a9474a49c4ae90f7a788144690ee870",
+        "bytes": 51866
+      },
+      {
+        "path": "reverse-lunge/view-4.mp4",
+        "checksum": "86cf1dad0887546cd1bceb998187326dff24ae634c0cde3e02d496b01efe6138",
+        "bytes": 51936
+      },
+      {
+        "path": "reverse-lunge/view-5.mp4",
+        "checksum": "93dc72027fa060c699f8bedeba6bc405a7690e7cfc2cb61276b56d3a5905c43b",
+        "bytes": 55066
+      },
+      {
+        "path": "reverse-lunge/view-6.mp4",
+        "checksum": "edd1c4aab1db8ed2d2f684ee75b3e44336c22149d11ee4b440e85c7259e738c7",
+        "bytes": 59751
+      },
+      {
+        "path": "reverse-lunge/view-7.mp4",
+        "checksum": "888480612370ac297ac5702dcde33b85a89cf834ee7c3e47bef09a405276c088",
+        "bytes": 56147
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-lunge.blend"
+  },
+  "renderedAt": "2026-12-28T06:21:41.106Z"
+}
