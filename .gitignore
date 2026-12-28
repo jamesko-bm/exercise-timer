@@ -9,3 +9,4 @@ blender/external/
 backup/
 blender/scenes/*.blend
 !blender/scenes/avatar_base.blend
+.vercel/
