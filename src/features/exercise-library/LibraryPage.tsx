@@ -22,7 +22,7 @@ export function LibraryPage() {
   return (
     <section className="card">
       <div className="heading">
-        <h1>운동 동작 라이브러리</h1>
+        <h1>운동 목록</h1>
         <Link to="/dev/assets">개발용 에셋 상태</Link>
       </div>
       {catalogError && <p role="alert" className="banner warn">{catalogError}</p>}

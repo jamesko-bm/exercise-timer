@@ -116,7 +116,7 @@ export function HomePage() {
                 설계 복제
               </button>
               <Link className="btn" to="/admin/exercises">
-                라이브러리
+                운동 목록
               </Link>
             </div>
           </section>

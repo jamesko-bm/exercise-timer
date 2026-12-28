@@ -28,7 +28,7 @@ function Shell() {
           </NavLink>
           <NavLink to="/admin/routines">운동 설계</NavLink>
           <NavLink to="/admin/exercises" end>
-            라이브러리
+            운동 목록
           </NavLink>
           <NavLink to="/settings">설정</NavLink>
         </nav>

@@ -51,7 +51,7 @@ test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', asy
 
   // 미저장 이탈 경고
   await page.getByLabel('프로그램명').fill('바뀐 이름');
-  await page.getByRole('link', { name: '라이브러리' }).click();
+  await page.getByRole('link', { name: '운동 목록' }).click();
   await page.getByRole('button', { name: '계속 편집' }).click();
   await expect(page.getByRole('dialog')).toHaveCount(0);
   await expect(page.getByLabel('프로그램명')).toHaveValue('바뀐 이름');
@@ -306,9 +306,9 @@ test('seed 110초 실시간 완주(가속 없음)', async ({ page }) => {
   await expect(page.getByText('실제 운동 01:30 · 실제 휴식 00:20')).toBeVisible();
 });
 
-test('라이브러리의 재생 버튼을 누르면 운동 영상이 재생된다', async ({ page }) => {
+test('운동 목록의 재생 버튼을 누르면 운동 영상이 재생된다', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '라이브러리' }).click();
+  await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 목록' }).click();
   for (const name of ['레그 익스텐션', '체스트 프레스', '랫 풀다운', '스쿼트', '벤치프레스', '풀업', '달리기']) {
     await page.getByRole('button', { name: `${name} 재생` }).click();
     const video = page.getByRole('dialog').locator('video');
@@ -320,7 +320,7 @@ test('라이브러리의 재생 버튼을 누르면 운동 영상이 재생된�
 
 test('운동 영상을 끌거나 버튼으로 회전해도 재생이 이어진다', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '라이브러리' }).click();
+  await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 목록' }).click();
   await page.getByRole('button', { name: '스쿼트 재생' }).click();
   const area = page.getByTestId('orbit-area');
   const video = area.locator('video');

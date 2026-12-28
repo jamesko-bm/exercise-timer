@@ -115,8 +115,8 @@ export function EditorPage() {
 
   return (
     <div className="editor">
-      <aside className="card library-panel" aria-label="운동 라이브러리">
-        <h2>운동 라이브러리</h2>
+      <aside className="card library-panel" aria-label="운동 목록">
+        <h2>운동 목록</h2>
         <LibraryPicker onAdd={add} />
       </aside>
       <section className="card design-panel">
@@ -242,7 +242,7 @@ export function EditorPage() {
             );
           })}
         </table>
-        {routine.steps.length === 0 && <p>라이브러리에서 운동을 추가해 주세요.</p>}
+        {routine.steps.length === 0 && <p>운동 목록에서 운동을 추가해 주세요.</p>}
 
         {errors.length > 0 && (
           <ul role="alert" className="banner warn">
