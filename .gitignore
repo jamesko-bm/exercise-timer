@@ -10,3 +10,6 @@ backup/
 blender/scenes/*.blend
 !blender/scenes/avatar_base.blend
 .vercel/
+
+.vercel
+.env*

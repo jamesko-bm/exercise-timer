@@ -67,3 +67,7 @@ powershell -ExecutionPolicy Bypass -File scripts\build-assets.ps1
 
 ## 저장소에 없는 파일
 운동 6종의 `.blend`(각 약 50MB), 렌더 프레임, BodyParts3D 원본은 저장소에 넣지 않았습니다. `.blend` 는 `blender/README.md` 의 원본 데이터를 받은 뒤 `build_*.py` 로 다시 만듭니다. 앱 실행에 필요한 영상은 `public/assets/exercises/` 에 포함되어 있습니다.
+
+## 배포
+https://exercise-timer-psi.vercel.app (Vercel 팀 jkc5, 프로젝트 exercise-timer)
+재배포: `npx vercel deploy --prod --scope jkc5` — `.vercelignore` 에 적힌 빌드 파일만 올라갑니다.

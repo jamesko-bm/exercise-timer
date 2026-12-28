@@ -1,0 +1,10 @@
+# 빌드에 필요한 파일만 올린다(기획 자료·Blender 원본·백업 제외)
+/*
+!/src
+!/public
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/vercel.json
