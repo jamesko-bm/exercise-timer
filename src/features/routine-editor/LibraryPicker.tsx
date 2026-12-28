@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useApp } from '../../app/context';
 import { CATEGORY_KO, ExercisePreview, muscleNames, Thumb } from '../../components/ui';
 import type { ExerciseInfo } from '../../types';
+import { useExerciseReorder } from '../exercise-library/useExerciseReorder';
 
 export function LibraryPicker({ onAdd }: { onAdd: (exercise: ExerciseInfo) => void }) {
   const { exercises } = useApp();
@@ -17,6 +18,7 @@ export function LibraryPicker({ onAdd }: { onAdd: (exercise: ExerciseInfo) => vo
       (!category || e.category === category) &&
       (!equipment || e.equipmentNameKo === equipment),
   );
+  const { sort } = useExerciseReorder(found);
   return (
     <div className="picker">
       <div className="filters">
@@ -40,9 +42,12 @@ export function LibraryPicker({ onAdd }: { onAdd: (exercise: ExerciseInfo) => vo
         </button>
       </div>
       {found.length === 0 && <p>검색 결과가 없습니다.</p>}
-      <ul className={list ? 'cards as-list' : 'cards'}>
-        {found.map((e) => (
-          <li key={e.id}>
+      <ul className={list ? 'cards as-list' : 'cards'} data-sort-group>
+        {found.map((e, i) => (
+          <li key={e.id} {...sort.item(i)}>
+            <span {...sort.handle(i)} title="끌어서 순서 변경" aria-hidden="true">
+              ⠿
+            </span>
             <Thumb exercise={e} />
             <div>
               <strong>

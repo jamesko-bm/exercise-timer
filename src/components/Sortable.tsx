@@ -14,6 +14,9 @@ export function useDragSort(onMove: (from: number, to: number) => void) {
       down.preventDefault();
       const group = down.currentTarget.closest('[data-sort-group]');
       let over = from;
+      // 팝업처럼 안에서 스크롤되는 영역이면 그 영역을 함께 움직인다
+      let box = group?.parentElement ?? null;
+      while (box && !(box.scrollHeight > box.clientHeight && (box.tagName === 'DIALOG' || /auto|scroll/.test(getComputedStyle(box).overflowY)))) box = box.parentElement;
       setDrag({ from, over });
       const move = (e: PointerEvent) => {
         const target = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('[data-sort-index]');
@@ -22,8 +25,11 @@ export function useDragSort(onMove: (from: number, to: number) => void) {
           setDrag({ from, over });
         }
         // 화면 끝으로 끌면 함께 스크롤
-        if (e.clientY < 60) window.scrollBy(0, -14);
-        else if (e.clientY > window.innerHeight - 60) window.scrollBy(0, 14);
+        const view = box?.getBoundingClientRect();
+        const top = Math.max(view?.top ?? 0, 0);
+        const bottom = Math.min(view?.bottom ?? window.innerHeight, window.innerHeight);
+        const step = e.clientY < top + 60 ? -14 : e.clientY > bottom - 60 ? 14 : 0;
+        if (step) (box ?? window).scrollBy(0, step);
       };
       const end = (e: PointerEvent) => {
         window.removeEventListener('pointermove', move);

@@ -630,7 +630,44 @@ test('운동 목록: 일련번호와 순서 변경이 저장되고 설계 화면
   await expect(page.locator('.picker li strong').first()).toHaveText('1. 체스트 프레스');
 });
 
+test('운동 목록: 끌어서 순서를 바꾸고 설계 화면의 목록에서도 끌 수 있다', async ({ page }) => {
+  await page.goto('/admin/exercises');
+  const cards = page.locator('.cards.large > li');
+  const titles = page.locator('.cards.large li strong');
+  await expect(titles.first()).toHaveText('1. 레그 익스텐션');
+  await dragTo(page, cards.nth(2).locator('.drag-handle'), cards.nth(0));
+  await expect(titles.nth(1)).toHaveText('2. 레그 익스텐션');
+  const first = (await titles.first().textContent())!;
+  await page.reload();
+  await expect(titles.first()).toHaveText(first);
+
+  await page.goto('/admin/routines/new');
+  const picker = page.locator('.library-panel .cards > li');
+  await expect(picker.first().locator('strong')).toHaveText(first);
+  await dragTo(page, picker.nth(1).locator('.drag-handle'), picker.nth(0));
+  await expect(picker.first().locator('strong')).toHaveText('1. 레그 익스텐션');
+});
+
 test.describe('터치', () => {
+  test('손가락으로 운동 목록의 순서를 바꾼다', async ({ page, context }) => {
+    await page.goto('/admin/exercises');
+    const cards = page.locator('.cards.large > li');
+    const titles = page.locator('.cards.large li strong');
+    await expect(titles.first()).toHaveText('1. 레그 익스텐션');
+    const handle = cards.nth(1).locator('.drag-handle');
+    await handle.scrollIntoViewIfNeeded();
+    const a = (await handle.boundingBox())!;
+    const b = (await cards.nth(0).boundingBox())!;
+    const cdp = await context.newCDPSession(page);
+    const x = a.x + a.width / 2;
+    const y = a.y + a.height / 2;
+    const endY = Math.max(b.y + b.height - 20, 70);
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    for (let i = 1; i <= 6; i++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y: y + ((endY - y) * i) / 6 }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await expect(titles.nth(1)).toHaveText('2. 레그 익스텐션');
+  });
+
   test.use({ hasTouch: true, viewport: { width: 390, height: 844 } });
   test('손가락으로 끌어 순서를 바꾼다', async ({ page, context }) => {
     await page.goto('/admin/routines/new');

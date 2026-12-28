@@ -3,9 +3,10 @@ import { useApp } from '../../app/context';
 import { UpDown } from '../../components/Sortable';
 import { CATEGORY_KO, ExercisePreview, muscleNames, Thumb } from '../../components/ui';
 import type { ExerciseInfo } from '../../types';
+import { useExerciseReorder } from './useExerciseReorder';
 
 export function LibraryPage() {
-  const { exercises, catalogError, setExerciseOrder } = useApp();
+  const { exercises, catalogError } = useApp();
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('');
   const [equipment, setEquipment] = useState('');
@@ -19,14 +20,7 @@ export function LibraryPage() {
       (!equipment || e.equipmentNameKo === equipment) &&
       (!status || (status === 'ready') === (e.status === 'ready')),
   );
-  // 검색·필터 중에는 화면에 보이는 이웃과 자리를 바꾼다
-  const reorder = (from: number, to: number) => {
-    const ids = exercises.map((e) => e.id);
-    const a = ids.indexOf(found[from]!.id);
-    const b = ids.indexOf(found[to]!.id);
-    [ids[a], ids[b]] = [ids[b]!, ids[a]!];
-    setExerciseOrder(ids);
-  };
+  const { swap, sort } = useExerciseReorder(found);
   return (
     <section className="card">
       <div className="heading">
@@ -56,9 +50,9 @@ export function LibraryPage() {
         </select>
       </div>
       {found.length === 0 && <p>검색 결과가 없습니다.</p>}
-      <ul className="cards large">
+      <ul className="cards large" data-sort-group>
         {found.map((e, i) => (
-          <li key={e.id}>
+          <li key={e.id} {...sort.item(i)}>
             <Thumb exercise={e} />
             <div>
               <strong>
@@ -79,7 +73,10 @@ export function LibraryPage() {
               <button type="button" aria-label={`${e.nameKo} 상세`} onClick={() => setPreview({ exercise: e, play: false })}>
                 상세 보기
               </button>
-              <UpDown name={e.nameKo} index={i} count={found.length} onMove={reorder} />
+              <span {...sort.handle(i)} title="끌어서 순서 변경" aria-hidden="true">
+                ⠿
+              </span>
+              <UpDown name={e.nameKo} index={i} count={found.length} onMove={swap} />
             </div>
           </li>
         ))}
