@@ -34,7 +34,7 @@ export interface RoutineStep {
   exerciseId: string;
   workSec: number;
   restSec: number;
-  /** 전체화면 보기 오른쪽 아래에 표시하는 메모 */
+  /** 운동 진행 화면의 안내 패널 아래쪽에 표시하는 메모 */
   memo?: string;
 }
 

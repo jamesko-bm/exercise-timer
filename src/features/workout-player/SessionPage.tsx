@@ -105,7 +105,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const rest = state.phase === 'rest';
   const playing = state.status === 'running' && !rest;
   const src = media.get(step.exerciseId)?.videoUrl;
-  // 휴식 중에는 곧 할 운동의 메모를 보여 준다
+  // 운동 중에는 지금 동작의 메모, 휴식 중에는 곧 할 동작의 메모
   const memo = (rest ? next : step)?.memo?.trim();
   const orbit = useOrbit(video, src, viewsOf(step.exerciseId));
   const seconds = Math.ceil(state.remainingMs / 1000);
@@ -117,7 +117,6 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const total = totals(plan.steps).total * 1000;
   const before = totals(plan.steps.slice(0, state.stepIndex)).total * 1000 + (rest ? step.workSec * 1000 : 0);
   const progress = total ? (before + state.durationMs - state.remainingMs) / total : 0;
-  const doneCount = Object.values(state.outcomes).filter((o) => o === 'completed').length;
 
   // 단계가 바뀌면 첫 프레임부터
   useEffect(() => {
@@ -242,26 +241,16 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         </section>
 
         <aside className="info">
-          <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} ratio={state.durationMs ? state.remainingMs / state.durationMs : 0} />
+          <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} total={state.durationMs / 1000} left={seconds} />
           <div className="info-card" data-testid="info-card">
-            {rest ? (
-              <>
-                <p className="title">{next ? <><small>다음 · </small>{next.name}</> : '다음: 운동 완료'}</p>
-                <p>{next ? `${state.stepIndex + 2}/${plan.steps.length}` : '마무리 휴식'}</p>
-                <p className="sub">완료한 운동 {doneCount}/{plan.steps.length}</p>
-              </>
-            ) : (
-              <>
-                <p className="title">{step.name}</p>
-                <p className="count">
-                  {state.stepIndex + 1}/{plan.steps.length}
-                </p>
-                <p className="sub">
-                  다음: {next?.name ?? '운동 완료'}
-                  <br />
-                  {step.restSec > 0 ? `휴식 예정 ${step.restSec}초` : '휴식 없음'}
-                </p>
-              </>
+            <p className="title">
+              <small>다음: </small>
+              {next?.name ?? '운동 완료'}
+            </p>
+            {memo && (
+              <p className="card-memo" data-testid="memo">
+                <b>메모:</b> {memo}
+              </p>
             )}
           </div>
           <p role="status" aria-live="polite" className="status-line">
@@ -286,12 +275,6 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
             </div>
           )}
           {saveFailed && <p role="alert" className="banner warn">진행 상태를 저장하지 못하고 있습니다.</p>}
-          {focus && memo && (
-            <p className="memo" data-testid="memo">
-              <small>{rest ? '다음 운동 메모' : '메모'}</small>
-              {memo}
-            </p>
-          )}
           <span className="visually-hidden" aria-live="assertive">
             {rest ? '휴식' : `${step.name} 운동`}
           </span>

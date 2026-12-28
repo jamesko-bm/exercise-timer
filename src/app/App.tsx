@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { createBrowserRouter, Link, NavLink, Outlet, RouterProvider } from 'react-router-dom';
+import { applyOrder, EXERCISE_ORDER_KEY, loadOrder, storeOrder } from '../core/order';
 import { loadCatalog } from '../data/catalog';
 import { seedOnce } from '../data/repository';
 import { loadSettings, storeSettings } from '../data/settings';
@@ -62,6 +63,11 @@ const router = createBrowserRouter([
 export function App() {
   const [catalog, setCatalog] = useState<{ exercises: ExerciseInfo[]; error: string | null } | null>(null);
   const [settings, setSettings] = useState<Settings>(loadSettings);
+  const [exerciseOrder, setOrder] = useState(() => loadOrder(EXERCISE_ORDER_KEY));
+  const setExerciseOrder = useCallback((ids: string[]) => {
+    storeOrder(EXERCISE_ORDER_KEY, ids);
+    setOrder(ids);
+  }, []);
   const [failure, setFailure] = useState<string | null>(null);
 
   const reloadCatalog = useCallback(async () => setCatalog(await loadCatalog()), []);
@@ -85,14 +91,15 @@ export function App() {
   const value = useMemo(
     () =>
       catalog && {
-        exercises: catalog.exercises,
+        exercises: applyOrder(catalog.exercises, exerciseOrder, 'last'),
+        setExerciseOrder,
         byId,
         catalogError: catalog.error,
         reloadCatalog,
         settings,
         updateSettings,
       },
-    [catalog, byId, settings, reloadCatalog, updateSettings],
+    [catalog, byId, settings, exerciseOrder, setExerciseOrder, reloadCatalog, updateSettings],
   );
 
   if (failure) return <p role="alert" className="page">{failure}</p>;

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useBlocker, useNavigate, useParams } from 'react-router-dom';
 import { useApp } from '../../app/context';
+import { useDragSort } from '../../components/Sortable';
 import { Modal, Thumb } from '../../components/ui';
 import { formatClock, LIMITS, move, totals, validateRoutine } from '../../core/routine';
 import { db } from '../../data/db';
@@ -45,7 +46,7 @@ export function EditorPage() {
   const [picking, setPicking] = useState(false);
   const [previewing, setPreviewing] = useState(false);
   const [openRest, setOpenRest] = useState<ReadonlySet<string>>(new Set());
-  const dragFrom = useRef<number | null>(null);
+  const sort = useDragSort((from, to) => routine && patch({ steps: move(routine.steps, from, to) }));
   const skipGuard = useRef(false);
 
   useEffect(() => {
@@ -136,7 +137,7 @@ export function EditorPage() {
           운동 추가
         </button>
 
-        <table className="steps">
+        <table className="steps" data-sort-group>
           <thead>
             <tr>
               <th>No</th>
@@ -156,16 +157,11 @@ export function EditorPage() {
               <tbody
                 key={step.id}
                 data-testid="step"
-                onDragOver={(e) => e.preventDefault()}
-                onDrop={(e) => {
-                  e.preventDefault();
-                  if (dragFrom.current !== null) patch({ steps: move(routine.steps, dragFrom.current, i) });
-                  dragFrom.current = null;
-                }}
+                {...sort.item(i)}
               >
                 <tr>
                   <td rowSpan={showRest ? 2 : 1} className="no">
-                    <span className="drag" draggable title="끌어서 순서 변경" onDragStart={() => (dragFrom.current = i)}>
+                    <span {...sort.handle(i)} title="끌어서 순서 변경" aria-hidden="true">
                       ⠿
                     </span>
                     {i + 1}

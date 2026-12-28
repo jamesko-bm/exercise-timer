@@ -5,35 +5,47 @@ interface Props {
   label: string;
   tone: 'work' | 'rest';
   text: string;
-  ratio: number;
+  /** 이번 단계의 전체 시간과 남은 시간(초) */
+  total: number;
+  left: number;
   variant: TimerStyle;
 }
 
-export function Ring({ label, tone, text, ratio, variant }: Props) {
-  const clamped = Math.max(0, Math.min(1, ratio));
+// 상자 하나는 1초. 2분을 넘으면 상자가 너무 작아져 여러 초를 한 칸으로 묶는다.
+const MAX_BOXES = 120;
+
+function boxes(total: number, left: number) {
+  const unit = Math.max(1, Math.ceil(total / MAX_BOXES));
+  return {
+    count: Math.max(1, Math.ceil(total / unit)),
+    lit: Math.ceil(left / unit),
+    level: left <= 5 ? 'red' : left <= 10 ? 'yellow' : 'green',
+  };
+}
+
+export function Ring({ label, tone, text, total, left, variant }: Props) {
+  const bar = boxes(total, left);
   return (
     <div className={`ring ${tone} style-${variant}`} role="timer" aria-label={`${label} ${text}`}>
-      {variant === 'ring' ? <Circle text={text} label={label} ratio={clamped} /> : <Board text={text} label={label} ratio={clamped} variant={variant} />}
+      {variant === 'ring' ? <Circle text={text} label={label} {...bar} /> : <Board text={text} label={label} {...bar} variant={variant} />}
     </div>
   );
 }
 
-function Circle({ label, text, ratio }: { label: string; text: string; ratio: number }) {
-  const r = 88;
-  const length = 2 * Math.PI * r;
+type Boxes = ReturnType<typeof boxes>;
+
+function Circle({ label, text, count, lit, level }: { label: string; text: string } & Boxes) {
+  // 둘레를 칸 수로 나눈 너비(틈 포함)
+  const width = Math.min(12, ((2 * Math.PI * 89) / count) * 0.7);
   return (
     <>
       <svg viewBox="0 0 200 200" aria-hidden="true">
-        <circle cx="100" cy="100" r={r} className="ring-bg" />
-        <circle
-          cx="100"
-          cy="100"
-          r={r}
-          className="ring-fg"
-          strokeDasharray={length}
-          strokeDashoffset={length * (1 - ratio)}
-          transform="rotate(-90 100 100)"
-        />
+        <circle cx="100" cy="100" r="78" className="ring-bg" />
+        <g className={`segments level-${level}`} data-testid="time-bar">
+          {Array.from({ length: count }, (_, i) => (
+            <line key={i} x1="100" y1="2" x2="100" y2="19" strokeWidth={width} transform={`rotate(${((i + 0.5) * 360) / count} 100 100)`} className={i < lit ? 'on' : 'off'} />
+          ))}
+        </g>
       </svg>
       <div className="ring-text">
         <span className="ring-label" data-testid="phase">
@@ -47,8 +59,8 @@ function Circle({ label, text, ratio }: { label: string; text: string; ratio: nu
   );
 }
 
-/** 플립 시계·디지털: 숫자판 + 남은 시간 막대 */
-function Board({ label, text, ratio, variant }: { label: string; text: string; ratio: number; variant: 'flip' | 'digital' }) {
+/** 플립 시계·디지털: 숫자판 + 남은 시간 상자 */
+function Board({ label, text, count, lit, level, variant }: { label: string; text: string; variant: 'flip' | 'digital' } & Boxes) {
   const chars = [...text];
   return (
     <div className="board">
@@ -66,8 +78,10 @@ function Board({ label, text, ratio, variant }: { label: string; text: string; r
           return variant === 'flip' ? <FlipDigit key={key} value={c} /> : <SegmentDigit key={key} value={c} />;
         })}
       </span>
-      <span className="board-bar" aria-hidden="true">
-        <span style={{ width: `${ratio * 100}%` }} />
+      <span className={`board-bar segments level-${level}`} data-testid="time-bar" style={{ gridTemplateColumns: `repeat(${Math.min(count, 30)}, 1fr)` }} aria-hidden="true">
+        {Array.from({ length: count }, (_, i) => (
+          <i key={i} className={i < lit ? 'on' : 'off'} />
+        ))}
       </span>
     </div>
   );

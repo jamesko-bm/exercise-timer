@@ -40,6 +40,7 @@ ul, ol { padding-left: 1.2rem; }
 .program-head .program-toggle { flex: 1; min-width: 0; justify-content: flex-start; gap: .7rem; border: 0; text-align: left; white-space: normal; padding: .4rem; }
 .program-toggle strong, .program-toggle small { display: block; overflow-wrap: anywhere; }
 .program-toggle small { color: var(--muted); }
+.program-toggle .routine-memo { color: var(--ink); white-space: pre-wrap; }
 .program-head > .primary { flex: none; min-width: 80px; }
 .program-body { border-top: 1px solid var(--line); margin-top: .5rem; padding: .6rem .4rem 0; }
 .program-body .routine-memo { margin: 0 0 .5rem; }
@@ -70,7 +71,15 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .steps td.actions { display: table-cell; white-space: nowrap; }
 .steps .actions button { padding: 0 .6rem; margin: 0 .2rem .2rem 0; }
 .memo-input { display: block; width: 100%; min-width: 0; margin-top: .4rem; font-size: .9rem; }
-.drag { cursor: grab; display: block; color: var(--muted); }
+.drag-handle { display: inline-flex; flex: none; align-items: center; justify-content: center; min-width: 36px; min-height: 44px; font-size: 1.3rem; color: var(--muted); cursor: grab; touch-action: none; user-select: none; }
+.drag-handle:active { cursor: grabbing; }
+[data-drag='source'] { opacity: .45; }
+[data-drag='above'] { box-shadow: 0 -4px 0 var(--accent); }
+[data-drag='below'] { box-shadow: 0 4px 0 var(--accent); }
+.updown { display: inline-flex; flex: none; gap: .25rem; }
+.updown button { min-width: 40px; padding: 0 .4rem; }
+.card-actions .updown button { flex: none; }
+.manage-list li > .routine-name { flex: 1 1 180px; }
 .rest-row td { background: #eefaf3; }
 .seconds { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; }
 .seconds input { width: 5rem; text-align: center; }
@@ -111,11 +120,14 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .screen-message { text-align: center; font-size: 2rem; }
 .info { display: flex; flex-direction: column; align-items: center; gap: .8rem; min-width: 0; }
 .ring { position: relative; width: min(100%, 340px, 46dvh); aspect-ratio: 1; }
-.ring svg { width: 100%; height: 100%; }
-.ring-bg { fill: var(--dark); stroke: #5a5a5a; stroke-width: 18; }
-.ring-fg { fill: none; stroke-width: 20; }
-.ring.work .ring-fg { stroke: var(--work); }
-.ring.rest .ring-fg { stroke: var(--rest); }
+.ring > svg { width: 100%; height: 100%; }
+.ring-bg { fill: var(--dark); }
+/* 남은 시간 상자: 전체 녹색, 10초 전 노랑, 5초 전 빨강 */
+.segments { --lit: var(--rest); }
+.segments.level-yellow { --lit: #ffc400; }
+.segments.level-red { --lit: #ff3b30; }
+.segments line.on { stroke: var(--lit); }
+.segments line.off { stroke: #d5d8dd; }
 .ring-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; container-type: inline-size; }
 .ring-label { font-weight: 800; font-size: 9cqw; }
 .ring.work .ring-label { color: var(--work); }
@@ -127,10 +139,10 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .digits { --digit: 30cqw; display: flex; justify-content: center; align-items: center; gap: 2cqw; }
 .digits.long { --digit: 18cqw; }
 .colon { font-size: var(--digit); font-weight: 800; line-height: 1; }
-.board-bar { width: 100%; height: 3cqw; border-radius: 2cqw; background: #5a5a5a; overflow: hidden; }
-.board-bar span { display: block; height: 100%; }
-.ring.work .board-bar span { background: var(--work); }
-.ring.rest .board-bar span { background: var(--rest); }
+.board-bar { display: grid; gap: .6cqw; width: 100%; }
+.board-bar i { height: 4cqw; border-radius: .8cqw; }
+.board-bar i.on { background: var(--lit); }
+.board-bar i.off { background: #5a5a5a; }
 .segment { width: var(--digit); height: calc(var(--digit) * 5 / 3); }
 .segment .off { fill: #454443; }
 .ring.work .segment .on, .ring.work .style-digital .colon { fill: var(--work); }
@@ -153,7 +165,8 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .is-rest .info-card { border-bottom-color: var(--rest); }
 .info-card p { margin: .2rem 0; font-weight: 700; }
 .info-card .title { font-size: 1.7rem; overflow-wrap: anywhere; }
-.info-card .sub { font-weight: 400; color: #d5d5d5; font-size: .9rem; }
+.info-card .title small { font-size: .7em; font-weight: 400; color: #d5d5d5; }
+.info-card .card-memo { margin-top: .5rem; padding-top: .5rem; border-top: 1px solid #5a5a5a; font-weight: 400; font-size: 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 18dvh; overflow: auto; }
 .status-line { margin: 0; min-height: 1.4em; text-align: center; font-weight: 700; }
 .controls { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; padding: .75rem; background: #fff; border-top: 1px solid var(--line); }
 .controls button { min-width: 88px; min-height: 48px; }
@@ -167,14 +180,8 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .player.focus .next-preview video, .player.focus .next-preview img { height: 85dvh; }
 .player.focus .ring { width: min(100%, 420px, 55dvh); }
 .player.focus .info-card { width: min(100%, 420px); }
-/* 메모는 오른쪽 아래, 타이머와 안내는 남는 공간의 가운데 */
 .player.focus .info { align-self: stretch; justify-content: center; }
-.player.focus .info:has(.memo) .ring { margin-top: auto; width: min(100%, 420px, 46dvh); }
-.memo { margin: auto 0 .75rem auto; max-width: 100%; max-height: 24dvh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; background: #fff7d6; border: 1px solid #e8d48a; border-radius: 10px; padding: .5rem .8rem; font-size: 1.15rem; font-weight: 700; }
-.memo small { display: block; font-size: .75rem; font-weight: 400; color: var(--muted); }
-/* 운동 중에는 다음 안내만 */
-.player.focus.is-work .info-card .title, .player.focus.is-work .info-card .count { display: none; }
-.player.focus.is-work .info-card .sub { font-size: 1.3rem; color: #fff; }
+.player.focus .info-card .title { font-size: 1.9rem; }
 .menu-button { position: fixed; top: .6rem; right: .6rem; z-index: 2; background: rgb(255 255 255 / .85); }
 .player.focus .controls { position: fixed; top: 4rem; right: .6rem; bottom: auto; z-index: 2; flex-direction: column; flex-wrap: nowrap; justify-content: flex-start; max-height: calc(100dvh - 4.6rem); overflow: auto; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgb(0 0 0 / .2); }
 .player.focus .controls button { flex: none; min-width: 140px; }
@@ -190,9 +197,9 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 
 /* 시간만 보기: 동작 영상을 숨기고 타이머를 가운데 크게 */
 .player.time-only .stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; align-content: center; }
-.player.time-only .ring, .player.time-only .info:has(.memo) .ring { width: min(90vw, 440px, 50dvh); }
+.player.time-only .ring { width: min(90vw, 440px, 50dvh); }
 .player.time-only .info-card { width: min(100%, 440px); }
-.player.focus.time-only .ring, .player.focus.time-only .info:has(.memo) .ring { width: min(90vw, 62dvh); }
+.player.focus.time-only .ring { width: min(90vw, 62dvh); }
 
 @media (max-width: 1100px) {
   .editor { grid-template-columns: 1fr; }
@@ -215,6 +222,10 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
   .steps tbody { border: 1px solid var(--line); border-radius: 10px; margin-bottom: .6rem; overflow: hidden; }
   .steps td { border: 0; }
   .steps .no { width: auto; text-align: left; font-weight: 700; }
-  .drag { display: none; }
+  .program-head { gap: .25rem; }
+  .program-head .drag-handle { min-width: 28px; }
+  .program-head .updown { flex-direction: column; }
+  .program-head .updown button { min-height: 32px; min-width: 36px; }
+  .program-head > .primary { min-width: 60px; padding: 0 .5rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

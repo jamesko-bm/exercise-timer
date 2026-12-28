@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { useApp } from '../../app/context';
+import { UpDown } from '../../components/Sortable';
 import { CATEGORY_KO, ExercisePreview, muscleNames, Thumb } from '../../components/ui';
 import type { ExerciseInfo } from '../../types';
 
 export function LibraryPage() {
-  const { exercises, catalogError } = useApp();
+  const { exercises, catalogError, setExerciseOrder } = useApp();
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('');
   const [equipment, setEquipment] = useState('');
@@ -18,6 +19,14 @@ export function LibraryPage() {
       (!equipment || e.equipmentNameKo === equipment) &&
       (!status || (status === 'ready') === (e.status === 'ready')),
   );
+  // 검색·필터 중에는 화면에 보이는 이웃과 자리를 바꾼다
+  const reorder = (from: number, to: number) => {
+    const ids = exercises.map((e) => e.id);
+    const a = ids.indexOf(found[from]!.id);
+    const b = ids.indexOf(found[to]!.id);
+    [ids[a], ids[b]] = [ids[b]!, ids[a]!];
+    setExerciseOrder(ids);
+  };
   return (
     <section className="card">
       <div className="heading">
@@ -48,11 +57,14 @@ export function LibraryPage() {
       </div>
       {found.length === 0 && <p>검색 결과가 없습니다.</p>}
       <ul className="cards large">
-        {found.map((e) => (
+        {found.map((e, i) => (
           <li key={e.id}>
             <Thumb exercise={e} />
             <div>
-              <strong>{e.nameKo}</strong> <small>{e.nameEn}</small>
+              <strong>
+                {exercises.indexOf(e) + 1}. {e.nameKo}
+              </strong>{' '}
+              <small>{e.nameEn}</small>
               <small>
                 {e.equipmentNameKo} · {muscleNames(e.primaryMuscles) || CATEGORY_KO[e.category]}
               </small>
@@ -67,6 +79,7 @@ export function LibraryPage() {
               <button type="button" aria-label={`${e.nameKo} 상세`} onClick={() => setPreview({ exercise: e, play: false })}>
                 상세 보기
               </button>
+              <UpDown name={e.nameKo} index={i} count={found.length} onMove={reorder} />
             </div>
           </li>
         ))}

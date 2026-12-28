@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useApp } from '../../app/context';
+import { UpDown, useDragSort } from '../../components/Sortable';
 import { Thumb } from '../../components/ui';
-import { formatClock, totals } from '../../core/routine';
+import { applyOrder, loadOrder, ROUTINE_ORDER_KEY, storeOrder } from '../../core/order';
+import { formatClock, move, totals } from '../../core/routine';
 import { isFinished } from '../../core/timer/machine';
 import { db, type SessionRecord } from '../../data/db';
 import { listRoutines } from '../../data/repository';
@@ -19,11 +21,20 @@ export function HomePage() {
   const [unfinished, setUnfinished] = useState<SessionRecord | null>(null);
 
   const reload = useCallback(async () => {
-    setData(await listRoutines());
+    const listed = await listRoutines();
+    setData({ ...listed, routines: applyOrder(listed.routines, loadOrder(ROUTINE_ORDER_KEY), 'first') });
     const latest = await db.sessions.orderBy('updatedAt').last();
     setUnfinished(latest && !isFinished(latest.state) && latest.state.status !== 'idle' ? latest : null);
   }, []);
   useEffect(() => void reload(), [reload]);
+
+  const reorder = (from: number, to: number) => {
+    if (!data) return;
+    const routines = move(data.routines, from, to);
+    storeOrder(ROUTINE_ORDER_KEY, routines.map((r) => r.id));
+    setData({ ...data, routines });
+  };
+  const sort = useDragSort(reorder);
 
   // 확인 화면 없이 바로 시작. 영상 로드와 오류 처리는 실행 화면이 맡는다.
   const start = async (routine: Routine) => {
@@ -67,14 +78,17 @@ export function HomePage() {
       ) : (
         <section aria-label="프로그램 목록" className="card">
           <h1>운동 프로그램</h1>
-          <ul className="program-list">
+          <ul className="program-list" data-sort-group>
             {data.routines.map((r, i) => {
               const t = totals(r.steps);
               const open = r.id === openId;
               const missing = r.steps.filter((s) => !byId.get(s.exerciseId)?.video);
               return (
-                <li key={r.id}>
+                <li key={r.id} {...sort.item(i)}>
                   <div className="program-head">
+                    <span {...sort.handle(i)} title="끌어서 순서 변경" aria-hidden="true">
+                      ⠿
+                    </span>
                     <button type="button" className="program-toggle" aria-expanded={open} onClick={() => setOpenId(open ? null : r.id)}>
                       <span aria-hidden="true">{open ? '▼' : '▶'}</span>
                       <span>
@@ -84,8 +98,10 @@ export function HomePage() {
                         <small>
                           {r.steps.length}종목 · 총 {formatClock(t.total)} · {new Date(r.updatedAt).toLocaleDateString('ko-KR')} 수정
                         </small>
+                        {r.description && <small className="routine-memo">{r.description}</small>}
                       </span>
                     </button>
+                    <UpDown name={r.name} index={i} count={data.routines.length} onMove={reorder} />
                     <button type="button" className="primary" disabled={missing.length > 0 || starting} onClick={() => void start(r)}>
                       시작
                     </button>
@@ -97,7 +113,6 @@ export function HomePage() {
                   )}
                   {open && (
                     <div className="program-body">
-                      {r.description && <p className="routine-memo">{r.description}</p>}
                       <ol className="step-preview">
                         {r.steps.map((s, n) => (
                           <li key={s.id}>

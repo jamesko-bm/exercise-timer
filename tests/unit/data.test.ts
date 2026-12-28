@@ -1,3 +1,4 @@
+import { applyOrder } from '../../src/core/order';
 import 'fake-indexeddb/auto';
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -117,5 +118,14 @@ describe('manifest', () => {
       data.exercises[0].media.videoPath = path;
       expect(() => parseManifest(data)).toThrow();
     }
+  });
+});
+
+describe('표시 순서', () => {
+  const items = [{ id: 'a' }, { id: 'b' }, { id: 'c' }];
+  it('저장한 순서를 적용하고 새 항목은 지정한 쪽에 둔다', () => {
+    expect(applyOrder(items, ['c', 'a'], 'last').map((i) => i.id)).toEqual(['c', 'a', 'b']);
+    expect(applyOrder(items, ['c', 'a'], 'first').map((i) => i.id)).toEqual(['b', 'c', 'a']);
+    expect(applyOrder(items, [], 'first').map((i) => i.id)).toEqual(['a', 'b', 'c']);
   });
 });

@@ -1,15 +1,24 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { UpDown, useDragSort } from '../../components/Sortable';
 import { Modal } from '../../components/ui';
-import { formatClock, totals } from '../../core/routine';
+import { applyOrder, loadOrder, ROUTINE_ORDER_KEY, storeOrder } from '../../core/order';
+import { formatClock, move, totals } from '../../core/routine';
 import { deleteRoutine, duplicateRoutine, listRoutines } from '../../data/repository';
 import type { Routine } from '../../types';
 
 export function RoutineListPage() {
   const [routines, setRoutines] = useState<Routine[] | null>(null);
   const [doomed, setDoomed] = useState<Routine | null>(null);
-  const reload = useCallback(async () => setRoutines((await listRoutines()).routines), []);
+  const reload = useCallback(async () => setRoutines(applyOrder((await listRoutines()).routines, loadOrder(ROUTINE_ORDER_KEY), 'first')), []);
   useEffect(() => void reload(), [reload]);
+  const reorder = (from: number, to: number) => {
+    if (!routines) return;
+    const next = move(routines, from, to);
+    storeOrder(ROUTINE_ORDER_KEY, next.map((r) => r.id));
+    setRoutines(next);
+  };
+  const sort = useDragSort(reorder);
   if (!routines) return <p>불러오는 중…</p>;
   return (
     <section className="card">
@@ -20,14 +29,18 @@ export function RoutineListPage() {
         </Link>
       </div>
       {routines.length === 0 && <p>저장된 프로그램이 없습니다.</p>}
-      <ul className="manage-list">
+      <ul className="manage-list" data-sort-group>
         {routines.map((r, i) => (
-          <li key={r.id}>
+          <li key={r.id} {...sort.item(i)}>
+            <span {...sort.handle(i)} title="끌어서 순서 변경" aria-hidden="true">
+              ⠿
+            </span>
             <span className="routine-name">
               {i + 1}. <strong>{r.name}</strong> · {r.steps.length}종목 · {formatClock(totals(r.steps).total)}
               {r.description && <small className="routine-memo">{r.description}</small>}
             </span>
             <span className="actions">
+              <UpDown name={r.name} index={i} count={routines.length} onMove={reorder} />
               <Link className="btn" to={`/admin/routines/${r.id}`}>
                 편집
               </Link>
