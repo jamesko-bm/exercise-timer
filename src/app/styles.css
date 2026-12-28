@@ -138,14 +138,23 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .player.focus.is-work .info-card .title, .player.focus.is-work .info-card .count { display: none; }
 .player.focus.is-work .info-card .sub { font-size: 1.3rem; color: #fff; }
 .menu-button { position: fixed; top: .6rem; right: .6rem; z-index: 2; background: rgb(255 255 255 / .85); }
-.player.focus .controls { position: fixed; top: 4rem; right: .6rem; bottom: auto; z-index: 2; flex-direction: column; flex-wrap: nowrap; max-height: calc(100dvh - 4.6rem); overflow: auto; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgb(0 0 0 / .2); }
+.player.focus .controls { position: fixed; top: 4rem; right: .6rem; bottom: auto; z-index: 2; flex-direction: column; flex-wrap: nowrap; justify-content: flex-start; max-height: calc(100dvh - 4.6rem); overflow: auto; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgb(0 0 0 / .2); }
 .player.focus .controls button { flex: none; min-width: 140px; }
 /* 낮은 가로 화면: [메뉴] 자리를 비워 타이머와 겹치지 않게 */
-@media (orientation: landscape) and (max-height: 500px) { .player.focus .stage { padding-right: 5rem; } }
+@media (orientation: landscape) and (max-height: 500px) {
+  .player.focus .stage { padding-right: 5rem; }
+  .player.focus .controls { display: grid; grid-template-columns: 1fr 1fr; }
+}
 @media (orientation: portrait) {
   .player.focus .stage { grid-template-columns: 1fr; grid-template-rows: none; align-content: center; }
   .player.focus .screen video, .player.focus .screen img { height: auto; max-height: 50dvh; }
 }
+
+/* 시간만 보기: 동작 영상을 숨기고 타이머를 가운데 크게 */
+.player.time-only .stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; align-content: center; }
+.player.time-only .ring, .player.time-only .info:has(.memo) .ring { width: min(90vw, 440px, 50dvh); }
+.player.time-only .info-card { width: min(100%, 440px); }
+.player.focus.time-only .ring, .player.focus.time-only .info:has(.memo) .ring { width: min(90vw, 62dvh); }
 
 @media (max-width: 1100px) {
   .editor { grid-template-columns: 1fr; }
@@ -162,7 +171,7 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
   .info-card .title { font-size: 1.3rem; }
   .screen .legend small { display: none; }
   .screen .orbit-bar span { display: none; }
-  .controls button { min-width: 0; flex: 1 1 28%; }
+  .controls button { min-width: 0; flex: 1 1 22%; padding: 0 .3rem; font-size: .9rem; }
   .steps thead { display: none; }
   .steps, .steps tbody, .steps tr, .steps td { display: block; }
   .steps tbody { border: 1px solid var(--line); border-radius: 10px; margin-bottom: .6rem; overflow: hidden; }

@@ -3,6 +3,9 @@ import { useApp } from '../../app/context';
 import { Modal } from '../../components/ui';
 import { type Backup, exportBackup, findConflicts, importBackup, MAX_BACKUP_BYTES, parseBackup } from '../../data/backup';
 
+// 사용자 요청으로 화면에서 숨김. 기능은 남겨 두었으며 true 로 바꾸면 다시 보인다.
+const SHOW_BACKUP: boolean = false;
+
 export function SettingsPage() {
   const { settings, updateSettings, reloadCatalog } = useApp();
   const [message, setMessage] = useState('');
@@ -66,27 +69,31 @@ export function SettingsPage() {
         </select>
       </label>
       <p>탭을 숨기거나 화면을 잠그면 타이머는 자동으로 일시정지합니다. 돌아와서 ‘재개’를 눌러 주세요.</p>
-      <h2>백업과 복원</h2>
-      <p>프로그램·운동 이름·설정을 저장합니다. 업로드한 영상 파일은 백업에 포함되지 않습니다.</p>
-      <div className="actions">
-        <button type="button" onClick={() => void download()}>
-          백업 내려받기
-        </button>
-        <label className="btn">
-          백업 가져오기
-          <input
-            type="file"
-            accept="application/json,.json"
-            aria-label="백업 파일"
-            className="visually-hidden"
-            onChange={(e) => {
-              const file = e.target.files?.[0];
-              e.target.value = '';
-              if (file) void read(file);
-            }}
-          />
-        </label>
-      </div>
+      {SHOW_BACKUP && (
+        <>
+          <h2>백업과 복원</h2>
+          <p>프로그램·운동 이름·설정을 저장합니다. 업로드한 영상 파일은 백업에 포함되지 않습니다.</p>
+          <div className="actions">
+            <button type="button" onClick={() => void download()}>
+              백업 내려받기
+            </button>
+            <label className="btn">
+              백업 가져오기
+              <input
+                type="file"
+                accept="application/json,.json"
+                aria-label="백업 파일"
+                className="visually-hidden"
+                onChange={(e) => {
+                  const file = e.target.files?.[0];
+                  e.target.value = '';
+                  if (file) void read(file);
+                }}
+              />
+            </label>
+          </div>
+        </>
+      )}
       {message && <p role="status" className="banner">{message}</p>}
       {pending && (
         <Modal title="기존 데이터 덮어쓰기" onClose={() => setPending(null)}>

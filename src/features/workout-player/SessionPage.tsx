@@ -87,6 +87,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   // 전체화면 보기: 영상·시간·다음 안내만 남긴다. 전체화면 API 가 없는 기기에서도 배치는 적용한다.
   const [focus, setFocus] = useState(() => !!document.fullscreenElement);
   const [menu, setMenu] = useState(false);
+  const [timeOnly, setTimeOnly] = useState(false);
 
   useEffect(() => {
     const sync = () => {
@@ -178,7 +179,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   };
 
   return (
-    <div className={`player ${rest ? 'is-rest' : 'is-work'} ${focus ? 'focus' : ''}`}>
+    <div className={`player ${rest ? 'is-rest' : 'is-work'} ${focus ? 'focus' : ''} ${timeOnly ? 'time-only' : ''}`}>
       {focus && (
         <button type="button" className="menu-button" aria-expanded={menu} onClick={() => setMenu(!menu)}>
           메뉴
@@ -193,7 +194,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
       </header>
 
       <div className="stage">
-        <section className="screen" aria-label="운동 영상">
+        <section className="screen" aria-label="운동 영상" hidden={timeOnly}>
           <OrbitFrame orbit={orbit} hidden={rest}>
             <video
               ref={video}
@@ -321,6 +322,9 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         </button>
         <button type="button" aria-pressed={!sound} onClick={() => (unlockAudio(), toggleSound())}>
           {sound ? '음소거' : '소리 켜기'}
+        </button>
+        <button type="button" onClick={() => (setTimeOnly(!timeOnly), setMenu(false))}>
+          {timeOnly ? '동작 보기' : '시간만 보기'}
         </button>
         <button type="button" onClick={toggleFocus}>
           {focus ? '전체화면 나가기' : '전체화면'}

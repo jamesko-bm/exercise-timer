@@ -233,16 +233,10 @@ test('운동 등록: 영상 업로드 후 프로그램에서 재생', async ({ p
   await expect.poll(async () => (await videoState(page)).time).toBeGreaterThan(0.3);
 });
 
-test('백업 내려받기와 잘못된 파일 거부', async ({ page }) => {
+test('설정에는 백업과 복원이 보이지 않는다', async ({ page }) => {
   await page.goto('/settings');
-  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: '백업 내려받기' }).click()]);
-  expect(download.suggestedFilename()).toMatch(/exercise-timer-backup-.*\.json/);
-  await page.getByLabel('백업 파일').setInputFiles({ name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from('{"x":1}') });
-  await expect(page.getByRole('status')).toContainText('백업 형식이 아니');
-  const path = await download.path();
-  await page.getByLabel('백업 파일').setInputFiles(path);
-  await page.getByRole('button', { name: '덮어쓰기' }).click();
-  await expect(page.getByRole('status')).toContainText('가져왔습니다');
+  await expect(page.getByRole('heading', { name: '설정' })).toBeVisible();
+  await expect(page.getByText('백업', { exact: false })).toHaveCount(0);
 });
 
 for (const [name, width, height] of [['desktop', 1440, 900], ['tablet', 768, 1024], ['mobile', 390, 844]] as const) {
@@ -415,4 +409,26 @@ test('운동별 메모: 저장되고 전체화면 오른쪽 아래에 표시된�
   await page.getByRole('button', { name: '다음', exact: true }).click();
   await expect(memo).toContainText('다음 운동 메모');
   await expect(memo).toContainText('무릎 주의');
+});
+
+test('시간만 보기: 동작을 숨겨도 타이머는 계속 가고 다시 볼 수 있다', async ({ page }) => {
+  await createRoutine(page, '시간', [['레그 익스텐션', 30, 5], ['스쿼트', 10, 0]]);
+  await start(page);
+  await page.getByRole('button', { name: '시간만 보기' }).click();
+  await expect(video(page)).toBeHidden();
+  const before = await page.getByTestId('time').textContent();
+  await expect(page.getByTestId('time')).not.toHaveText(before!);
+  await page.screenshot({ path: test.info().outputPath('time-only.png') });
+  await page.getByRole('button', { name: '다음', exact: true }).click();
+  await expect(page.getByTestId('phase')).toHaveText('휴식');
+  await expect(page.getByRole('img', { name: '다음 운동 스쿼트' })).toBeHidden();
+  await page.getByRole('button', { name: '전체화면', exact: true }).click();
+  await page.screenshot({ path: test.info().outputPath('time-only-focus.png') });
+  await page.getByRole('button', { name: '메뉴' }).click();
+  await page.getByRole('button', { name: '동작 보기' }).click();
+  await expect(page.getByRole('img', { name: '다음 운동 스쿼트' })).toBeVisible();
+  await page.getByRole('button', { name: '메뉴' }).click();
+  await page.getByRole('button', { name: '휴식 건너뛰기' }).click();
+  await expect(video(page)).toBeVisible();
+  await expect.poll(async () => (await videoState(page)).paused).toBe(false);
 });
