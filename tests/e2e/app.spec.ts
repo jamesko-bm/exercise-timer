@@ -667,3 +667,19 @@ test('준비 메모: 저장되고 준비 중에만 보이며, 없으면 다음 �
   await next();
   await expect(card).toHaveText('메모: 천천히다음: 레그 익스텐션');
 });
+
+test('근육 색상 안내는 설정에만 있고 운동 화면·상세에는 없다', async ({ page }) => {
+  await page.goto('/settings');
+  await expect(page.getByRole('heading', { name: '메모: 근육 색상 안내' })).toBeVisible();
+  await expect(page.getByText('실제 활성도·힘·EMG 아님')).toBeVisible();
+  await page.screenshot({ path: test.info().outputPath('settings-legend.png') });
+  await page.goto('/admin/exercises');
+  await page.getByRole('button', { name: / 상세$/ }).first().click();
+  await expect(page.getByRole('dialog').getByText('주 근육')).toBeVisible();
+  await expect(page.locator('.legend')).toHaveCount(0);
+  await page.goto('/');
+  await page.getByRole('button', { name: '시작', exact: true }).first().click();
+  await expect(page.getByTestId('phase')).toHaveText('남은 시간');
+  await expect(page.locator('.legend')).toHaveCount(0);
+  await expect(page.getByText('EMG')).toHaveCount(0);
+});

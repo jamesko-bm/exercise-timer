@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useApp } from '../../app/context';
 import { OrbitFrame, useOrbit } from '../../components/Orbit';
-import { Modal, MuscleLegend } from '../../components/ui';
+import { Modal } from '../../components/ui';
 import { formatClock, totals } from '../../core/routine';
 import { isFinished, type TimerState } from '../../core/timer/machine';
 import type { RoutineSnapshot, TimerStyle } from '../../types';
@@ -48,7 +48,6 @@ function Session({ sessionId }: { sessionId: string }) {
       wakeLock={settings.wakeLock}
       timeFormat={settings.timeFormat}
       timerStyle={settings.timerStyle}
-      showLegend={(id) => byId.get(id)?.origin === 'builtin'}
       viewsOf={(id) => byId.get(id)?.views}
     />
   );
@@ -76,11 +75,10 @@ interface PlayerProps {
   wakeLock: boolean;
   timeFormat: 'seconds' | 'mmss';
   timerStyle: TimerStyle;
-  showLegend: (exerciseId: string) => boolean;
   viewsOf: (exerciseId: string) => string[] | undefined;
 }
 
-function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, toggleSound, wakeLock, timeFormat, timerStyle, showLegend, viewsOf }: PlayerProps) {
+function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, toggleSound, wakeLock, timeFormat, timerStyle, viewsOf }: PlayerProps) {
   const video = useRef<HTMLVideoElement>(null);
   const stall = useRef<ReturnType<typeof setTimeout>>(undefined);
   const [confirming, setConfirming] = useState(false);
@@ -238,7 +236,6 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
             ) : (
               <p className="screen-message">마무리 준비</p>
             ))}
-          {!rest && showLegend(step.exerciseId) && <MuscleLegend />}
         </section>
 
         <aside className="info">

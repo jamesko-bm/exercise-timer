@@ -115,7 +115,6 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .screen .orbit { position: relative; }
 .screen .orbit-bar { position: absolute; right: .4rem; bottom: .4rem; margin: 0; }
 .screen .orbit-bar span { background: rgb(255 255 255 / .8); border-radius: 6px; padding: 0 .4rem; }
-.screen .legend { justify-content: center; }
 .next-preview p { display: flex; justify-content: center; align-items: center; gap: 1rem; font-weight: 700; }
 .screen-message { text-align: center; font-size: 2rem; }
 .info { display: flex; flex-direction: column; align-items: center; gap: .8rem; min-width: 0; }
@@ -175,7 +174,7 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 
 /* 전체화면 보기: 좌 영상 / 우 시간·다음 안내, 조작은 [메뉴] 안에 */
 .player.focus { height: 100dvh; min-height: 0; overflow: auto; }
-.player.focus > header, .player.focus .legend, .player.focus .orbit-bar, .player.focus .next-preview button { display: none; }
+.player.focus > header, .player.focus .orbit-bar, .player.focus .next-preview button { display: none; }
 .player.focus .stage { grid-template-columns: minmax(0, 70fr) minmax(0, 30fr); grid-template-rows: minmax(0, 1fr); padding: 0 .75rem; align-content: stretch; }
 .player.focus .screen, .player.focus .info { min-width: 0; }
 .player.focus .screen video, .player.focus .screen img { height: 100dvh; max-height: 100dvh; }
@@ -223,7 +222,6 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
   .info { gap: .4rem; }
   .info-card { padding: .5rem; }
   .info-card .title { font-size: 1.3rem; }
-  .screen .legend small { display: none; }
   .screen .orbit-bar span { display: none; }
   .controls button { min-width: 0; flex: 1 1 22%; padding: 0 .3rem; font-size: .9rem; }
   .steps thead { display: none; }

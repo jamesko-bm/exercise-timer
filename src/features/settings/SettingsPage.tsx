@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useApp } from '../../app/context';
-import { Modal } from '../../components/ui';
+import { Modal, MuscleLegend } from '../../components/ui';
 import type { TimerStyle } from '../../types';
 import { type Backup, exportBackup, findConflicts, importBackup, MAX_BACKUP_BYTES, parseBackup } from '../../data/backup';
 
@@ -78,6 +78,9 @@ export function SettingsPage() {
         </select>
       </label>
       <p>탭을 숨기거나 화면을 잠그면 타이머는 자동으로 일시정지합니다. 돌아와서 ‘재개’를 눌러 주세요.</p>
+      <h2>메모: 근육 색상 안내</h2>
+      <p>운동 영상의 근육 색은 근육 길이에 따라 바뀝니다.</p>
+      <MuscleLegend />
       {SHOW_BACKUP && (
         <>
           <h2>백업과 복원</h2>

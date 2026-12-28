@@ -117,7 +117,6 @@ export function ExercisePreview({ exercise, onClose, autoPlay = false }: { exerc
             <br />
             <b>보조 근육</b> {muscleNames(exercise.secondaryMuscles) || '없음'}
           </p>
-          <MuscleLegend />
           <p>
             <small>3D 인체 모델: BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (자세·재질·일부 근육을 이 앱에서 수정·추가)</small>
           </p>
