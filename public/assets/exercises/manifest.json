@@ -1196,6 +1196,394 @@
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/deadlift.blend"
       },
       "renderedAt": "2026-12-28T06:50:32.102Z"
+    },
+    {
+      "id": "barbell-curl",
+      "nameKo": "바벨 컬",
+      "nameEn": "Barbell Curl",
+      "category": "arms",
+      "equipmentId": "barbell",
+      "equipmentNameKo": "바벨",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "선 자세에서 팔꿈치를 몸 옆에 둔 채 바벨을 어깨 쪽으로 말아 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "barbell-curl/loop.mp4",
+        "posterPath": "barbell-curl/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 107419,
+        "checksum": "fe114db07403870b1e7de8e6e98157c49c452332f79f5507021048c02220fe09",
+        "posterChecksum": "7b1532c7921ca36977ce194b055ee4700c6bed9913ba6c12e1955394ce220df1",
+        "assetVersion": "fe114db07403",
+        "views": [
+          {
+            "path": "barbell-curl/view-1.mp4",
+            "checksum": "885f99d346dfeb5d11d63268c15597f3352d203c55787f7d519d84e470bd2e9c",
+            "bytes": 37337
+          },
+          {
+            "path": "barbell-curl/view-2.mp4",
+            "checksum": "cfcb63346416e7fc976454b833d4c169b2a9067bcac45e85ea9bb5ecbc95a103",
+            "bytes": 41965
+          },
+          {
+            "path": "barbell-curl/view-3.mp4",
+            "checksum": "daec4e0ea34583a612eee631dc5a36bda88180f03887fa237c0902c5d70428bc",
+            "bytes": 33777
+          },
+          {
+            "path": "barbell-curl/view-4.mp4",
+            "checksum": "9f5e2c7f4795659e302e067b55dfb198716dd4d1fe84bb12e80eeb1811e671b0",
+            "bytes": 42278
+          },
+          {
+            "path": "barbell-curl/view-5.mp4",
+            "checksum": "62136166f395ae7f64a694f519cf05f0f4ab23ac0cbb92ab53d9365cf532b2d5",
+            "bytes": 38116
+          },
+          {
+            "path": "barbell-curl/view-6.mp4",
+            "checksum": "8696c03c8713ee3ec5365d070ce52759369125b2ff045cc7db384c1b47c2c272",
+            "bytes": 58140
+          },
+          {
+            "path": "barbell-curl/view-7.mp4",
+            "checksum": "b6aa054ef5470b2ead83c7794ebbf851c45690f9cc2bfe06fe1b9b199789146d",
+            "bytes": 48285
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-curl.blend"
+      },
+      "renderedAt": "2026-12-28T07:23:22.076Z"
+    },
+    {
+      "id": "dumbbell-curl",
+      "nameKo": "덤벨 컬",
+      "nameEn": "Dumbbell Curl",
+      "category": "arms",
+      "equipmentId": "dumbbell",
+      "equipmentNameKo": "덤벨",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "손바닥이 위를 향하게 덤벨을 잡고 팔꿈치를 고정한 채 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "dumbbell-curl/loop.mp4",
+        "posterPath": "dumbbell-curl/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 86667,
+        "checksum": "6869ab2aee63cf4ce3e6a0837d3640844cf51483c34ba4d14dc34bf9208ce9f3",
+        "posterChecksum": "146f105b7e05c726f67360fb31d49de17f847accd18c5ac25432cfb657055af9",
+        "assetVersion": "6869ab2aee63",
+        "views": [
+          {
+            "path": "dumbbell-curl/view-1.mp4",
+            "checksum": "ab42e5198ca38732850cfbfe78913200a8e8755a3eb8cf460f13eb9d0f3dd72e",
+            "bytes": 30297
+          },
+          {
+            "path": "dumbbell-curl/view-2.mp4",
+            "checksum": "2d17116bcb465b988637b8197d528a6f4dc9a989e343938ff9ddcbb5891b77a1",
+            "bytes": 31146
+          },
+          {
+            "path": "dumbbell-curl/view-3.mp4",
+            "checksum": "2d70d7823f6d3cefd14612edb1d804e70973c8699c3a1c7224ee2c4fa114e533",
+            "bytes": 26198
+          },
+          {
+            "path": "dumbbell-curl/view-4.mp4",
+            "checksum": "f4b7fcd2eb9103f9ec1c1235a2eae73f199e754f840560cd95a413defece84da",
+            "bytes": 31156
+          },
+          {
+            "path": "dumbbell-curl/view-5.mp4",
+            "checksum": "0e35e2aa665459173c2861f48a76fa227732549b0ab00405a50b7513b1d545e0",
+            "bytes": 30399
+          },
+          {
+            "path": "dumbbell-curl/view-6.mp4",
+            "checksum": "8142a8e013948a6ceef535fcdc3cabfb9930c5aa362b58ed06dfb8586bf51cff",
+            "bytes": 45054
+          },
+          {
+            "path": "dumbbell-curl/view-7.mp4",
+            "checksum": "cbc2e582664d8b80f7afe07401e7dcb778bc8269483ccfed9444dc882e8d4b5a",
+            "bytes": 38529
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-curl.blend"
+      },
+      "renderedAt": "2026-12-28T07:46:00.123Z"
+    },
+    {
+      "id": "hammer-curl",
+      "nameKo": "해머 컬",
+      "nameEn": "Hammer Curl",
+      "category": "arms",
+      "equipmentId": "dumbbell",
+      "equipmentNameKo": "덤벨",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "손바닥이 서로 마주 보게 덤벨을 잡고 그대로 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "hammer-curl/loop.mp4",
+        "posterPath": "hammer-curl/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 96453,
+        "checksum": "b4c52bd1dcce3fa6c0b4a1adaf5308202e69ccfeb1844b5751b0370b72c7fa7f",
+        "posterChecksum": "7af158be2fad9f0c6fc70afd7542f147865509f47903c40175ce6e0ccbb3231d",
+        "assetVersion": "b4c52bd1dcce",
+        "views": [
+          {
+            "path": "hammer-curl/view-1.mp4",
+            "checksum": "0d9eac7188a805a830e5b7b96db61d9e256c02428574e6f8365ac7941fa6a567",
+            "bytes": 36723
+          },
+          {
+            "path": "hammer-curl/view-2.mp4",
+            "checksum": "274993adc352d19d233cf963b3926c2c47d7159ad7e8565a1511504140a9b65d",
+            "bytes": 32810
+          },
+          {
+            "path": "hammer-curl/view-3.mp4",
+            "checksum": "f91b056b0a566ad5fb23512b8aac8eb83994e9f14e58819eb4463a73cbe102d2",
+            "bytes": 29149
+          },
+          {
+            "path": "hammer-curl/view-4.mp4",
+            "checksum": "87195bd6e97b0aa60ec81cd3253b661373badc35ee354f93ebf4547d7752caac",
+            "bytes": 33055
+          },
+          {
+            "path": "hammer-curl/view-5.mp4",
+            "checksum": "29a648d712fba254cd51500bd3019503a03583e745393da1885c5eff16dd3cc9",
+            "bytes": 36516
+          },
+          {
+            "path": "hammer-curl/view-6.mp4",
+            "checksum": "8a98b13d86452e694df56e6889494f070d7425bac104d2b715cb41e7074705fc",
+            "bytes": 50543
+          },
+          {
+            "path": "hammer-curl/view-7.mp4",
+            "checksum": "cb2ebe3de55b166588435a97e092dac8adc4e6cd0c36eb6191681f3e0d930cfa",
+            "bytes": 38416
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hammer-curl.blend"
+      },
+      "renderedAt": "2026-12-28T08:05:58.119Z"
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "nameKo": "인클라인 덤벨 컬",
+      "nameEn": "Incline Dumbbell Curl",
+      "category": "arms",
+      "equipmentId": "dumbbell",
+      "equipmentNameKo": "덤벨·인클라인 벤치",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "기울인 벤치에 기대어 팔을 늘어뜨린 상태에서 덤벨을 말아 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "incline-dumbbell-curl/loop.mp4",
+        "posterPath": "incline-dumbbell-curl/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 96147,
+        "checksum": "b589b18317d2e106c5fdbc5e660965a2849ed748b7b07b146688f9c619ca2196",
+        "posterChecksum": "88c848f7e0f8dc9dcbe3fe7f336c3c218fffc0c6f518e09c93129f8041062304",
+        "assetVersion": "b589b18317d2",
+        "views": [
+          {
+            "path": "incline-dumbbell-curl/view-1.mp4",
+            "checksum": "5efdeeea75016a4e901403d9d3cbb531d84f3cc90b567c2edb61e295f887592d",
+            "bytes": 46668
+          },
+          {
+            "path": "incline-dumbbell-curl/view-2.mp4",
+            "checksum": "f23c43f25075c9141847ef4a687ac98832c177ece1c8e66224be3547f01e854d",
+            "bytes": 42719
+          },
+          {
+            "path": "incline-dumbbell-curl/view-3.mp4",
+            "checksum": "df0a1d80f08497bc1c142de52071e03040f4cf5a3a3fb027779f640f88b875f2",
+            "bytes": 36992
+          },
+          {
+            "path": "incline-dumbbell-curl/view-4.mp4",
+            "checksum": "e0fb05ddb32049a8b4ed792097dbfb84525d55bb76b27df159142f7201954c82",
+            "bytes": 45974
+          },
+          {
+            "path": "incline-dumbbell-curl/view-5.mp4",
+            "checksum": "0d88a179dbfacf876e4845145678362a70fd4af5e5c6e3403902804bd530621b",
+            "bytes": 47450
+          },
+          {
+            "path": "incline-dumbbell-curl/view-6.mp4",
+            "checksum": "723239cd91edde8a824e90c2b3bec8d7fd960ef61782deb4c72970e9c59b4d07",
+            "bytes": 46297
+          },
+          {
+            "path": "incline-dumbbell-curl/view-7.mp4",
+            "checksum": "126be1d07f5028b93725d3bce96fe2d6e6acdebab5bdfa570d3068bc8b5eebfa",
+            "bytes": 42837
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-dumbbell-curl.blend"
+      },
+      "renderedAt": "2026-12-28T08:33:45.634Z"
     }
   ]
 }

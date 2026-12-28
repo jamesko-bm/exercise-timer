@@ -1,16 +1,37 @@
 #!/usr/bin/env bash
-# 추가 동작의 장면 생성 → 검사 → 본 렌더(기본 시점 + 회전 7개). 사용: bash scripts/render-motions.sh <id>...
-# 다시 실행하면 이미 있는 프레임은 건너뛴다. 장면을 고쳤으면 blender/renders/<id> 의 프레임을 먼저 옮기거나 FORCE=1.
-set -euo pipefail
+# 대기열의 동작을 차례로 만든다: 장면 생성 → 검사 → 본 렌더(기본 시점 + 회전 7개).
+# 사용: bash scripts/render-motions.sh [id...]  (인수는 대기열 blender/renders/queue.txt 끝에 추가된다)
+# 실행 중에 queue.txt 에 줄을 더하면 이어서 처리한다. 이미 있는 프레임은 건너뛰고,
+# 한 동작이 두 번 실패하면 FAIL 을 남기고 다음으로 넘어간다. 장면을 고쳤으면 FORCE=1.
+set -uo pipefail
 cd "$(dirname "$0")/.."
 B="${BLENDER_EXE:-/c/Program Files/Blender Foundation/Blender 5.3/blender.exe}"
-for id in "$@"; do
-  start=$(date +%s)
-  "$B" -b --factory-startup --python-exit-code 1 --python blender/scripts/build_motion.py -- --id "$id" --force > /dev/null
-  "$B" -b "blender/scenes/$id.blend" --python-exit-code 1 --python blender/scripts/validate_scene.py > /dev/null
+Q=blender/renders/queue.txt
+mkdir -p blender/renders/logs
+for id in "$@"; do echo "$id" >> "$Q"; done
+
+render_one() {
+  local id=$1 log=blender/renders/logs/$1.log view
+  "$B" -b --factory-startup --python-exit-code 1 --python blender/scripts/build_motion.py -- --id "$id" --force > "$log" 2>&1 || return 1
+  "$B" -b "blender/scenes/$id.blend" --python-exit-code 1 --python blender/scripts/validate_scene.py >> "$log" 2>&1 || return 1
   for view in 0 1 2 3 4 5 6 7; do
     "$B" -b "blender/scenes/$id.blend" --python-exit-code 1 --python blender/scripts/render_exercise.py -- \
-      --exercise "$id" --quality final --view "$view" ${FORCE:+--force} > /dev/null
+      --exercise "$id" --quality final --view "$view" ${FORCE:+--force} >> "$log" 2>&1 || return 1
   done
-  echo "DONE $id $(( $(date +%s) - start ))s"
+  [ "$(find "blender/renders/$id" -path '*frames*' -name '*.png' | wc -l)" -ge 960 ]
+}
+
+line=1
+while id=$(sed -n "${line}p" "$Q" | tr -d '\r') && [ -n "$id" ]; do
+  line=$((line + 1))
+  if [ -z "${FORCE:-}" ] && [ "$(find "blender/renders/$id" -path '*frames*' -name '*.png' 2>/dev/null | wc -l)" -ge 960 ]; then
+    continue
+  fi
+  start=$(date +%s)
+  if render_one "$id" || { echo "RETRY $id"; sleep 20; render_one "$id"; }; then
+    echo "DONE $id $(( $(date +%s) - start ))s"
+  else
+    echo "FAIL $id (blender/renders/logs/$id.log)"
+  fi
 done
+echo QUEUE_EMPTY

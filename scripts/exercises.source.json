@@ -394,5 +394,210 @@
     ],
     "descriptionKo": "어깨너비보다 좁게 바를 잡고 팔꿈치를 몸 가까이 둔 채 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
     "lite": true
+  },
+  {
+    "id": "pec-deck-fly",
+    "nameKo": "팩덱 플라이",
+    "nameEn": "Pec Deck Fly",
+    "category": "chest",
+    "equipmentId": "pec-deck",
+    "equipmentNameKo": "팩덱 머신",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "등을 붙이고 앉아 팔꿈치를 굽힌 채 패드를 가슴 앞으로 모았다가 천천히 벌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "cable-fly",
+    "nameKo": "케이블 플라이",
+    "nameEn": "Cable Fly",
+    "category": "chest",
+    "equipmentId": "cable",
+    "equipmentNameKo": "케이블 머신",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "양쪽 손잡이를 잡고 팔꿈치를 살짝 굽힌 채 큰 원을 그리며 가슴 앞에서 모읍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "push-up",
+    "nameKo": "푸시업",
+    "nameEn": "Push-up",
+    "category": "chest",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "머리부터 발끝까지 곧게 유지하고 가슴이 바닥에 가까워질 때까지 내려갔다가 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "incline-push-up",
+    "nameKo": "인클라인 푸시업",
+    "nameEn": "Incline Push-up",
+    "category": "chest",
+    "equipmentId": "bench",
+    "equipmentNameKo": "벤치",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "벤치를 짚고 몸을 곧게 유지한 채 가슴을 벤치 쪽으로 낮췄다가 밀어냅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "pike-push-up",
+    "nameKo": "파이크 푸시업",
+    "nameEn": "Pike Push-up",
+    "category": "shoulders",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "descriptionKo": "엉덩이를 높이 들고 머리를 손 쪽으로 낮췄다가 어깨 힘으로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "lateral-raise",
+    "nameKo": "레터럴 레이즈",
+    "nameEn": "Lateral Raise",
+    "category": "shoulders",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨",
+    "primaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "덤벨을 잡고 팔을 옆으로 어깨높이까지 들었다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "barbell-shoulder-press",
+    "nameKo": "숄더 프레스(바벨)",
+    "nameEn": "Barbell Shoulder Press",
+    "category": "shoulders",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨",
+    "primaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "descriptionKo": "선 자세에서 바를 쇄골 앞에 두고 머리 위로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "nameKo": "숄더 프레스(덤벨)",
+    "nameEn": "Dumbbell Shoulder Press",
+    "category": "shoulders",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨·벤치",
+    "primaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "descriptionKo": "앉아서 덤벨을 어깨 옆에 두고 머리 위로 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "machine-shoulder-press",
+    "nameKo": "숄더 프레스(머신)",
+    "nameEn": "Machine Shoulder Press",
+    "category": "shoulders",
+    "equipmentId": "shoulder-press-machine",
+    "equipmentNameKo": "숄더 프레스 머신",
+    "primaryMuscles": [
+      "anterior_deltoid"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "descriptionKo": "등을 붙이고 앉아 손잡이를 머리 위로 밀었다가 어깨 높이로 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "incline-barbell-press",
+    "nameKo": "인클라인 프레스(바벨)",
+    "nameEn": "Incline Barbell Press",
+    "category": "chest",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨·인클라인 벤치",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "기울인 벤치에 누워 바를 윗가슴 위에서 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "nameKo": "인클라인 프레스(덤벨)",
+    "nameEn": "Incline Dumbbell Press",
+    "category": "chest",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨·인클라인 벤치",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "기울인 벤치에 누워 덤벨을 가슴 옆에서 위로 모으며 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "incline-machine-press",
+    "nameKo": "인클라인 프레스(머신)",
+    "nameEn": "Incline Machine Press",
+    "category": "chest",
+    "equipmentId": "incline-press-machine",
+    "equipmentNameKo": "인클라인 프레스 머신",
+    "primaryMuscles": [
+      "pectoralis_major"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "anterior_deltoid"
+    ],
+    "descriptionKo": "기울인 등받이에 기대어 손잡이를 위앞으로 밀었다가 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "reverse-pec-deck",
+    "nameKo": "리버스 펙덱 플라이",
+    "nameEn": "Reverse Pec Deck Fly",
+    "category": "shoulders",
+    "equipmentId": "pec-deck",
+    "equipmentNameKo": "팩덱 머신",
+    "primaryMuscles": [
+      "upper_back"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "패드에 가슴을 대고 앉아 팔을 뒤로 벌렸다가 천천히 모읍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "exercise": "hammer-curl",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    25.227,
+    132.426
+  ],
+  "kneeFlexDeg": [
+    21.555,
+    21.586
+  ],
+  "handTwistDeg": [
+    71.4,
+    82.265
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "biceps.L": {
+      "target": true,
+      "lengthMinM": 0.2635,
+      "lengthMaxM": 0.3294,
+      "relativeChange": 0.2001,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.521,
+        "61": 1.0,
+        "91": 0.521,
+        "120": 0.0
+      }
+    },
+    "biceps.R": {
+      "target": true,
+      "lengthMinM": 0.2643,
+      "lengthMaxM": 0.3301,
+      "relativeChange": 0.1994,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.512,
+        "61": 1.0,
+        "91": 0.512,
+        "120": 0.0
+      }
+    }
+  }
+}
