@@ -1,0 +1,98 @@
+{
+  "id": "stiff-leg-deadlift",
+  "nameKo": "스티프 레그 데드리프트",
+  "nameEn": "Stiff-leg Deadlift",
+  "category": "legs",
+  "equipmentId": "barbell",
+  "equipmentNameKo": "바벨",
+  "primaryMuscles": [
+    "hamstrings",
+    "gluteus"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "무릎을 거의 편 채 엉덩이를 접어 바를 다리를 따라 내렸다가 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "stiff-leg-deadlift/loop.mp4",
+    "posterPath": "stiff-leg-deadlift/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 139103,
+    "checksum": "2e686f33cbea3ed7d885b7bbe88351c0fe6aedc1772e7d7aa78c914011b2888b",
+    "posterChecksum": "09df8d2b89d04516b8dc8c6a27a54fbdf50b8ed2b2f15ac0b41bd60fcf6701a1",
+    "assetVersion": "2e686f33cbea",
+    "views": [
+      {
+        "path": "stiff-leg-deadlift/view-1.mp4",
+        "checksum": "72a731fa83548e08da3f11da9ade08ee7f7237f86a40bbad121f986fb4637579",
+        "bytes": 63676
+      },
+      {
+        "path": "stiff-leg-deadlift/view-2.mp4",
+        "checksum": "1358d3535d3b8576f7804bb4ecaf9f88a16388ee58ebe6cadf02903ac5d5c8be",
+        "bytes": 70377
+      },
+      {
+        "path": "stiff-leg-deadlift/view-3.mp4",
+        "checksum": "37760e300054093f8202f2c995b515d64ce815c1d3cf2b458928cef5d0ba60e6",
+        "bytes": 66715
+      },
+      {
+        "path": "stiff-leg-deadlift/view-4.mp4",
+        "checksum": "19f6a98ce63d3e644a76682548118e45a90b00ae075e4d020e7fbe3685f9ef65",
+        "bytes": 66731
+      },
+      {
+        "path": "stiff-leg-deadlift/view-5.mp4",
+        "checksum": "1e65996848c02bdc36aa61ab62eff79c23db54245ab4b34da7764e492858bd03",
+        "bytes": 63100
+      },
+      {
+        "path": "stiff-leg-deadlift/view-6.mp4",
+        "checksum": "8fde74799cb912cabefb5dcbb77b5eeac7e77242e85a4d013e8eb543b1ab42c8",
+        "bytes": 75813
+      },
+      {
+        "path": "stiff-leg-deadlift/view-7.mp4",
+        "checksum": "34f88a81ece731fb40dc87ab7ef56caeaed777ee910f1c3d4a4dadd94003590b",
+        "bytes": 72305
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/stiff-leg-deadlift.blend"
+  },
+  "renderedAt": "2026-12-28T20:35:13.506Z"
+}

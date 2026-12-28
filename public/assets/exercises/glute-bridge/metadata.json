@@ -1,0 +1,99 @@
+{
+  "id": "glute-bridge",
+  "nameKo": "브릿지",
+  "nameEn": "Glute Bridge",
+  "category": "legs",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "누워서 무릎을 세우고 엉덩이를 들어 몸통과 허벅지를 일직선으로 만듭니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "glute-bridge/loop.mp4",
+    "posterPath": "glute-bridge/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 132048,
+    "checksum": "1157f3f7d6df2084995b0dd6813cbd8f01dbc5d996de03d991d6a011e9c8b140",
+    "posterChecksum": "065c9618796c2d7fa9cd6dae71fcb204040aad4d2feee6933689832417bbffb6",
+    "assetVersion": "1157f3f7d6df",
+    "views": [
+      {
+        "path": "glute-bridge/view-1.mp4",
+        "checksum": "3d1f4d365d4935996469a9a6e6936c6309de074ecb7eb1510004b31687d47e0e",
+        "bytes": 66279
+      },
+      {
+        "path": "glute-bridge/view-2.mp4",
+        "checksum": "c54e64523e245160a9b2822e6f64df4d6ee846a0242e0699dc09ad694b9d901a",
+        "bytes": 54934
+      },
+      {
+        "path": "glute-bridge/view-3.mp4",
+        "checksum": "e993aadf67e6d96e27d328c9640733923dd7ff5a4f81959672acdf6a8d89293e",
+        "bytes": 54541
+      },
+      {
+        "path": "glute-bridge/view-4.mp4",
+        "checksum": "0e832d21d48708c5710fcace2fa5b3d2ebaf59d6dee732de6f449e916d27a491",
+        "bytes": 64992
+      },
+      {
+        "path": "glute-bridge/view-5.mp4",
+        "checksum": "0137ab2db6b22c823d9095010eb63d5ceb2e738ea6836166f277ac08ae1f66e7",
+        "bytes": 66724
+      },
+      {
+        "path": "glute-bridge/view-6.mp4",
+        "checksum": "7a31487a9fb574b240aa053fc407bd913885554fbce000f413b8efad01cd603f",
+        "bytes": 56416
+      },
+      {
+        "path": "glute-bridge/view-7.mp4",
+        "checksum": "eb484d22a4186dab4b6987ee0174fd877a700631cb7fe1ae7aac544104fefb55",
+        "bytes": 53243
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/glute-bridge.blend"
+  },
+  "renderedAt": "2026-12-28T21:18:40.859Z"
+}

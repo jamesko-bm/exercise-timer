@@ -28,7 +28,7 @@ async function createRoutine(page: Page, name: string, specs: [string, number, n
   await page.goto('/admin/routines/new');
   await page.getByLabel('프로그램명').fill(name);
   for (const [i, [exercise, work, rest]] of specs.entries()) {
-    await page.getByRole('button', { name: `${exercise} 추가` }).click();
+    await page.getByRole('button', { name: `${exercise} 추가`, exact: true }).click();
     await setTime(page, `${i + 1}번 운동 시간`, work);
     if (rest) {
       await page.getByRole('button', { name: `${i + 1}번 준비 삽입` }).click();
@@ -376,7 +376,7 @@ test('운동 목록의 재생 버튼을 누르면 운동 영상이 재생된다'
   await page.goto('/');
   await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 목록' }).click();
   for (const name of ['레그 익스텐션', '체스트 프레스', '랫 풀다운', '스쿼트', '벤치프레스', '풀업', '달리기']) {
-    await page.getByRole('button', { name: `${name} 재생` }).click();
+    await page.getByRole('button', { name: `${name} 재생`, exact: true }).click();
     const video = page.getByRole('dialog').locator('video');
     await expect.poll(() => video.evaluate((v: HTMLVideoElement) => !v.paused && v.currentTime > 0.3)).toBe(true);
     await page.getByRole('button', { name: '닫기' }).click();
@@ -387,7 +387,7 @@ test('운동 목록의 재생 버튼을 누르면 운동 영상이 재생된다'
 test('운동 영상을 끌거나 버튼으로 회전해도 재생이 이어진다', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 목록' }).click();
-  await page.getByRole('button', { name: '스쿼트 재생' }).click();
+  await page.getByRole('button', { name: '스쿼트 재생', exact: true }).click();
   const area = page.getByTestId('orbit-area');
   const video = area.locator('video');
   const playing = () => video.evaluate((v: HTMLVideoElement) => !v.paused && v.readyState >= 2);
@@ -674,7 +674,7 @@ test.describe('터치', () => {
     await page.getByLabel('프로그램명').fill('터치');
     for (const name of ['레그 익스텐션', '스쿼트']) {
       await page.getByRole('button', { name: '운동 추가', exact: true }).click();
-      await page.getByRole('button', { name: `${name} 추가` }).click();
+      await page.getByRole('button', { name: `${name} 추가`, exact: true }).click();
     }
     await page.getByRole('button', { name: '저장' }).click();
     await expect(page.getByText('저장했습니다.')).toBeVisible();

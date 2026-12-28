@@ -1,0 +1,100 @@
+{
+  "id": "leg-press",
+  "nameKo": "레그 프레스",
+  "nameEn": "Leg Press",
+  "category": "legs",
+  "equipmentId": "leg-press-machine",
+  "equipmentNameKo": "레그 프레스 머신",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "발판에 발을 두고 무릎을 굽혔다가 밀어내되 무릎을 잠그지 않습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "leg-press/loop.mp4",
+    "posterPath": "leg-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 86878,
+    "checksum": "46446150216173318dd1ee090a72dffb2991cd3f848d6b2b06ab4b0f70c1d3a6",
+    "posterChecksum": "e83969e695f71324b4f16cbb14bce2642bd454c1f215719c2e8d79b62047e66a",
+    "assetVersion": "464461502161",
+    "views": [
+      {
+        "path": "leg-press/view-1.mp4",
+        "checksum": "5dc08dc20e74a643e646f711dcb44bd5a9988f7323bd5cc9ad625abfc99da3d4",
+        "bytes": 49097
+      },
+      {
+        "path": "leg-press/view-2.mp4",
+        "checksum": "698001fe48b8d40ed4b7dececcdbd9d5dd1277c424036205b64ea5c205edbb4c",
+        "bytes": 43743
+      },
+      {
+        "path": "leg-press/view-3.mp4",
+        "checksum": "f26b6a2e97f3925d99c7c761d037116ba9c502b658a755da4884be133f0968fc",
+        "bytes": 41248
+      },
+      {
+        "path": "leg-press/view-4.mp4",
+        "checksum": "57d3aa616f152b6ba325298430e6a2c92b6a00490b4e76ff279fbd1eb0d31df4",
+        "bytes": 48845
+      },
+      {
+        "path": "leg-press/view-5.mp4",
+        "checksum": "dc57b055c0798f1b2e9cd6f96558cf8361aaad17e117f14abd409ca041635de5",
+        "bytes": 46301
+      },
+      {
+        "path": "leg-press/view-6.mp4",
+        "checksum": "3996d9f92ce25e87424c0f380bc4eacee3eac1dd001fe54e876b1832bb21440b",
+        "bytes": 38428
+      },
+      {
+        "path": "leg-press/view-7.mp4",
+        "checksum": "276c6ac3c503dc7f23172214058cb712608a25551dd4112ab44cfca7599ab723",
+        "bytes": 39066
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-press.blend"
+  },
+  "renderedAt": "2026-12-28T19:52:22.682Z"
+}

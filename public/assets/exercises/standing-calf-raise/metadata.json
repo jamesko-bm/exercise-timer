@@ -1,0 +1,97 @@
+{
+  "id": "standing-calf-raise",
+  "nameKo": "스탠딩 카프 레이즈",
+  "nameEn": "Standing Calf Raise",
+  "category": "legs",
+  "equipmentId": "dumbbell",
+  "equipmentNameKo": "덤벨·발판",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "발 앞부분을 발판에 올리고 뒤꿈치를 최대한 들었다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "standing-calf-raise/loop.mp4",
+    "posterPath": "standing-calf-raise/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 77094,
+    "checksum": "8a01af36aab539a272f6f1b770082906a383fe0595541260567f60a8b876c9ab",
+    "posterChecksum": "0f931ddf90fe5b766118127e6bd5c42c3dd1d40ce2e53b3b21a2889ef3fc0818",
+    "assetVersion": "8a01af36aab5",
+    "views": [
+      {
+        "path": "standing-calf-raise/view-1.mp4",
+        "checksum": "be504b1284972db6496126306fe8d94dde4a173d728b791e8c8bfda0c83da4d2",
+        "bytes": 45593
+      },
+      {
+        "path": "standing-calf-raise/view-2.mp4",
+        "checksum": "4763c0b13f9dfb792ca5438de0ebf1a7e122df8364d130d46addc0d1a736d66c",
+        "bytes": 41154
+      },
+      {
+        "path": "standing-calf-raise/view-3.mp4",
+        "checksum": "29cdabe46fab25e1b00335d08ecb9b4067fc0b5954d4012b6056d0d9bd56f3ef",
+        "bytes": 42762
+      },
+      {
+        "path": "standing-calf-raise/view-4.mp4",
+        "checksum": "555ac74dca00949979ee1d8b6efdaf423cb4970b7d0f42ae5aed9c9c65ada5ce",
+        "bytes": 38388
+      },
+      {
+        "path": "standing-calf-raise/view-5.mp4",
+        "checksum": "cfca485f87be20662329280f85bfb90635dfc5ec21b53a0a8554c7f4dde03a4d",
+        "bytes": 44708
+      },
+      {
+        "path": "standing-calf-raise/view-6.mp4",
+        "checksum": "7d99c04834fb6faeca84e3368c4336c246607b96c6c1237567b912eb07898431",
+        "bytes": 39493
+      },
+      {
+        "path": "standing-calf-raise/view-7.mp4",
+        "checksum": "67c801eaa47f223a69e021682918ac54088990d533ff1e8fd54490b28b6d211d",
+        "bytes": 43135
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/standing-calf-raise.blend"
+  },
+  "renderedAt": "2026-12-28T18:51:19.818Z"
+}

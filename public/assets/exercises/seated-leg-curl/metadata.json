@@ -1,0 +1,97 @@
+{
+  "id": "seated-leg-curl",
+  "nameKo": "시티드 레그 컬",
+  "nameEn": "Seated Leg Curl",
+  "category": "legs",
+  "equipmentId": "leg-curl-machine",
+  "equipmentNameKo": "레그 컬 머신",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "앉아서 허벅지를 고정하고 발목 패드를 뒤아래로 당겼다가 천천히 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "seated-leg-curl/loop.mp4",
+    "posterPath": "seated-leg-curl/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 108243,
+    "checksum": "4fbdabc7286258530306048379a5fcc767f4b12f6b092cf220514f772beba78c",
+    "posterChecksum": "cba041b49f116a71a207ad4a476076946268c006bd122151c7957cf680fe21ac",
+    "assetVersion": "4fbdabc72862",
+    "views": [
+      {
+        "path": "seated-leg-curl/view-1.mp4",
+        "checksum": "59aa7e0604411b58793293308406492e8399e43f82456fbd958f784f9878106f",
+        "bytes": 47190
+      },
+      {
+        "path": "seated-leg-curl/view-2.mp4",
+        "checksum": "615939ae01cc352ec42e321be05acf920eab4dc64263d5ded1caf2a910efb8b9",
+        "bytes": 36522
+      },
+      {
+        "path": "seated-leg-curl/view-3.mp4",
+        "checksum": "5fe30d6cac3eb04fb17ce5a533cf8c9a08612d9fbdd629028be0ee9d2cb14fc7",
+        "bytes": 31787
+      },
+      {
+        "path": "seated-leg-curl/view-4.mp4",
+        "checksum": "b135c564cda3536639770158ac6b9ff210a9e24cd1cabbe610b7d23df41c7dfe",
+        "bytes": 47812
+      },
+      {
+        "path": "seated-leg-curl/view-5.mp4",
+        "checksum": "4c5fc42b5bca93b3dc006622ead9401c533a9680d184eabacf09a7ae582fdf57",
+        "bytes": 53676
+      },
+      {
+        "path": "seated-leg-curl/view-6.mp4",
+        "checksum": "2041a3cbb4c6cac4ea1bb7d9ff772ee3be7e5e2a2003b115fc5a06b4e5797e89",
+        "bytes": 58848
+      },
+      {
+        "path": "seated-leg-curl/view-7.mp4",
+        "checksum": "0cb0a9b624218b71030023f4c9a04b0583f5c5f7f35d1623b1bf15f2bddfa1ce",
+        "bytes": 57277
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/seated-leg-curl.blend"
+  },
+  "renderedAt": "2026-12-28T19:31:53.627Z"
+}
