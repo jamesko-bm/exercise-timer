@@ -131,7 +131,7 @@ export function EditorPage() {
           <textarea rows={3} value={routine.description} maxLength={500} onChange={(e) => patch({ description: e.target.value })} />
         </label>
         <p className="totals" data-testid="totals">
-          운동 {sum.work}초 · 휴식 {sum.rest}초 · 전체 {sum.total}초 ({formatClock(sum.total)})
+          운동 {sum.work}초 · 준비 {sum.rest}초 · 전체 {sum.total}초 ({formatClock(sum.total)})
         </p>
         <button type="button" className="only-narrow primary" onClick={() => setPicking(true)}>
           운동 추가
@@ -143,7 +143,7 @@ export function EditorPage() {
               <th>No</th>
               <th>운동명</th>
               <th>소요 시간(초)</th>
-              <th>휴식 삽입</th>
+              <th>준비 삽입</th>
               <th>작업</th>
             </tr>
           </thead>
@@ -185,14 +185,14 @@ export function EditorPage() {
                   <td>
                     <button
                       type="button"
-                      aria-label={`${label} 휴식 삽입`}
+                      aria-label={`${label} 준비 삽입`}
                       disabled={showRest}
                       onClick={() => {
                         setOpenRest(new Set([...openRest, step.id]));
                         patchStep(i, { restSec: 10 });
                       }}
                     >
-                      [＋] 휴식
+                      [＋] 준비
                     </button>
                   </td>
                   <td className="actions">
@@ -216,20 +216,31 @@ export function EditorPage() {
                 </tr>
                 {showRest && (
                   <tr className="rest-row">
-                    <td className="name">{isLast ? '마무리 휴식' : '휴식'}</td>
+                    <td className="name">
+                      {isLast ? '마무리 준비' : '준비'}
+                      <textarea
+                        className="memo-input"
+                        aria-label={`${label} 준비 메모`}
+                        placeholder="준비 메모 (예: 물 마시기)"
+                        rows={2}
+                        maxLength={LIMITS.memoMax}
+                        value={step.restMemo ?? ''}
+                        onChange={(e) => patchStep(i, { restMemo: e.target.value })}
+                      />
+                    </td>
                     <td>
-                      <Seconds label={`${label} 휴식 시간`} value={step.restSec} min={LIMITS.restMin} max={LIMITS.restMax} onChange={(restSec) => patchStep(i, { restSec })} />
+                      <Seconds label={`${label} 준비 시간`} value={step.restSec} min={LIMITS.restMin} max={LIMITS.restMax} onChange={(restSec) => patchStep(i, { restSec })} />
                     </td>
                     <td colSpan={2}>
                       <button
                         type="button"
-                        aria-label={`${label} 휴식 삭제`}
+                        aria-label={`${label} 준비 삭제`}
                         onClick={() => {
                           setOpenRest(new Set([...openRest].filter((x) => x !== step.id)));
-                          patchStep(i, { restSec: 0 });
+                          patchStep(i, { restSec: 0, restMemo: undefined });
                         }}
                       >
-                        휴식 삭제
+                        준비 삭제
                       </button>
                     </td>
                   </tr>
@@ -276,7 +287,7 @@ export function EditorPage() {
               <li key={s.id}>
                 <Thumb exercise={byId.get(s.exerciseId)} />
                 <span>
-                  {byId.get(s.exerciseId)?.nameKo} · 운동 {s.workSec}초{s.restSec > 0 ? ` → 휴식 ${s.restSec}초` : ''}
+                  {byId.get(s.exerciseId)?.nameKo} · 운동 {s.workSec}초{s.restSec > 0 ? ` → 준비 ${s.restSec}초` : ''}
                 </span>
               </li>
             ))}

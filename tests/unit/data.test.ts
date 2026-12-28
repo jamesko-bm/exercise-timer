@@ -22,7 +22,7 @@ const known = new Set(['leg-extension', 'chest-press', 'lat-pulldown']);
 describe('루틴 계산·검증', () => {
   it('샘플 합계 90/20/110', () => expect(totals(SAMPLE_STEPS)).toEqual({ work: 90, rest: 20, total: 110 }));
   it('분:초 표시', () => expect([formatClock(18), formatClock(3600)]).toEqual(['00:18', '60:00']));
-  it('순서를 바꾸면 운동과 휴식이 함께 이동', () => {
+  it('순서를 바꾸면 운동과 준비이 함께 이동', () => {
     expect(move(SAMPLE_STEPS, 2, 0).map((s) => [s.exerciseId, s.restSec])).toEqual([
       ['lat-pulldown', 0],
       ['leg-extension', 10],
@@ -37,7 +37,7 @@ describe('루틴 계산·검증', () => {
     ['운동 0초', { steps: [{ id: 'x', exerciseId: 'leg-extension', workSec: 0, restSec: 0 }] }],
     ['운동 3601초', { steps: [{ id: 'x', exerciseId: 'leg-extension', workSec: 3601, restSec: 0 }] }],
     ['소수 초', { steps: [{ id: 'x', exerciseId: 'leg-extension', workSec: 1.5, restSec: 0 }] }],
-    ['음수 휴식', { steps: [{ id: 'x', exerciseId: 'leg-extension', workSec: 1, restSec: -1 }] }],
+    ['음수 준비', { steps: [{ id: 'x', exerciseId: 'leg-extension', workSec: 1, restSec: -1 }] }],
     ['빈 입력', { steps: [{ id: 'x', exerciseId: 'leg-extension', workSec: NaN, restSec: 0 }] }],
     ['없는 종목', { steps: [{ id: 'x', exerciseId: 'nope', workSec: 1, restSec: 0 }] }],
   ])('%s 거부', (_, change) => expect(validateRoutine({ ...valid(), ...change }, known, []).length).toBeGreaterThan(0));

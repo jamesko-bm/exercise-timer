@@ -121,14 +121,15 @@ export function HomePage() {
                             <span>
                               <strong>{byId.get(s.exerciseId)?.nameKo ?? '알 수 없는 종목'}</strong>
                               <br />
-                              운동 {s.workSec}초{s.restSec > 0 ? ` · 휴식 ${s.restSec}초` : ''}
+                              운동 {s.workSec}초{s.restSec > 0 ? ` · 준비 ${s.restSec}초` : ''}
                               {s.memo && <small className="routine-memo">{s.memo}</small>}
+                              {s.restSec > 0 && s.restMemo && <small className="routine-memo">준비: {s.restMemo}</small>}
                             </span>
                           </li>
                         ))}
                       </ol>
                       <p className="totals">
-                        운동 {t.work}초 · 휴식 {t.rest}초 · 전체 {t.total}초
+                        운동 {t.work}초 · 준비 {t.rest}초 · 전체 {t.total}초
                       </p>
                     </div>
                   )}

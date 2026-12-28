@@ -52,7 +52,7 @@ describe('타이머 상태 기계', () => {
     expect(s.events.filter((e) => e.type === 'completed')).toHaveLength(5);
   });
 
-  it('1초 운동 / 0초 휴식 / 동일 운동 반복', () => {
+  it('1초 운동 / 0초 준비 / 동일 운동 반복', () => {
     const p = plan(['a', 1, 0], ['a', 1, 0]);
     let s = apply(p, started(p), tick(1_000));
     expect([s.stepIndex, s.phase, s.status]).toEqual([1, 'work', 'running']);
@@ -60,7 +60,7 @@ describe('타이머 상태 기계', () => {
     expect(s.status).toBe('completed');
   });
 
-  it('마지막 행 휴식(마무리 휴식)을 실행한 뒤 완료', () => {
+  it('마지막 행 준비(마무리 준비)을 실행한 뒤 완료', () => {
     const p = plan(['a', 5, 3]);
     let s = apply(p, started(p), tick(5_000));
     expect([s.phase, s.status, s.remainingMs]).toEqual(['rest', 'running', 3_000]);
@@ -84,7 +84,7 @@ describe('타이머 상태 기계', () => {
     expect([s.actualWorkMs, s.remainingMs]).toEqual([5_000, 25_000]);
   });
 
-  it('다음: 운동→휴식→다음 운동, 건너뜀으로 기록', () => {
+  it('다음: 운동→준비→다음 운동, 건너뜀으로 기록', () => {
     let s = apply(sample, started(sample), { type: 'SKIP', now: 1_000 });
     expect([s.phase, s.stepIndex, s.outcomes.s0]).toEqual(['rest', 0, 'skipped']);
     s = apply(sample, s, { type: 'SKIP', now: 2_000 });
@@ -92,7 +92,7 @@ describe('타이머 상태 기계', () => {
     expect([s.actualWorkMs, s.actualRestMs]).toEqual([1_000, 1_000]);
   });
 
-  it('이전: 운동 중에는 처음부터, 휴식 중에는 직전 운동 처음부터', () => {
+  it('이전: 운동 중에는 처음부터, 준비 중에는 직전 운동 처음부터', () => {
     let s = apply(sample, started(sample), { type: 'PREVIOUS', now: 8_000 });
     expect([s.stepIndex, s.phase, s.remainingMs]).toEqual([0, 'work', 30_000]);
     s = apply(sample, s, tick(39_000), { type: 'PREVIOUS', now: 40_000 });

@@ -36,6 +36,8 @@ export interface RoutineStep {
   restSec: number;
   /** 운동 진행 화면의 안내 패널 아래쪽에 표시하는 메모 */
   memo?: string;
+  /** 이 단계의 준비 중에 표시하는 메모 */
+  restMemo?: string;
 }
 
 export interface Routine {

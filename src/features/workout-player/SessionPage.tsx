@@ -105,12 +105,12 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const rest = state.phase === 'rest';
   const playing = state.status === 'running' && !rest;
   const src = media.get(step.exerciseId)?.videoUrl;
-  // 운동 중에는 지금 동작의 메모, 휴식 중에는 곧 할 동작의 메모
-  const memo = (rest ? next : step)?.memo?.trim();
+  // 운동 중에는 지금 동작의 메모, 준비 중에는 준비 메모(없으면 곧 할 동작의 메모)
+  const memo = rest ? step.restMemo?.trim() || next?.memo?.trim() : step.memo?.trim();
   const orbit = useOrbit(video, src, viewsOf(step.exerciseId));
   const seconds = Math.ceil(state.remainingMs / 1000);
   const timeText = timeFormat === 'mmss' || seconds >= 60 ? formatClock(seconds) : String(seconds);
-  const stateLabel = state.status === 'paused' ? '일시정지' : state.status === 'preparing' ? '준비 중' : state.status === 'media-error' ? '영상 오류' : rest ? '휴식' : '남은 시간';
+  const stateLabel = state.status === 'paused' ? '일시정지' : state.status === 'preparing' ? '불러오는 중' : state.status === 'media-error' ? '영상 오류' : rest ? '준비' : '남은 시간';
   const elapsed = Math.floor((state.actualWorkMs + state.actualRestMs) / 1000);
   const nextPoster = next ? media.get(next.exerciseId)?.posterUrl : null;
   const nextVideo = next ? media.get(next.exerciseId)?.videoUrl : undefined;
@@ -236,7 +236,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
                 </p>
               </div>
             ) : (
-              <p className="screen-message">마무리 휴식</p>
+              <p className="screen-message">마무리 준비</p>
             ))}
           {!rest && showLegend(step.exerciseId) && <MuscleLegend />}
         </section>
@@ -247,15 +247,15 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
           </p>
           <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} total={state.durationMs / 1000} left={seconds} />
           <div className="info-card" data-testid="info-card">
-            <p className="title">
-              <small>다음: </small>
-              {!rest && step.restSec > 0 ? `휴식 ${step.restSec}초` : (next?.name ?? '운동 완료')}
-            </p>
             {memo && (
               <p className="card-memo" data-testid="memo">
                 <b>메모:</b> {memo}
               </p>
             )}
+            <p className="title">
+              <small>다음: </small>
+              {!rest && step.restSec > 0 ? `준비 ${step.restSec}초` : (next?.name ?? '운동 완료')}
+            </p>
           </div>
           <p role="status" aria-live="polite" className="status-line">
             {state.status === 'paused' && PAUSE_TEXT[state.pauseReason ?? 'user']}
@@ -280,7 +280,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
           )}
           {saveFailed && <p role="alert" className="banner warn">진행 상태를 저장하지 못하고 있습니다.</p>}
           <span className="visually-hidden" aria-live="assertive">
-            {rest ? '휴식' : `${step.name} 운동`}
+            {rest ? '준비' : `${step.name} 운동`}
           </span>
         </aside>
       </div>
@@ -303,11 +303,11 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
             일시정지
           </button>
         )}
-        <button type="button" title="휴식 중에는 직전 운동, 운동 중에는 현재 운동을 처음부터" onClick={() => dispatch({ type: 'PREVIOUS', now: clock() })}>
+        <button type="button" title="준비 중에는 직전 운동, 운동 중에는 현재 운동을 처음부터" onClick={() => dispatch({ type: 'PREVIOUS', now: clock() })}>
           이전
         </button>
-        <button type="button" title="운동 중에는 휴식(있으면)으로, 휴식 중에는 다음 운동으로" onClick={() => dispatch({ type: 'SKIP', now: clock() })}>
-          {rest ? '휴식 건너뛰기' : '다음'}
+        <button type="button" title="운동 중에는 준비(있으면)로, 준비 중에는 다음 운동으로" onClick={() => dispatch({ type: 'SKIP', now: clock() })}>
+          {rest ? '준비 건너뛰기' : '다음'}
         </button>
         <button type="button" aria-pressed={!sound} onClick={() => (unlockAudio(), toggleSound())}>
           {sound ? '음소거' : '소리 켜기'}
@@ -365,9 +365,9 @@ function Summary({ plan, state, endedAt }: { plan: RoutineSnapshot; state: Timer
           총 소요시간 {formatClock((state.actualWorkMs + state.actualRestMs) / 1000)} / 전체 시간 {formatClock(sum.total)}
         </p>
         <p>
-          실제 운동 {formatClock(state.actualWorkMs / 1000)} · 실제 휴식 {formatClock(state.actualRestMs / 1000)}
+          실제 운동 {formatClock(state.actualWorkMs / 1000)} · 실제 준비 {formatClock(state.actualRestMs / 1000)}
           <br />
-          계획 {formatClock(sum.total)} (운동 {formatClock(sum.work)} · 휴식 {formatClock(sum.rest)})
+          계획 {formatClock(sum.total)} (운동 {formatClock(sum.work)} · 준비 {formatClock(sum.rest)})
           <br />
           {endedAt && `종료 시각 ${new Date(endedAt).toLocaleString('ko-KR')}`}
         </p>

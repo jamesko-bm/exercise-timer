@@ -57,14 +57,14 @@ export function PreparePage() {
     <section className="card">
       <h1>{routine.name}</h1>
       <p className="totals">
-        {routine.steps.length}종목 · 운동 {sum.work}초 · 휴식 {sum.rest}초 · 전체 {formatClock(sum.total)}
+        {routine.steps.length}종목 · 운동 {sum.work}초 · 준비 {sum.rest}초 · 전체 {formatClock(sum.total)}
       </p>
       <ol className="step-preview">
         {routine.steps.map((s) => (
           <li key={s.id}>
             <Thumb exercise={byId.get(s.exerciseId)} />
             <span>
-              {byId.get(s.exerciseId)?.nameKo ?? s.exerciseId} · 운동 {s.workSec}초{s.restSec > 0 ? ` · 휴식 ${s.restSec}초` : ''}
+              {byId.get(s.exerciseId)?.nameKo ?? s.exerciseId} · 운동 {s.workSec}초{s.restSec > 0 ? ` · 준비 ${s.restSec}초` : ''}
             </span>
           </li>
         ))}

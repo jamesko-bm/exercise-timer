@@ -9,6 +9,7 @@ export const stepSchema = z.object({
   workSec: z.number().int().min(LIMITS.workMin).max(LIMITS.workMax),
   restSec: z.number().int().min(LIMITS.restMin).max(LIMITS.restMax),
   memo: z.string().max(LIMITS.memoMax).optional(),
+  restMemo: z.string().max(LIMITS.memoMax).optional(),
 });
 
 export const routineSchema = z.object({
@@ -34,7 +35,7 @@ export function validateRoutine(routine: Routine, knownIds: ReadonlySet<string>,
     if (!stepSchema.shape.workSec.safeParse(step.workSec).success)
       errors.push(`${no}: 운동 시간은 ${LIMITS.workMin}~${LIMITS.workMax}초 정수여야 합니다.`);
     if (!stepSchema.shape.restSec.safeParse(step.restSec).success)
-      errors.push(`${no}: 휴식 시간은 ${LIMITS.restMin}~${LIMITS.restMax}초 정수여야 합니다.`);
+      errors.push(`${no}: 준비 시간은 ${LIMITS.restMin}~${LIMITS.restMax}초 정수여야 합니다.`);
   });
   return errors;
 }

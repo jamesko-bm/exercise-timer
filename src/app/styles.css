@@ -166,7 +166,7 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .info-card p { margin: .2rem 0; font-weight: 700; }
 .info-card .title { font-size: 1.7rem; overflow-wrap: anywhere; }
 .info-card .title small { font-size: .7em; font-weight: 400; color: #d5d5d5; }
-.info-card .card-memo { margin-top: .5rem; padding-top: .5rem; border-top: 1px solid #5a5a5a; font-weight: 400; font-size: 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 18dvh; overflow: auto; }
+.info-card .card-memo { margin-bottom: .5rem; padding-bottom: .5rem; border-bottom: 1px solid #5a5a5a; font-weight: 400; font-size: 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 18dvh; overflow: auto; }
 .elapsed { margin: 0; text-align: center; font-size: .95rem; color: var(--muted); }
 .elapsed b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .status-line { margin: 0; min-height: 1.4em; text-align: center; font-weight: 700; }
@@ -195,7 +195,7 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
   .player.focus .elapsed { font-size: .8rem; }
   .player.focus .info-card { padding: .3rem .5rem; }
   .player.focus .info-card .title { font-size: 1.2rem; }
-  .player.focus .info-card .card-memo { font-size: .95rem; margin-top: .2rem; padding-top: .2rem; }
+  .player.focus .info-card .card-memo { font-size: .95rem; margin-bottom: .2rem; padding-bottom: .2rem; }
   .player.focus .controls { display: grid; grid-template-columns: 1fr 1fr; }
 }
 @media (orientation: portrait) {

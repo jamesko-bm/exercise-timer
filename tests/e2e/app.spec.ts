@@ -18,8 +18,8 @@ async function createRoutine(page: Page, name: string, specs: [string, number, n
     await page.getByRole('button', { name: `${exercise} 추가` }).click();
     await page.getByLabel(`${i + 1}번 운동 시간`, { exact: true }).fill(String(work));
     if (rest) {
-      await page.getByRole('button', { name: `${i + 1}번 휴식 삽입` }).click();
-      await page.getByLabel(`${i + 1}번 휴식 시간`, { exact: true }).fill(String(rest));
+      await page.getByRole('button', { name: `${i + 1}번 준비 삽입` }).click();
+      await page.getByLabel(`${i + 1}번 준비 시간`, { exact: true }).fill(String(rest));
     }
   }
 }
@@ -33,19 +33,19 @@ async function start(page: Page) {
 test('seed 샘플 합계와 영상 썸네일', async ({ page }) => {
   await page.goto('/');
   const item = page.getByRole('button', { name: /1\. 기구 운동 샘플/ });
-  await expect(page.getByText('운동 90초 · 휴식 20초 · 전체 110초')).toBeHidden();
+  await expect(page.getByText('운동 90초 · 준비 20초 · 전체 110초')).toBeHidden();
   await item.click();
-  await expect(page.getByText('운동 90초 · 휴식 20초 · 전체 110초')).toBeVisible();
+  await expect(page.getByText('운동 90초 · 준비 20초 · 전체 110초')).toBeVisible();
   await expect(page.getByRole('img', { name: '레그 익스텐션 대표 화면' })).toBeVisible();
   await item.click();
-  await expect(page.getByText('운동 90초 · 휴식 20초 · 전체 110초')).toBeHidden();
+  await expect(page.getByText('운동 90초 · 준비 20초 · 전체 110초')).toBeHidden();
   // 상단 메뉴와 겹치는 아래쪽 버튼은 없다
   await expect(page.getByRole('main').getByRole('link')).toHaveCount(0);
 });
 
 test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', async ({ page }) => {
   await createRoutine(page, '내 루틴', [['레그 익스텐션', 40, 15], ['랫 풀다운', 20, 0]]);
-  await expect(page.getByTestId('totals')).toContainText('운동 60초 · 휴식 15초 · 전체 75초');
+  await expect(page.getByTestId('totals')).toContainText('운동 60초 · 준비 15초 · 전체 75초');
   await page.getByRole('button', { name: '2번 위로' }).click();
   await page.getByRole('button', { name: '저장', exact: true }).click();
   await expect(page.getByText('저장했습니다.')).toBeVisible();
@@ -53,8 +53,8 @@ test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', asy
   const steps = page.getByTestId('step');
   await expect(steps).toHaveCount(2);
   await expect(steps.nth(0)).toContainText('랫 풀다운');
-  // 휴식은 운동과 함께 이동
-  await expect(page.getByLabel('2번 휴식 시간', { exact: true })).toHaveValue('15');
+  // 준비은 운동과 함께 이동
+  await expect(page.getByLabel('2번 준비 시간', { exact: true })).toHaveValue('15');
 
   // 미저장 이탈 경고
   await page.getByLabel('프로그램명').fill('바뀐 이름');
@@ -76,17 +76,17 @@ test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', asy
   await expect(page.getByText('내 루틴 복사본')).toHaveCount(0);
 });
 
-test('실행: 운동(주황)→휴식(초록)→다음 운동→완료, 실제 영상 재생', async ({ page }, info) => {
+test('실행: 운동(주황)→준비(초록)→다음 운동→완료, 실제 영상 재생', async ({ page }, info) => {
   await createRoutine(page, '빠른 루틴', [['레그 익스텐션', 6, 4], ['체스트 프레스', 6, 0], ['랫 풀다운', 6, 2]]);
   await start(page);
   await expect.poll(async () => (await videoState(page)).time).toBeGreaterThan(0.5);
   expect(await videoState(page)).toMatchObject({ paused: false, width: 1920, duration: 4 });
   await expect(page.getByText('전체 진행 1/3')).toBeVisible();
-  await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 4초');
+  await expect(page.getByTestId('info-card')).toContainText('다음: 준비 4초');
   await expect(page.locator('.ring.work')).toBeVisible();
   await page.screenshot({ path: info.outputPath('work.png') });
 
-  await expect(page.getByTestId('phase')).toHaveText('휴식', { timeout: 10_000 });
+  await expect(page.getByTestId('phase')).toHaveText('준비', { timeout: 10_000 });
   await expect(page.locator('.ring.rest')).toBeVisible();
   await expect(page.getByTestId('info-card')).toContainText('다음: 체스트 프레스');
   await expect(page.getByRole('img', { name: '다음 운동 체스트 프레스' })).toBeVisible();
@@ -96,11 +96,11 @@ test('실행: 운동(주황)→휴식(초록)→다음 운동→완료, 실제 �
   await expect(page.getByTestId('info-card')).toContainText('다음: 랫 풀다운', { timeout: 10_000 });
   await expect(page.getByTestId('phase')).toHaveText('남은 시간');
   await expect.poll(async () => (await videoState(page)).paused).toBe(false);
-  await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 2초', { timeout: 10_000 });
+  await expect(page.getByTestId('info-card')).toContainText('다음: 준비 2초', { timeout: 10_000 });
   await expect(page.getByTestId('phase')).toHaveText('남은 시간');
-  await expect(page.getByText('마무리 휴식').first()).toBeVisible({ timeout: 15_000 });
+  await expect(page.getByText('마무리 준비').first()).toBeVisible({ timeout: 15_000 });
   await expect(page.getByRole('heading', { name: '운동 완료' })).toBeVisible({ timeout: 10_000 });
-  await expect(page.getByText('실제 운동 00:18 · 실제 휴식 00:06')).toBeVisible();
+  await expect(page.getByText('실제 운동 00:18 · 실제 준비 00:06')).toBeVisible();
 });
 
 test('일시정지·재개·다음·이전·종료 취소·새로고침 복구·탭 숨김', async ({ page }) => {
@@ -127,8 +127,8 @@ test('일시정지·재개·다음·이전·종료 취소·새로고침 복구·
   expect((await videoState(page)).paused).toBe(false);
 
   await page.getByRole('button', { name: '다음', exact: true }).click();
-  await expect(page.getByTestId('phase')).toHaveText('휴식');
-  await page.getByRole('button', { name: '휴식 건너뛰기' }).click();
+  await expect(page.getByTestId('phase')).toHaveText('준비');
+  await page.getByRole('button', { name: '준비 건너뛰기' }).click();
   await expect(page.getByText('전체 진행 2/2')).toBeVisible();
   await page.waitForTimeout(1200);
   await page.getByRole('button', { name: '이전' }).click();
@@ -269,7 +269,7 @@ for (const [name, width, height] of [['desktop', 1440, 900], ['tablet', 768, 102
     expect(card.y + card.height).toBeLessThanOrEqual(controls.y);
     await check('player');
     await page.getByRole('button', { name: '다음', exact: true }).click();
-    await expect(page.getByTestId('phase')).toHaveText('휴식');
+    await expect(page.getByTestId('phase')).toHaveText('준비');
     await expect
       .poll(() => page.getByRole('img', { name: '다음 운동 체스트 프레스' }).evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth))
       .toBe(1920);
@@ -300,7 +300,7 @@ test('seed 110초 실시간 완주(가속 없음)', async ({ page }) => {
   console.log(`실측 ${seconds.toFixed(1)}초`);
   expect(seconds).toBeGreaterThan(108.5);
   expect(seconds).toBeLessThan(111.5);
-  await expect(page.getByText('실제 운동 01:30 · 실제 휴식 00:20')).toBeVisible();
+  await expect(page.getByText('실제 운동 01:30 · 실제 준비 00:20')).toBeVisible();
 });
 
 test('운동 목록의 재생 버튼을 누르면 운동 영상이 재생된다', async ({ page }) => {
@@ -369,7 +369,7 @@ for (const [name, width, height] of [
     await expect(menu).toBeVisible();
     await expect(page.getByRole('navigation', { name: '운동 조작' })).toBeHidden();
     await expect(page.getByRole('heading', { name: '전체' })).toBeHidden();
-    await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 5초');
+    await expect(page.getByTestId('info-card')).toContainText('다음: 준비 5초');
     await expect(page.getByTestId('info-card')).not.toContainText('레그 익스텐션');
     const video = (await page.getByTestId('work-video').boundingBox())!;
     const time = (await page.getByTestId('time').boundingBox())!;
@@ -390,7 +390,7 @@ for (const [name, width, height] of [
     await expect(page.getByRole('navigation', { name: '운동 조작' })).toBeVisible();
   });
 
-test('동작별 메모: 안내 패널의 다음 운동 아래에 보이고, 없으면 숨긴다', async ({ page }) => {
+test('동작별 메모: 안내 패널의 다음 운동 위에 보이고, 없으면 숨긴다', async ({ page }) => {
   await createRoutine(page, '메모', [['레그 익스텐션', 30, 5], ['스쿼트', 10, 0], ['풀업', 10, 0]]);
   await page.getByLabel('1번 메모').fill('40kg 15회');
   await page.getByLabel('2번 메모').fill('무릎 주의');
@@ -400,17 +400,17 @@ test('동작별 메모: 안내 패널의 다음 운동 아래에 보이고, 없�
   await expect(page.getByLabel('1번 메모')).toHaveValue('40kg 15회');
   await start(page);
   const card = page.getByTestId('info-card');
-  await expect(card).toHaveText('다음: 휴식 5초메모: 40kg 15회');
-  const below = (await page.getByTestId('memo').boundingBox())!;
-  expect(below.y).toBeGreaterThan((await card.locator('.title').boundingBox())!.y);
+  await expect(card).toHaveText('메모: 40kg 15회다음: 준비 5초');
+  const above = (await page.getByTestId('memo').boundingBox())!;
+  expect(above.y).toBeLessThan((await card.locator('.title').boundingBox())!.y);
   await page.getByRole('button', { name: '전체화면', exact: true }).click();
   await expect(page.getByTestId('memo')).toContainText('40kg 15회');
   await page.screenshot({ path: test.info().outputPath('memo.png') });
   await page.getByRole('button', { name: '메뉴' }).click();
   await page.getByRole('button', { name: '다음', exact: true }).click();
-  // 휴식 중에는 곧 할 동작의 메모
-  await expect(card).toHaveText('다음: 스쿼트메모: 무릎 주의');
-  await page.getByRole('button', { name: '휴식 건너뛰기' }).click();
+  // 준비 중에는 곧 할 동작의 메모
+  await expect(card).toHaveText('메모: 무릎 주의다음: 스쿼트');
+  await page.getByRole('button', { name: '준비 건너뛰기' }).click();
   await page.getByRole('button', { name: '다음', exact: true }).click();
   await expect(card).toHaveText('다음: 운동 완료');
   await expect(page.getByTestId('memo')).toHaveCount(0);
@@ -445,7 +445,7 @@ test('시간만 보기: 동작을 숨겨도 타이머는 계속 가고 다시 �
   await expect(page.getByTestId('time')).not.toHaveText(before!);
   await page.screenshot({ path: test.info().outputPath('time-only.png') });
   await page.getByRole('button', { name: '다음', exact: true }).click();
-  await expect(page.getByTestId('phase')).toHaveText('휴식');
+  await expect(page.getByTestId('phase')).toHaveText('준비');
   await expect(page.getByRole('img', { name: '다음 운동 스쿼트' })).toBeHidden();
   await page.getByRole('button', { name: '전체화면', exact: true }).click();
   await page.screenshot({ path: test.info().outputPath('time-only-focus.png') });
@@ -453,7 +453,7 @@ test('시간만 보기: 동작을 숨겨도 타이머는 계속 가고 다시 �
   await page.getByRole('button', { name: '동작 보기' }).click();
   await expect(page.getByRole('img', { name: '다음 운동 스쿼트' })).toBeVisible();
   await page.getByRole('button', { name: '메뉴' }).click();
-  await page.getByRole('button', { name: '휴식 건너뛰기' }).click();
+  await page.getByRole('button', { name: '준비 건너뛰기' }).click();
   await expect(video(page)).toBeVisible();
   await expect.poll(async () => (await videoState(page)).paused).toBe(false);
 });
@@ -600,10 +600,10 @@ test('운동 시작: 프로그램 메모가 펼치지 않아도 보인다', asyn
   await expect(item.getByText('화요일')).toBeVisible();
 });
 
-test('남은 시간 제목, 다음 휴식 안내, 총 소요시간', async ({ page }) => {
+test('남은 시간 제목, 다음 준비 안내, 총 소요시간', async ({ page }) => {
   await createRoutine(page, '안내', [['스쿼트', 20, 7], ['풀업', 20, 0]]);
   await start(page);
-  await expect(page.getByTestId('info-card')).toHaveText('다음: 휴식 7초');
+  await expect(page.getByTestId('info-card')).toHaveText('다음: 준비 7초');
   await expect(page.getByTestId('elapsed')).toContainText(/총 소요시간 00:0[01] \/ 전체 시간 00:47/);
   await expect(page.getByTestId('elapsed')).toContainText('총 소요시간 00:02', { timeout: 4000 });
   await page.getByRole('button', { name: '일시정지' }).click();
@@ -617,7 +617,7 @@ test('남은 시간 제목, 다음 휴식 안내, 총 소요시간', async ({ pa
   await page.getByRole('button', { name: '메뉴' }).click();
   await page.getByRole('button', { name: '다음', exact: true }).click();
   await expect(page.getByTestId('info-card')).toHaveText('다음: 풀업');
-  await page.getByRole('button', { name: '휴식 건너뛰기' }).click();
+  await page.getByRole('button', { name: '준비 건너뛰기' }).click();
   await page.getByRole('button', { name: '다음', exact: true }).click();
   await expect(page.getByText(/총 소요시간 00:0\d \/ 전체 시간 00:47/)).toBeVisible();
 });
@@ -641,3 +641,29 @@ for (const style of ['flip', 'digital'])
     await page.waitForTimeout(1600);
     await page.screenshot({ path: test.info().outputPath(`long-${style}.png`) });
   });
+
+test('준비 메모: 저장되고 준비 중에만 보이며, 없으면 다음 동작 메모', async ({ page }) => {
+  await createRoutine(page, '준비메모', [['스쿼트', 30, 20], ['풀업', 30, 20], ['레그 익스텐션', 30, 0]]);
+  await page.getByLabel('1번 메모').fill('40kg');
+  await page.getByLabel('1번 준비 메모').fill('물 마시기');
+  await page.getByLabel('3번 메모').fill('천천히');
+  await page.getByRole('button', { name: '저장' }).click();
+  await expect(page.getByText('저장했습니다.')).toBeVisible();
+  await page.reload();
+  await expect(page.getByLabel('1번 준비 메모')).toHaveValue('물 마시기');
+  await page.screenshot({ path: test.info().outputPath('editor-rest-memo.png') });
+  await page.goto('/');
+  await page.getByRole('button', { name: /준비메모/ }).first().click();
+  await expect(page.getByText('준비: 물 마시기')).toBeVisible();
+  await page.getByRole('button', { name: '시작', exact: true }).first().click();
+  await expect(page.getByTestId('phase')).toHaveText('남은 시간');
+  const card = page.getByTestId('info-card');
+  const next = () => page.getByRole('button', { name: /^(다음|준비 건너뛰기)$/ }).click();
+  await expect(card).toHaveText('메모: 40kg다음: 준비 20초');
+  await next();
+  await expect(card).toHaveText('메모: 물 마시기다음: 풀업');
+  await next();
+  await expect(card).toHaveText('다음: 준비 20초');
+  await next();
+  await expect(card).toHaveText('메모: 천천히다음: 레그 익스텐션');
+});
