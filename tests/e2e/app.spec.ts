@@ -82,7 +82,7 @@ test('실행: 운동(주황)→휴식(초록)→다음 운동→완료, 실제 �
   await expect.poll(async () => (await videoState(page)).time).toBeGreaterThan(0.5);
   expect(await videoState(page)).toMatchObject({ paused: false, width: 1920, duration: 4 });
   await expect(page.getByText('전체 진행 1/3')).toBeVisible();
-  await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 4초 → 체스트 프레스');
+  await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 4초');
   await expect(page.locator('.ring.work')).toBeVisible();
   await page.screenshot({ path: info.outputPath('work.png') });
 
@@ -96,7 +96,7 @@ test('실행: 운동(주황)→휴식(초록)→다음 운동→완료, 실제 �
   await expect(page.getByTestId('info-card')).toContainText('다음: 랫 풀다운', { timeout: 10_000 });
   await expect(page.getByTestId('phase')).toHaveText('남은 시간');
   await expect.poll(async () => (await videoState(page)).paused).toBe(false);
-  await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 2초 → 운동 완료', { timeout: 10_000 });
+  await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 2초', { timeout: 10_000 });
   await expect(page.getByTestId('phase')).toHaveText('남은 시간');
   await expect(page.getByText('마무리 휴식').first()).toBeVisible({ timeout: 15_000 });
   await expect(page.getByRole('heading', { name: '운동 완료' })).toBeVisible({ timeout: 10_000 });
@@ -369,7 +369,7 @@ for (const [name, width, height] of [
     await expect(menu).toBeVisible();
     await expect(page.getByRole('navigation', { name: '운동 조작' })).toBeHidden();
     await expect(page.getByRole('heading', { name: '전체' })).toBeHidden();
-    await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 5초 → 스쿼트');
+    await expect(page.getByTestId('info-card')).toContainText('다음: 휴식 5초');
     await expect(page.getByTestId('info-card')).not.toContainText('레그 익스텐션');
     const video = (await page.getByTestId('work-video').boundingBox())!;
     const time = (await page.getByTestId('time').boundingBox())!;
@@ -400,7 +400,7 @@ test('동작별 메모: 안내 패널의 다음 운동 아래에 보이고, 없�
   await expect(page.getByLabel('1번 메모')).toHaveValue('40kg 15회');
   await start(page);
   const card = page.getByTestId('info-card');
-  await expect(card).toHaveText('다음: 휴식 5초 → 스쿼트메모: 40kg 15회');
+  await expect(card).toHaveText('다음: 휴식 5초메모: 40kg 15회');
   const below = (await page.getByTestId('memo').boundingBox())!;
   expect(below.y).toBeGreaterThan((await card.locator('.title').boundingBox())!.y);
   await page.getByRole('button', { name: '전체화면', exact: true }).click();
@@ -424,6 +424,7 @@ for (const style of ['ring', 'flip', 'digital'] as const)
     await start(page);
     const bar = page.getByTestId('time-bar');
     await expect(bar.locator('.on, .off')).toHaveCount(13);
+    if (style !== 'ring') expect(new Set(await bar.locator('i').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().top))).size).toBe(1);
     await expect(bar).toHaveClass(/level-green/);
     await expect(bar.locator('.on')).toHaveCount(12, { timeout: 3000 });
     await page.screenshot({ path: test.info().outputPath(`bar-${style}-green.png`) });
@@ -602,7 +603,7 @@ test('운동 시작: 프로그램 메모가 펼치지 않아도 보인다', asyn
 test('남은 시간 제목, 다음 휴식 안내, 총 소요시간', async ({ page }) => {
   await createRoutine(page, '안내', [['스쿼트', 20, 7], ['풀업', 20, 0]]);
   await start(page);
-  await expect(page.getByTestId('info-card')).toHaveText('다음: 휴식 7초 → 풀업');
+  await expect(page.getByTestId('info-card')).toHaveText('다음: 휴식 7초');
   await expect(page.getByTestId('elapsed')).toContainText(/총 소요시간 00:0[01] \/ 전체 시간 00:47/);
   await expect(page.getByTestId('elapsed')).toContainText('총 소요시간 00:02', { timeout: 4000 });
   await page.getByRole('button', { name: '일시정지' }).click();
@@ -620,3 +621,23 @@ test('남은 시간 제목, 다음 휴식 안내, 총 소요시간', async ({ pa
   await page.getByRole('button', { name: '다음', exact: true }).click();
   await expect(page.getByText(/총 소요시간 00:0\d \/ 전체 시간 00:47/)).toBeVisible();
 });
+
+for (const style of ['flip', 'digital'])
+  test(`긴 시간(${style}): 상자 120개도 한 줄에 꽉 찬다`, async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 740 });
+    await page.goto('/settings');
+    await page.getByLabel('타이머 모양').selectOption(style);
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await createRoutine(page, `긴${style}`, [['스쿼트', 180, 0]]);
+    await start(page);
+    await page.setViewportSize({ width: 360, height: 740 });
+    const bar = page.getByTestId('time-bar');
+    const rects = await bar.locator('i').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().toJSON()));
+    expect(rects).toHaveLength(90);
+    expect(new Set(rects.map((r) => r.top)).size).toBe(1);
+    const box = (await bar.boundingBox())!;
+    expect(Math.min(...rects.map((r) => r.width))).toBeGreaterThan(0.5);
+    expect(rects.at(-1)!.right).toBeGreaterThan(box.x + box.width - 2);
+    await page.waitForTimeout(1600);
+    await page.screenshot({ path: test.info().outputPath(`long-${style}.png`) });
+  });

@@ -249,8 +249,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
           <div className="info-card" data-testid="info-card">
             <p className="title">
               <small>다음: </small>
-              {!rest && step.restSec > 0 && <span className="next-rest">휴식 {step.restSec}초 → </span>}
-              {next?.name ?? '운동 완료'}
+              {!rest && step.restSec > 0 ? `휴식 ${step.restSec}초` : (next?.name ?? '운동 완료')}
             </p>
             {memo && (
               <p className="card-memo" data-testid="memo">

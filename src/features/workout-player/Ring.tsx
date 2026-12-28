@@ -78,7 +78,7 @@ function Board({ label, text, count, lit, level, variant }: { label: string; tex
           return variant === 'flip' ? <FlipDigit key={key} value={c} /> : <SegmentDigit key={key} value={c} />;
         })}
       </span>
-      <span className={`board-bar segments level-${level}`} data-testid="time-bar" style={{ gridTemplateColumns: `repeat(${Math.min(count, 30)}, 1fr)` }} aria-hidden="true">
+      <span className={`board-bar segments level-${level}`} data-testid="time-bar" style={{ gridTemplateColumns: `repeat(${count}, 1fr)`, columnGap: count > 60 ? '1px' : count > 30 ? '2px' : undefined }} aria-hidden="true">
         {Array.from({ length: count }, (_, i) => (
           <i key={i} className={i < lit ? 'on' : 'off'} />
         ))}
