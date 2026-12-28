@@ -1,0 +1,111 @@
+{
+  "exercise": "chest-press",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    46.882,
+    124.307
+  ],
+  "kneeFlexDeg": [
+    80.479,
+    80.486
+  ],
+  "handTwistDeg": [
+    37.713,
+    44.968
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.2148,
+      "lengthMaxM": 0.2456,
+      "relativeChange": 0.1254,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.849,
+        "61": 0.991,
+        "91": 0.849,
+        "120": 0.002
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.2137,
+      "lengthMaxM": 0.2441,
+      "relativeChange": 0.1244,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.844,
+        "61": 0.993,
+        "91": 0.844,
+        "120": 0.002
+      }
+    },
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1388,
+      "lengthMaxM": 0.1902,
+      "relativeChange": 0.2704,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.553,
+        "61": 1.0,
+        "91": 0.553,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1436,
+      "lengthMaxM": 0.1888,
+      "relativeChange": 0.239,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.585,
+        "61": 1.0,
+        "91": 0.585,
+        "120": 0.001
+      }
+    },
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3315,
+      "lengthMaxM": 0.3454,
+      "relativeChange": 0.0401,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.21,
+        "61": 0.177,
+        "91": 0.21,
+        "120": 0.999
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3293,
+      "lengthMaxM": 0.3435,
+      "relativeChange": 0.0412,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.161,
+        "61": 0.281,
+        "91": 0.161,
+        "120": 0.999
+      }
+    }
+  }
+}

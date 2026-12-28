@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blender/renders/
+*.blend1
+__pycache__/
+blender/external/
+backup/
+blender/scenes/*.blend
+!blender/scenes/avatar_base.blend

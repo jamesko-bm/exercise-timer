@@ -1,0 +1,100 @@
+{
+  "id": "lat-pulldown",
+  "nameKo": "랫 풀다운",
+  "nameEn": "Lat Pulldown",
+  "category": "back",
+  "equipmentId": "lat-pulldown-machine",
+  "equipmentNameKo": "랫 풀다운 머신",
+  "primaryMuscles": [
+    "latissimus_dorsi"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "upper_back"
+  ],
+  "descriptionKo": "허벅지를 고정하고 바를 몸 앞쪽으로 당겼다가 위로 돌아갑니다. 목 뒤로 당기지 않습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "lat-pulldown/loop.mp4",
+    "posterPath": "lat-pulldown/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 396637,
+    "checksum": "43ef8b4856301612d254fae6fb76d103cc44caae7c7d27b65c37070760786e3e",
+    "posterChecksum": "59d43d4b4bd1fd522eb4caf934393a2bd53231561f5d428f54f6b4f6749659f1",
+    "assetVersion": "43ef8b485630",
+    "views": [
+      {
+        "path": "lat-pulldown/view-1.mp4",
+        "checksum": "7a2771ac67b2b18ebe9e19e1dd7e74353ceb3271b8c40a93e078ee55de6e0984",
+        "bytes": 147096
+      },
+      {
+        "path": "lat-pulldown/view-2.mp4",
+        "checksum": "1260d1268a990f69b92ba4847327fff744135bf71dc5ef90cdcee904ab952ed5",
+        "bytes": 152466
+      },
+      {
+        "path": "lat-pulldown/view-3.mp4",
+        "checksum": "30431c86cb800f4d701af7f3d4b1911850ac37589559440cd44258863335da2f",
+        "bytes": 126342
+      },
+      {
+        "path": "lat-pulldown/view-4.mp4",
+        "checksum": "fe15a28a169c1bd376540744fc84f24bb4ba5f47bf2baa947265157040fbeb38",
+        "bytes": 156454
+      },
+      {
+        "path": "lat-pulldown/view-5.mp4",
+        "checksum": "9f75440dda0d27a69519b5bc2e5d2be56848e0f8985e73ec2b459a31de74835d",
+        "bytes": 129986
+      },
+      {
+        "path": "lat-pulldown/view-6.mp4",
+        "checksum": "391b9d39329b62840e13c9fcc06b5f2096f950bda2ab80812357f31cd36ee230",
+        "bytes": 159368
+      },
+      {
+        "path": "lat-pulldown/view-7.mp4",
+        "checksum": "2b37b556246c30f68edf76097bfd56d9a5f31fca9893df465ee0b4d235b6af2f",
+        "bytes": 125171
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lat-pulldown.blend"
+  },
+  "renderedAt": "2026-12-27T20:34:02.183Z"
+}

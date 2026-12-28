@@ -1,0 +1,55 @@
+{
+  "exercise": "leg-extension",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    24.71,
+    25.029
+  ],
+  "kneeFlexDeg": [
+    14.033,
+    96.003
+  ],
+  "handTwistDeg": [
+    46.788,
+    47.212
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "quadriceps.L": {
+      "target": true,
+      "lengthMinM": 0.4688,
+      "lengthMaxM": 0.5091,
+      "relativeChange": 0.0792,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.325,
+        "61": 1.0,
+        "91": 0.325,
+        "120": 0.0
+      }
+    },
+    "quadriceps.R": {
+      "target": true,
+      "lengthMinM": 0.4692,
+      "lengthMaxM": 0.5097,
+      "relativeChange": 0.0795,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.325,
+        "61": 1.0,
+        "91": 0.325,
+        "120": 0.0
+      }
+    }
+  }
+}

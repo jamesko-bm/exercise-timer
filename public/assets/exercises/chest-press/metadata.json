@@ -1,0 +1,100 @@
+{
+  "id": "chest-press",
+  "nameKo": "체스트 프레스",
+  "nameEn": "Chest Press",
+  "category": "chest",
+  "equipmentId": "chest-press-machine",
+  "equipmentNameKo": "체스트 프레스 머신",
+  "primaryMuscles": [
+    "pectoralis_major",
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "등받이에 기대어 양손 그립을 앞으로 밀었다가 가슴 옆으로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "chest-press/loop.mp4",
+    "posterPath": "chest-press/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 463116,
+    "checksum": "015c119bef50578463d8c5b42ae0debc1f3a757dc6ddd57142fad280621262b2",
+    "posterChecksum": "a5dc5030d0d3e8f4dfc44dc3c036a0857c9ae26aba02976f25f8e096488650de",
+    "assetVersion": "015c119bef50",
+    "views": [
+      {
+        "path": "chest-press/view-1.mp4",
+        "checksum": "42b0f0d77e87e1f5ef689bc106c068bd483c5bce51040101513e769332a952a9",
+        "bytes": 161963
+      },
+      {
+        "path": "chest-press/view-2.mp4",
+        "checksum": "6feecce899ac57c7ea72d3ac920c29995532fe9c6d431902490b825e65e45be9",
+        "bytes": 150425
+      },
+      {
+        "path": "chest-press/view-3.mp4",
+        "checksum": "c97a9600c37c05d00793cea09e3eb0559d84ea1ff1bad0f489adda05a76a7f2a",
+        "bytes": 115985
+      },
+      {
+        "path": "chest-press/view-4.mp4",
+        "checksum": "448403aea274a4d25390da494c8f6c5242a927f73a3986a1d162e254ca10b2ea",
+        "bytes": 134400
+      },
+      {
+        "path": "chest-press/view-5.mp4",
+        "checksum": "65cb20249925e446d5ff8b4b02f80ab8e731c174c5efbc95fa502c060acf4faa",
+        "bytes": 152605
+      },
+      {
+        "path": "chest-press/view-6.mp4",
+        "checksum": "b58ff6b31e36781182532e4bd5c3b5a5d1ece9cbb7e49420920ebbd414650d31",
+        "bytes": 192110
+      },
+      {
+        "path": "chest-press/view-7.mp4",
+        "checksum": "e8a3ebaf9a685d9d061465287a25f1b40e0a6eab543bd54275ac082cc0b6c503",
+        "bytes": 139019
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chest-press.blend"
+  },
+  "renderedAt": "2026-12-27T20:28:21.346Z"
+}

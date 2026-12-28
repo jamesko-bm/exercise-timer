@@ -1,0 +1,68 @@
+[
+  {
+    "id": "leg-extension",
+    "nameKo": "레그 익스텐션",
+    "nameEn": "Leg Extension",
+    "category": "lower",
+    "equipmentId": "leg-extension-machine",
+    "equipmentNameKo": "레그 익스텐션 머신",
+    "primaryMuscles": ["quadriceps"],
+    "secondaryMuscles": [],
+    "descriptionKo": "등과 골반을 붙이고 앉아 무릎을 폈다가 천천히 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  },
+  {
+    "id": "chest-press",
+    "nameKo": "체스트 프레스",
+    "nameEn": "Chest Press",
+    "category": "chest",
+    "equipmentId": "chest-press-machine",
+    "equipmentNameKo": "체스트 프레스 머신",
+    "primaryMuscles": ["pectoralis_major", "triceps"],
+    "secondaryMuscles": ["anterior_deltoid"],
+    "descriptionKo": "등받이에 기대어 양손 그립을 앞으로 밀었다가 가슴 옆으로 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  },
+  {
+    "id": "lat-pulldown",
+    "nameKo": "랫 풀다운",
+    "nameEn": "Lat Pulldown",
+    "category": "back",
+    "equipmentId": "lat-pulldown-machine",
+    "equipmentNameKo": "랫 풀다운 머신",
+    "primaryMuscles": ["latissimus_dorsi"],
+    "secondaryMuscles": ["biceps", "upper_back"],
+    "descriptionKo": "허벅지를 고정하고 바를 몸 앞쪽으로 당겼다가 위로 돌아갑니다. 목 뒤로 당기지 않습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  },
+  {
+    "id": "squat",
+    "nameKo": "스쿼트",
+    "nameEn": "Squat",
+    "category": "lower",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": ["quadriceps", "gluteus"],
+    "secondaryMuscles": ["hamstrings"],
+    "descriptionKo": "발을 어깨보다 약간 넓게 두고, 엉덩이를 뒤로 빼며 허벅지가 바닥과 평행해질 때까지 앉았다가 일어섭니다. 무릎은 발끝 방향을 따릅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  },
+  {
+    "id": "bench-press",
+    "nameKo": "벤치프레스",
+    "nameEn": "Bench Press",
+    "category": "chest",
+    "equipmentId": "barbell-bench",
+    "equipmentNameKo": "바벨과 벤치",
+    "primaryMuscles": ["pectoralis_major"],
+    "secondaryMuscles": ["triceps", "anterior_deltoid"],
+    "descriptionKo": "벤치에 누워 바를 가슴 위에서 밀어 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  },
+  {
+    "id": "pull-up",
+    "nameKo": "풀업",
+    "nameEn": "Pull-up",
+    "category": "back",
+    "equipmentId": "pull-up-bar",
+    "equipmentNameKo": "풀업 바",
+    "primaryMuscles": ["latissimus_dorsi"],
+    "secondaryMuscles": ["biceps", "upper_back"],
+    "descriptionKo": "손등이 얼굴 쪽을 향하게 바를 잡고 매달려 몸을 끌어올렸다가 내려옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다."
+  }
+]

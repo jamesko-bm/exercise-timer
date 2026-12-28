@@ -1,0 +1,100 @@
+{
+  "id": "pull-up",
+  "nameKo": "풀업",
+  "nameEn": "Pull-up",
+  "category": "back",
+  "equipmentId": "pull-up-bar",
+  "equipmentNameKo": "풀업 바",
+  "primaryMuscles": [
+    "latissimus_dorsi"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "upper_back"
+  ],
+  "descriptionKo": "손등이 얼굴 쪽을 향하게 바를 잡고 매달려 몸을 끌어올렸다가 내려옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "pull-up/loop.mp4",
+    "posterPath": "pull-up/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 436236,
+    "checksum": "443ba9aa3b5bda403802d6d86ba6fd67e4d15434784112c44d5ee28d8bd8eb65",
+    "posterChecksum": "42bbc71f977d7fa9206b631e396b852d88eaa22eaa5cacd17ca2fd0729cb52e5",
+    "assetVersion": "443ba9aa3b5b",
+    "views": [
+      {
+        "path": "pull-up/view-1.mp4",
+        "checksum": "3d3fe30c97e0a131b99c7e2c1a836d712a233f2ef1165db28e99363f775c00ea",
+        "bytes": 158696
+      },
+      {
+        "path": "pull-up/view-2.mp4",
+        "checksum": "16ed0cb97277da5e86a8467dd4ea01d7c7dc0877f3acfe34a276bae5f11d8035",
+        "bytes": 154766
+      },
+      {
+        "path": "pull-up/view-3.mp4",
+        "checksum": "8ab043e13e5649834394db1fc1945784113ea3e4f4f736a463f716d97a8a914d",
+        "bytes": 109242
+      },
+      {
+        "path": "pull-up/view-4.mp4",
+        "checksum": "9229150530c802768869c05e60bb7587cea66f88567924f30ffcb6b156ac275d",
+        "bytes": 147362
+      },
+      {
+        "path": "pull-up/view-5.mp4",
+        "checksum": "c153ce6ee09ef612e8b0fe5412b1cd7feffc028d19e85cffae63d85c79f4bd9e",
+        "bytes": 142256
+      },
+      {
+        "path": "pull-up/view-6.mp4",
+        "checksum": "a4f62127a26a85b86fa92c0140b31bbee783380261b98efeab58c63d484ad05b",
+        "bytes": 142731
+      },
+      {
+        "path": "pull-up/view-7.mp4",
+        "checksum": "0e3515744c12d37ab7c8f5847c05ca05494edaddeab4f7c1b6e055c0e47c3816",
+        "bytes": 125019
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pull-up.blend"
+  },
+  "renderedAt": "2026-12-27T19:52:25.945Z"
+}

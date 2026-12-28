@@ -1,0 +1,79 @@
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { useApp } from '../../app/context';
+import { CATEGORY_KO, ExercisePreview, muscleNames, Thumb } from '../../components/ui';
+import type { ExerciseInfo } from '../../types';
+
+export function LibraryPage() {
+  const { exercises, catalogError } = useApp();
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState('');
+  const [equipment, setEquipment] = useState('');
+  const [status, setStatus] = useState('');
+  const [preview, setPreview] = useState<{ exercise: ExerciseInfo; play: boolean } | null>(null);
+  const q = query.trim().toLowerCase();
+  const found = exercises.filter(
+    (e) =>
+      (!q || `${e.nameKo} ${e.nameEn}`.toLowerCase().includes(q)) &&
+      (!category || e.category === category) &&
+      (!equipment || e.equipmentNameKo === equipment) &&
+      (!status || (status === 'ready') === (e.status === 'ready')),
+  );
+  return (
+    <section className="card">
+      <div className="heading">
+        <h1>운동 동작 라이브러리</h1>
+        <Link to="/dev/assets">개발용 에셋 상태</Link>
+      </div>
+      {catalogError && <p role="alert" className="banner warn">{catalogError}</p>}
+      <div className="filters">
+        <input aria-label="운동 검색" placeholder="운동명 검색(한/영)" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <select aria-label="부위" value={category} onChange={(e) => setCategory(e.target.value)}>
+          <option value="">모든 부위</option>
+          {[...new Set(exercises.map((e) => e.category))].map((c) => (
+            <option key={c} value={c}>
+              {CATEGORY_KO[c] ?? c}
+            </option>
+          ))}
+        </select>
+        <select aria-label="운동기구" value={equipment} onChange={(e) => setEquipment(e.target.value)}>
+          <option value="">모든 기구</option>
+          {[...new Set(exercises.map((e) => e.equipmentNameKo))].map((n) => (
+            <option key={n}>{n}</option>
+          ))}
+        </select>
+        <select aria-label="영상 상태" value={status} onChange={(e) => setStatus(e.target.value)}>
+          <option value="">모든 영상 상태</option>
+          <option value="ready">재생 가능</option>
+          <option value="pending">준비 중·오류</option>
+        </select>
+      </div>
+      {found.length === 0 && <p>검색 결과가 없습니다.</p>}
+      <ul className="cards large">
+        {found.map((e) => (
+          <li key={e.id}>
+            <Thumb exercise={e} />
+            <div>
+              <strong>{e.nameKo}</strong> <small>{e.nameEn}</small>
+              <small>
+                {e.equipmentNameKo} · {muscleNames(e.primaryMuscles) || CATEGORY_KO[e.category]}
+              </small>
+              <small>
+                {e.durationSec ? `영상 ${e.durationSec.toFixed(1)}초` : '길이 미확인'} · {e.status === 'ready' ? '재생 가능' : e.status === 'error' ? '영상 누락' : '준비 중'}
+              </small>
+            </div>
+            <div className="card-actions">
+              <button type="button" aria-label={`${e.nameKo} 재생`} disabled={!e.video} onClick={() => setPreview({ exercise: e, play: true })}>
+                ▶ 재생
+              </button>
+              <button type="button" aria-label={`${e.nameKo} 상세`} onClick={() => setPreview({ exercise: e, play: false })}>
+                상세 보기
+              </button>
+            </div>
+          </li>
+        ))}
+      </ul>
+      {preview && <ExercisePreview exercise={preview.exercise} autoPlay={preview.play} onClose={() => setPreview(null)} />}
+    </section>
+  );
+}
