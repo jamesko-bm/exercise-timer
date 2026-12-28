@@ -13,3 +13,7 @@ blender/scenes/*.blend
 
 .vercel
 .env*
+
+# 공개 저장소에 올리지 않는 파일
+화면구성.pptx
+_backup/
