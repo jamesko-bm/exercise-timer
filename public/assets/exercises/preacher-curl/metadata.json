@@ -1,0 +1,97 @@
+{
+  "id": "preacher-curl",
+  "nameKo": "프리처 컬",
+  "nameEn": "Preacher Curl",
+  "category": "arms",
+  "equipmentId": "preacher-bench",
+  "equipmentNameKo": "프리처 벤치",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "위팔을 경사 패드에 붙이고 바를 말아 올렸다가 천천히 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "preacher-curl/loop.mp4",
+    "posterPath": "preacher-curl/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 108432,
+    "checksum": "343012e96c06df88e1ec4c83246a28002f4eff4f18055a2cdf4974f794c78607",
+    "posterChecksum": "949c98aeaadedcdd7e957b20f1c1c4f84d40973ca9c524675c53901dbb11b231",
+    "assetVersion": "343012e96c06",
+    "views": [
+      {
+        "path": "preacher-curl/view-1.mp4",
+        "checksum": "7fe69461212921136e95d1659c997c623a4eab791faa3150f3dfeee9037b6ce8",
+        "bytes": 43638
+      },
+      {
+        "path": "preacher-curl/view-2.mp4",
+        "checksum": "d90c6a96de5aff0a76cfc1635dd9d6997aef47cc119d5f578b09d84f4e8d0ddd",
+        "bytes": 36000
+      },
+      {
+        "path": "preacher-curl/view-3.mp4",
+        "checksum": "b256cb321aec807eba77e62a217208ee59f34a26e9d043cc0feea91921de853a",
+        "bytes": 32014
+      },
+      {
+        "path": "preacher-curl/view-4.mp4",
+        "checksum": "f37bc1aa08b49b4e8727a8de865211f80344ca2604a93ff9ca67797861c3bb55",
+        "bytes": 41978
+      },
+      {
+        "path": "preacher-curl/view-5.mp4",
+        "checksum": "e4239b086d9568f7fa637ffbc3776d15599abb35ca600f22a8328a5d2e1c7fd3",
+        "bytes": 44698
+      },
+      {
+        "path": "preacher-curl/view-6.mp4",
+        "checksum": "50b02b91df06f16141c059f394b80e5f0cd0caba06ed3658e5a5cb5c539abd9b",
+        "bytes": 63698
+      },
+      {
+        "path": "preacher-curl/view-7.mp4",
+        "checksum": "1bc7107b69d7154a96aef65781d7fd78d14611e1ff0808c404db8ffd34332503",
+        "bytes": 54872
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/preacher-curl.blend"
+  },
+  "renderedAt": "2026-12-28T09:09:26.122Z"
+}

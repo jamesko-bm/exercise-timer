@@ -1,0 +1,111 @@
+{
+  "exercise": "parallel-bar-dips",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    30.023,
+    120.476
+  ],
+  "kneeFlexDeg": [
+    62.015,
+    62.015
+  ],
+  "handTwistDeg": [
+    61.224,
+    65.686
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.2026,
+      "lengthMaxM": 0.2669,
+      "relativeChange": 0.241,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.442,
+        "61": 1.0,
+        "91": 0.442,
+        "120": 0.001
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.2024,
+      "lengthMaxM": 0.2644,
+      "relativeChange": 0.2343,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.44,
+        "61": 1.0,
+        "91": 0.44,
+        "120": 0.001
+      }
+    },
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.2934,
+      "lengthMaxM": 0.3245,
+      "relativeChange": 0.0957,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.311,
+        "61": 1.0,
+        "91": 0.311,
+        "120": 0.0
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.2927,
+      "lengthMaxM": 0.322,
+      "relativeChange": 0.0909,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.313,
+        "61": 1.0,
+        "91": 0.313,
+        "120": 0.0
+      }
+    },
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1808,
+      "lengthMaxM": 0.2164,
+      "relativeChange": 0.1644,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.378,
+        "61": 1.0,
+        "91": 0.378,
+        "120": 0.0
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1806,
+      "lengthMaxM": 0.2136,
+      "relativeChange": 0.1548,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.371,
+        "61": 1.0,
+        "91": 0.371,
+        "120": 0.0
+      }
+    }
+  }
+}

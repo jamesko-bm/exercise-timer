@@ -193,16 +193,20 @@ def bone_target(name, z):
         (r"clavicle|scapula", "clavicle"), (r"humerus", "upper_arm"), (r"radius|ulna", "forearm"),
         (r"metacarpal|finger|thumb|scaphoid|lunate|triquetral|pisiform|trapezium|trapezoid|capitate|hamate", "hand"),
         (r"femur|patella", "thigh"), (r"tibia|fibula", "shin"),
-        (r"calcaneus|talus|navicular|cuboid|cuneiform|metatarsal|toe", "foot"),
+        (r"calcaneus|talus|navicular|cuboid|cuneiform|metatarsal|toe|sesamoid bone of .*foot", "foot"),
     ]
     for pattern, bone in side_bones:
         if re.search(pattern, name):
             return bone, True
+    if name == "body of organ":  # 원본에서 흉골 몸통이 이 이름으로만 분류된다
+        return "chest", False
+    if name == "intervertebral disk":
+        return ("spine" if z < 1.25 else "chest"), False
     if re.search(r"hip bone|sacrum|coccyx", name):
         return "pelvis", False
     if re.search(r"lumbar|(tenth|eleventh|twelfth) thoracic", name):
         return "spine", False
-    if re.search(r"thoracic|rib|stern|manubrium|xiphoid", name):
+    if re.search(r"thoracic|rib|stern|manubrium|xiphoid|costal cartilage", name):
         return "chest", False
     if re.search(r"cervical|atlas|axis|hyoid", name):
         return "neck", False
@@ -455,7 +459,7 @@ GROUPS = [
     ("quadriceps", r"rectus femoris|vastus"), ("pectoralis_major", r"pectoralis major"),
     ("anterior_deltoid", r"clavicular part of .*deltoid"), ("triceps", r"triceps"), ("biceps", r"biceps brachii"),
     ("upper_back", r"trapezius|rhomboid"), ("latissimus_dorsi", r"latissimus"), ("hamstrings", r"semitendinosus|semimembranosus|biceps femoris"),
-    ("gluteus", r"gluteus"), ("calves", r"gastrocnemius|soleus"),
+    ("gluteus", r"gluteus"), ("calves", r"gastrocnemius|soleus"), ("abs", r"rectus_abdominis"),
 ]
 EXTRA_ELEMENTS = r"biceps brachii|triceps brachii|deltoid|pectoralis major|trapezius|biceps femoris|gastrocnemius|rectus femoris|vastus"
 
@@ -585,7 +589,7 @@ def custom_sheet(body, tree, deep, side, s, kind):
             x = (0.012 + 0.062 * v) * s
             control = [V((x, -0.2, l5.z + 0.0 + (t10.z + 0.06 - l5.z) * 1.0)), V((x, -0.2, (l5.z + t10.z) / 2)),
                        V((x, -0.2, l5.z - 0.02)), V((x * 0.45, -0.2, body.pelvis_head.z - 0.03))]
-            depth = 0.009
+            depth = 0.004 if kind == "rectus_front" else 0.009
             line = c.catmull(control, cols)
         for i in range(cols):
             t = i / (cols - 1)
@@ -746,6 +750,8 @@ def landmarks(body, group, s):
                            ("thigh", add(knee, 0, 0.05, 0.05)), ("shin", add(knee.lerp(ankle, 0.14), 0, 0.035, 0))]
     table["calves"] = [("thigh", add(knee, 0, 0.045, 0.04)), ("shin", add(knee.lerp(ankle, 0.3), 0, 0.06, 0)),
                        ("foot", add(ankle, 0, 0.05, -0.02))]
+    table["abs"] = [("chest", V((0.05, -0.11, t10.z + 0.05))), ("spine", V((0.045, -0.115, (l5.z + t10.z) / 2))),
+                    ("pelvis", V((0.02, -0.1, body.pelvis_head.z - 0.02)))]
     return [(bone, c.mirrored(p, s)) for bone, p in table[group]]
 
 
@@ -797,8 +803,9 @@ def build_muscles(body, arm, skin, rest, poses, targets):
     deep = BVHTree.FromPolygons([V(v.tolist()) for r in under for v in r[3]],
                                 [[i + int(o) for i in f] for r, o in zip(under, offsets) for f in r[4]])
     for side, s in SIDES:
-        for kind, group in (("latissimus", "latissimus_dorsi"), ("rectus_abdominis", None)):
-            verts, faces, fiber, tendon, weights, t = custom_sheet(body, tree, deep, side, s, kind)
+        for kind, group in (("latissimus", "latissimus_dorsi"), ("rectus_abdominis", "abs" if "abs" in targets else None)):
+            sheet = "rectus_front" if kind == "rectus_abdominis" and "abs" in targets else kind  # 대상일 때만 바깥쪽에
+            verts, faces, fiber, tendon, weights, t = custom_sheet(body, tree, deep, side, s, sheet)
             full = "latissimus_dorsi" if kind == "latissimus" else kind
             records.append((f"muscle_{full}.{side}", group, side, verts, faces, t, fiber, tendon, weights))
 
@@ -865,18 +872,36 @@ def build_muscles(body, arm, skin, rest, poses, targets):
 
 
 # ---------------------------------------------------------------- 포즈
+def spine_matrices(body, hip, lean, bend=0.0, twist=0.0, nod=0.0):
+    """몸통 뼈별 변환. bend: 척추 굽힘(+ 앞으로), twist: 척추 비틀기(+ 왼어깨가 뒤로), nod: 목 굽힘."""
+    root = Matrix.Translation(V(hip)) @ c.rotate_x(-lean) @ Matrix.Translation(-body.pelvis_head)
+    heads = {name: head for name, _, head, _ in body.torso}
+
+    def around(point, b, t):
+        return Matrix.Translation(point) @ Matrix.Rotation(t, 4, "Z") @ c.rotate_x(b) @ Matrix.Translation(-point)
+
+    spine = root @ around(heads["spine"], bend * 0.45, twist * 0.35)
+    chest = spine @ around(heads["chest"], bend * 0.55, twist * 0.65)
+    neck = chest @ around(heads["neck"], nod, 0.0)
+    return {"pelvis": root, "spine": spine, "chest": chest, "neck": neck, "head": neck}
+
+
 def solve_pose(body, rest, spec):
     """common.solve_pose 와 같은 spec. 다리는 방향만 사용하고 실제 뼈 길이를 지킨다."""
-    hip = V(spec["hip"])
-    torso = (Matrix.Translation(hip) @ c.rotate_x(-spec["lean"]) @ Matrix.Translation(-body.pelvis_head))
-    pose = {name: torso @ rest[name] for name, *_ in body.torso}
+    parts = spine_matrices(body, spec["hip"], spec["lean"], spec.get("bend", 0.0), spec.get("twist", 0.0), spec.get("nod", 0.0))
+    torso, chest = parts["pelvis"], parts["chest"]
+    pose = {name: parts[name] @ rest[name] for name, *_ in body.torso}
     info = {}
     for side, s in SIDES:
         j = body.joints[side]
         a = (j["elbow"] - j["shoulder"]).length
         b = (j["wrist"] - j["elbow"]).length
-        shoulder = torso @ j["shoulder"] + c.mirrored(spec.get("scap", V((0, 0, 0))), s)
-        pose[f"clavicle.{side}"] = aim(torso @ j["clav"], shoulder)
+        shoulder = chest @ j["shoulder"] + c.mirrored(spec.get("scap", V((0, 0, 0))), s)
+        if spec.get("twist"):  # 쇄골은 X 축과 거의 나란해 기본 roll 기준이 불안정하다 → 가슴 회전을 따르게 한다
+            xref = chest.to_3x3() @ rest[f"clavicle.{side}"].to_3x3().col[0]
+            pose[f"clavicle.{side}"] = aim(chest @ j["clav"], shoulder, xref)
+        else:
+            pose[f"clavicle.{side}"] = aim(chest @ j["clav"], shoulder)
         grip, pole = spec["hand"](side, s)
         palm_goal = V(spec["palm"](side, s))
         reach, hand_dir = j["hand_len"], (grip - shoulder).normalized()

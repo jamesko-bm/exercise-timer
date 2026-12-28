@@ -1,0 +1,55 @@
+{
+  "exercise": "pec-deck-fly",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    88.498,
+    92.807
+  ],
+  "kneeFlexDeg": [
+    61.677,
+    61.68
+  ],
+  "handTwistDeg": [
+    83.545,
+    166.957
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.2257,
+      "lengthMaxM": 0.2834,
+      "relativeChange": 0.2037,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.509,
+        "61": 1.0,
+        "91": 0.509,
+        "120": 0.001
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.2224,
+      "lengthMaxM": 0.279,
+      "relativeChange": 0.2028,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.506,
+        "61": 1.0,
+        "91": 0.506,
+        "120": 0.001
+      }
+    }
+  }
+}

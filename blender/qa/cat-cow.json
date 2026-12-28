@@ -1,0 +1,55 @@
+{
+  "exercise": "cat-cow",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    49.474,
+    62.982
+  ],
+  "kneeFlexDeg": [
+    93.739,
+    93.747
+  ],
+  "handTwistDeg": [
+    164.0,
+    167.071
+  ],
+  "loopSeamMaxJointStepM": 0.006,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.2976,
+      "lengthMaxM": 0.4836,
+      "relativeChange": 0.3846,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.479,
+        "31": 1.0,
+        "61": 0.479,
+        "91": 0.0,
+        "120": 0.453
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.2976,
+      "lengthMaxM": 0.4836,
+      "relativeChange": 0.3846,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.479,
+        "31": 1.0,
+        "61": 0.479,
+        "91": 0.0,
+        "120": 0.453
+      }
+    }
+  }
+}

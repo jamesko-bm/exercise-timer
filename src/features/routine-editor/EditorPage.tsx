@@ -2,37 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useBlocker, useNavigate, useParams } from 'react-router-dom';
 import { useApp } from '../../app/context';
 import { useDragSort } from '../../components/Sortable';
+import { TimeDial } from '../../components/TimeDial';
 import { Modal, Thumb } from '../../components/ui';
 import { formatClock, LIMITS, move, totals, validateRoutine } from '../../core/routine';
 import { db } from '../../data/db';
 import { blankRoutine, listRoutines, newId, saveRoutine } from '../../data/repository';
 import type { ExerciseInfo, Routine, RoutineStep } from '../../types';
 import { LibraryPicker } from './LibraryPicker';
-
-function Seconds({ label, value, min, max, onChange }: { label: string; value: number; min: number; max: number; onChange: (v: number) => void }) {
-  const step = (d: number) => onChange(Math.min(max, Math.max(min, (Number.isFinite(value) ? value : min) + d)));
-  return (
-    <div className="seconds">
-      <button type="button" aria-label={`${label} 1초 줄이기`} onClick={() => step(-1)}>
-        −
-      </button>
-      <input
-        type="number"
-        inputMode="numeric"
-        aria-label={label}
-        min={min}
-        max={max}
-        step={1}
-        value={Number.isFinite(value) ? value : ''}
-        onChange={(e) => onChange(e.target.value === '' ? NaN : Number(e.target.value))}
-      />
-      <button type="button" aria-label={`${label} 1초 늘리기`} onClick={() => step(1)}>
-        ＋
-      </button>
-      <small>{Number.isFinite(value) ? formatClock(value) : '--:--'}</small>
-    </div>
-  );
-}
 
 export function EditorPage() {
   const { id } = useParams();
@@ -142,7 +118,7 @@ export function EditorPage() {
             <tr>
               <th>No</th>
               <th>운동명</th>
-              <th>소요 시간(초)</th>
+              <th>소요 시간</th>
               <th>준비 삽입</th>
               <th>작업</th>
             </tr>
@@ -180,7 +156,7 @@ export function EditorPage() {
                     />
                   </td>
                   <td>
-                    <Seconds label={`${label} 운동 시간`} value={step.workSec} min={LIMITS.workMin} max={LIMITS.workMax} onChange={(workSec) => patchStep(i, { workSec })} />
+                    <TimeDial label={`${label} 운동 시간`} value={step.workSec} min={LIMITS.workMin} max={LIMITS.workMax} onChange={(workSec) => patchStep(i, { workSec })} />
                   </td>
                   <td>
                     <button
@@ -229,7 +205,7 @@ export function EditorPage() {
                       />
                     </td>
                     <td>
-                      <Seconds label={`${label} 준비 시간`} value={step.restSec} min={LIMITS.restMin} max={LIMITS.restMax} onChange={(restSec) => patchStep(i, { restSec })} />
+                      <TimeDial label={`${label} 준비 시간`} value={step.restSec} min={LIMITS.restMin} max={LIMITS.restMax} onChange={(restSec) => patchStep(i, { restSec })} />
                     </td>
                     <td colSpan={2}>
                       <button

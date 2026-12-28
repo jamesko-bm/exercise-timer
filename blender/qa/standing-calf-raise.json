@@ -1,0 +1,55 @@
+{
+  "exercise": "standing-calf-raise",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    21.202,
+    21.966
+  ],
+  "kneeFlexDeg": [
+    23.232,
+    24.647
+  ],
+  "handTwistDeg": [
+    28.346,
+    28.724
+  ],
+  "loopSeamMaxJointStepM": 0.0001,
+  "unintendedIntersections": {},
+  "muscles": {
+    "calves.L": {
+      "target": true,
+      "lengthMinM": 0.3987,
+      "lengthMaxM": 0.4392,
+      "relativeChange": 0.0924,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.451,
+        "61": 1.0,
+        "91": 0.451,
+        "120": 0.0
+      }
+    },
+    "calves.R": {
+      "target": true,
+      "lengthMinM": 0.3998,
+      "lengthMaxM": 0.4404,
+      "relativeChange": 0.0923,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.45,
+        "61": 1.0,
+        "91": 0.45,
+        "120": 0.0
+      }
+    }
+  }
+}

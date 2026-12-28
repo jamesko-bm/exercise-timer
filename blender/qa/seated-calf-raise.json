@@ -1,0 +1,55 @@
+{
+  "exercise": "seated-calf-raise",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    57.594,
+    87.679
+  ],
+  "kneeFlexDeg": [
+    81.296,
+    87.998
+  ],
+  "handTwistDeg": [
+    125.118,
+    126.678
+  ],
+  "loopSeamMaxJointStepM": 0.0001,
+  "unintendedIntersections": {},
+  "muscles": {
+    "calves.L": {
+      "target": true,
+      "lengthMinM": 0.3189,
+      "lengthMaxM": 0.3753,
+      "relativeChange": 0.1504,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.478,
+        "61": 1.0,
+        "91": 0.478,
+        "120": 0.001
+      }
+    },
+    "calves.R": {
+      "target": true,
+      "lengthMinM": 0.3197,
+      "lengthMaxM": 0.3759,
+      "relativeChange": 0.1495,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.48,
+        "61": 1.0,
+        "91": 0.48,
+        "120": 0.001
+      }
+    }
+  }
+}

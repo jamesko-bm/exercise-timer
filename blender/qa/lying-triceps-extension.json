@@ -1,0 +1,55 @@
+{
+  "exercise": "lying-triceps-extension",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    22.427,
+    102.697
+  ],
+  "kneeFlexDeg": [
+    66.517,
+    66.535
+  ],
+  "handTwistDeg": [
+    12.707,
+    176.192
+  ],
+  "loopSeamMaxJointStepM": 0.0001,
+  "unintendedIntersections": {},
+  "muscles": {
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3504,
+      "lengthMaxM": 0.3652,
+      "relativeChange": 0.0405,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.696,
+        "61": 0.025,
+        "91": 0.696,
+        "120": 1.0
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3524,
+      "lengthMaxM": 0.3649,
+      "relativeChange": 0.0342,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.673,
+        "61": 0.033,
+        "91": 0.673,
+        "120": 1.0
+      }
+    }
+  }
+}

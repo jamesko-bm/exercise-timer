@@ -6,6 +6,6 @@ for id in "$@"; do
   echo "== $id"
   "$B" -b --factory-startup --python-exit-code 1 --python blender/scripts/build_motion.py -- --id "$id" --force 2>&1 \
     | grep -E "Error|Traceback|line [0-9]|^QA" | sed 's/.*"handToGripErrorM": \(\[[^]]*\]\).*"unintendedIntersections": \(.*\)}/grip \1 hit \2/' | cut -c1-250
-  "$B" -b "blender/scenes/$id.blend" --python-exit-code 1 --python blender/scripts/render_exercise.py -- --exercise "$id" --quality preview --frames 1,61 2>&1 | grep -E "Error"
+  "$B" -b "blender/scenes/$id.blend" --python-exit-code 1 --python blender/scripts/render_exercise.py -- --exercise "$id" --quality preview --frames "${FRAMES:-1,61}" 2>&1 | grep -E "Error"
 done
 true

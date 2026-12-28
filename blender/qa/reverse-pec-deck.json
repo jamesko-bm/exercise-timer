@@ -1,0 +1,55 @@
+{
+  "exercise": "reverse-pec-deck",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.01
+  ],
+  "elbowFlexDeg": [
+    7.269,
+    25.706
+  ],
+  "kneeFlexDeg": [
+    61.676,
+    61.682
+  ],
+  "handTwistDeg": [
+    9.825,
+    81.282
+  ],
+  "loopSeamMaxJointStepM": 0.0005,
+  "unintendedIntersections": {},
+  "muscles": {
+    "upper_back.L": {
+      "target": true,
+      "lengthMinM": 0.1113,
+      "lengthMaxM": 0.1352,
+      "relativeChange": 0.1768,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.519,
+        "61": 1.0,
+        "91": 0.519,
+        "120": 0.001
+      }
+    },
+    "upper_back.R": {
+      "target": true,
+      "lengthMinM": 0.1123,
+      "lengthMaxM": 0.1352,
+      "relativeChange": 0.1688,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.516,
+        "61": 1.0,
+        "91": 0.516,
+        "120": 0.001
+      }
+    }
+  }
+}

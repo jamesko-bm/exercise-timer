@@ -1,0 +1,111 @@
+{
+  "exercise": "push-up",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    33.653,
+    134.227
+  ],
+  "kneeFlexDeg": [
+    11.117,
+    11.176
+  ],
+  "handTwistDeg": [
+    133.616,
+    160.246
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3027,
+      "lengthMaxM": 0.3382,
+      "relativeChange": 0.105,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.403,
+        "61": 0.002,
+        "91": 0.403,
+        "120": 0.999
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3018,
+      "lengthMaxM": 0.3393,
+      "relativeChange": 0.1107,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.403,
+        "61": 0.0,
+        "91": 0.403,
+        "120": 0.999
+      }
+    },
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.1993,
+      "lengthMaxM": 0.2307,
+      "relativeChange": 0.1362,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.631,
+        "61": 0.999,
+        "91": 0.631,
+        "120": 0.001
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.1984,
+      "lengthMaxM": 0.2296,
+      "relativeChange": 0.1358,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.617,
+        "61": 1.0,
+        "91": 0.617,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1306,
+      "lengthMaxM": 0.19,
+      "relativeChange": 0.3124,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.424,
+        "61": 1.0,
+        "91": 0.424,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1321,
+      "lengthMaxM": 0.1888,
+      "relativeChange": 0.3004,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.425,
+        "61": 1.0,
+        "91": 0.425,
+        "120": 0.001
+      }
+    }
+  }
+}

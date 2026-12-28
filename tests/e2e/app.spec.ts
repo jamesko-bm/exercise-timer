@@ -11,15 +11,28 @@ const video = (page: Page) => page.getByTestId('work-video');
 const videoState = (page: Page) =>
   video(page).evaluate((v: HTMLVideoElement) => ({ paused: v.paused, time: v.currentTime, width: v.videoWidth, duration: v.duration }));
 
+/** 시·분·초 다이얼을 열어 값을 맞춘다. */
+async function setTime(page: Page, label: string, total: number) {
+  await page.getByRole('button', { name: label, exact: true }).click();
+  const parts: [string, number][] = [['분', Math.floor(total / 60)], ['초', total % 60]];
+  for (const [name, value] of parts) {
+    const wheel = page.getByRole('spinbutton', { name, exact: true });
+    await wheel.press('Home');
+    for (const digit of String(value)) await wheel.press(digit);
+    await expect(wheel).toHaveAttribute('aria-valuenow', String(value));
+  }
+  await page.getByRole('button', { name: '확인', exact: true }).click();
+}
+
 async function createRoutine(page: Page, name: string, specs: [string, number, number][]) {
   await page.goto('/admin/routines/new');
   await page.getByLabel('프로그램명').fill(name);
   for (const [i, [exercise, work, rest]] of specs.entries()) {
     await page.getByRole('button', { name: `${exercise} 추가` }).click();
-    await page.getByLabel(`${i + 1}번 운동 시간`, { exact: true }).fill(String(work));
+    await setTime(page, `${i + 1}번 운동 시간`, work);
     if (rest) {
       await page.getByRole('button', { name: `${i + 1}번 준비 삽입` }).click();
-      await page.getByLabel(`${i + 1}번 준비 시간`, { exact: true }).fill(String(rest));
+      await setTime(page, `${i + 1}번 준비 시간`, rest);
     }
   }
 }
@@ -54,7 +67,7 @@ test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', asy
   await expect(steps).toHaveCount(2);
   await expect(steps.nth(0)).toContainText('랫 풀다운');
   // 준비은 운동과 함께 이동
-  await expect(page.getByLabel('2번 준비 시간', { exact: true })).toHaveValue('15');
+  await expect(page.getByLabel('2번 준비 시간', { exact: true })).toHaveText('00:00:15');
 
   // 미저장 이탈 경고
   await page.getByLabel('프로그램명').fill('바뀐 이름');
@@ -62,9 +75,12 @@ test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', asy
   await page.getByRole('button', { name: '계속 편집' }).click();
   await expect(page.getByRole('dialog')).toHaveCount(0);
   await expect(page.getByLabel('프로그램명')).toHaveValue('바뀐 이름');
-  await page.getByLabel('1번 운동 시간', { exact: true }).fill('0');
-  await page.getByRole('button', { name: '저장', exact: true }).click();
-  await expect(page.getByRole('alert')).toContainText('1~3600초');
+  // 운동 시간 0초는 다이얼에서 확인할 수 없다
+  await page.getByRole('button', { name: '1번 운동 시간', exact: true }).click();
+  await page.getByRole('spinbutton', { name: '분', exact: true }).press('Home');
+  await page.getByRole('spinbutton', { name: '초', exact: true }).press('Home');
+  await expect(page.getByRole('button', { name: '확인', exact: true })).toBeDisabled();
+  await page.getByRole('dialog').getByRole('button', { name: '취소' }).click();
   await page.getByRole('button', { name: '취소' }).click();
   await page.getByRole('button', { name: '저장하지 않고 나가기' }).click();
 
@@ -74,6 +90,53 @@ test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', asy
   await page.getByRole('listitem').filter({ hasText: '내 루틴 복사본' }).getByRole('button', { name: '삭제' }).click();
   await page.getByRole('button', { name: '삭제 확인' }).click();
   await expect(page.getByText('내 루틴 복사본')).toHaveCount(0);
+});
+
+test('시간 다이얼: 밀기·휠·위아래 숫자·취소', async ({ page }) => {
+  await createRoutine(page, '다이얼', [['레그 익스텐션', 30, 0]]);
+  const time = page.getByRole('button', { name: '1번 운동 시간', exact: true });
+  await time.click();
+  const seconds = page.getByRole('spinbutton', { name: '초', exact: true });
+  const minutes = page.getByRole('spinbutton', { name: '분', exact: true });
+  const box = (await seconds.boundingBox())!;
+  const x = box.x + box.width / 2;
+  // 위로 두 칸 밀면 +2 (손을 멈췄다 떼어 더 돌지 않게 한다)
+  await page.mouse.move(x, box.y + 140);
+  await page.mouse.down();
+  await page.mouse.move(x, box.y + 28, { steps: 8 });
+  await page.waitForTimeout(150);
+  await page.mouse.up();
+  await expect(seconds).toHaveAttribute('aria-valuenow', '32');
+  await page.mouse.click(x, box.y + 20); // 위 숫자
+  await expect(seconds).toHaveAttribute('aria-valuenow', '31');
+  await minutes.hover();
+  await page.mouse.wheel(0, 100);
+  await expect(minutes).toHaveAttribute('aria-valuenow', '1');
+  await page.getByRole('button', { name: '확인', exact: true }).click();
+  await expect(time).toHaveText('00:01:31');
+  await time.click();
+  await seconds.press('ArrowUp');
+  await page.getByRole('dialog').getByRole('button', { name: '취소' }).click();
+  await expect(time).toHaveText('00:01:31');
+});
+
+test('진행 중 +/- 로 운동·준비 시간을 바꾼다', async ({ page }) => {
+  await createRoutine(page, '조정', [['레그 익스텐션', 40, 30]]);
+  await start(page);
+  await page.getByRole('button', { name: '일시정지' }).click();
+  const time = page.getByTestId('time');
+  const before = Number(await time.textContent());
+  await page.getByRole('button', { name: '남은 시간 10초 늘리기' }).click();
+  await expect(time).toHaveText(String(before + 10));
+  await expect(page.getByTestId('elapsed')).toContainText('전체 시간 01:20');
+  await page.getByRole('button', { name: '남은 시간 10초 줄이기' }).click();
+  await page.getByRole('button', { name: '남은 시간 10초 줄이기' }).click();
+  await expect(time).toHaveText(String(before - 10));
+  // 준비 중에도 된다
+  await page.getByRole('button', { name: '다음', exact: true }).click();
+  await expect(time).toHaveText('30');
+  await page.getByRole('button', { name: '남은 시간 10초 줄이기' }).click();
+  await expect(time).toHaveText('20');
 });
 
 test('실행: 운동(주황)→준비(초록)→다음 운동→완료, 실제 영상 재생', async ({ page }, info) => {

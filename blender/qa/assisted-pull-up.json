@@ -1,0 +1,83 @@
+{
+  "exercise": "assisted-pull-up",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    58.717,
+    118.517
+  ],
+  "kneeFlexDeg": [
+    93.408,
+    93.408
+  ],
+  "handTwistDeg": [
+    96.833,
+    111.424
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "biceps.L": {
+      "target": true,
+      "lengthMinM": 0.2735,
+      "lengthMaxM": 0.318,
+      "relativeChange": 0.1401,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.958,
+        "61": 0.807,
+        "91": 0.958,
+        "120": 0.002
+      }
+    },
+    "biceps.R": {
+      "target": true,
+      "lengthMinM": 0.2729,
+      "lengthMaxM": 0.3162,
+      "relativeChange": 0.1368,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.964,
+        "61": 0.796,
+        "91": 0.964,
+        "120": 0.002
+      }
+    },
+    "latissimus_dorsi.L": {
+      "target": true,
+      "lengthMinM": 0.3124,
+      "lengthMaxM": 0.4231,
+      "relativeChange": 0.2617,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.474,
+        "61": 1.0,
+        "91": 0.474,
+        "120": 0.001
+      }
+    },
+    "latissimus_dorsi.R": {
+      "target": true,
+      "lengthMinM": 0.3102,
+      "lengthMaxM": 0.421,
+      "relativeChange": 0.2632,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.476,
+        "61": 1.0,
+        "91": 0.476,
+        "120": 0.001
+      }
+    }
+  }
+}

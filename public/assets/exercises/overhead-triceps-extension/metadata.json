@@ -1,0 +1,97 @@
+{
+  "id": "overhead-triceps-extension",
+  "nameKo": "오버헤드 트라이셉스 익스텐션",
+  "nameEn": "Overhead Triceps Extension",
+  "category": "arms",
+  "equipmentId": "dumbbell",
+  "equipmentNameKo": "덤벨",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "덤벨 하나를 두 손으로 머리 위에 들고 팔꿈치만 굽혀 뒤로 내렸다가 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "overhead-triceps-extension/loop.mp4",
+    "posterPath": "overhead-triceps-extension/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 88865,
+    "checksum": "176f3ed7080a271e7eee83f0f5988de27e288e433e63f8c78eeab74089555ea5",
+    "posterChecksum": "fb807677889efbbfd846cee108d9dd2c153c0936e0ab931da05432a1c03adcd9",
+    "assetVersion": "176f3ed7080a",
+    "views": [
+      {
+        "path": "overhead-triceps-extension/view-1.mp4",
+        "checksum": "42d94cd774a37adbf0c3ba6f0c61ea5b61d9c015f1c7452ab79e44215e1aaf5a",
+        "bytes": 46362
+      },
+      {
+        "path": "overhead-triceps-extension/view-2.mp4",
+        "checksum": "8d5067e7cd902d0963704c3c55848ecb5de2f461fe9915cffc1f3a639213f4a6",
+        "bytes": 45410
+      },
+      {
+        "path": "overhead-triceps-extension/view-3.mp4",
+        "checksum": "ab55f4dbeae54103b442862bee08dcb33795994c579164e3e2751968997d386f",
+        "bytes": 42330
+      },
+      {
+        "path": "overhead-triceps-extension/view-4.mp4",
+        "checksum": "31b5880ea469101d05f23b9db744be99af99a7ddec50b833ee613e45e32f133e",
+        "bytes": 43269
+      },
+      {
+        "path": "overhead-triceps-extension/view-5.mp4",
+        "checksum": "4a28d2c7c1cf524914a8b5f7f83a16b10bfa6a6b8dadcb6e86c93d952b835fca",
+        "bytes": 45747
+      },
+      {
+        "path": "overhead-triceps-extension/view-6.mp4",
+        "checksum": "b260dc144032c102e4a7822f08eb614fde109a9b743fe41a1a56cca03fe742b6",
+        "bytes": 43368
+      },
+      {
+        "path": "overhead-triceps-extension/view-7.mp4",
+        "checksum": "32c545233dc94e6ff982a532a5c354ec2fe2cb9102dd68df901f0be1bda6ad56",
+        "bytes": 38832
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/overhead-triceps-extension.blend"
+  },
+  "renderedAt": "2026-12-28T11:59:30.003Z"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "dumbbell-kickback",
+  "nameKo": "덤벨 킥백",
+  "nameEn": "Dumbbell Kickback",
+  "category": "arms",
+  "equipmentId": "dumbbell",
+  "equipmentNameKo": "덤벨·벤치",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "상체를 숙이고 위팔을 몸통 옆에 고정한 채 팔꿈치를 뒤로 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "dumbbell-kickback/loop.mp4",
+    "posterPath": "dumbbell-kickback/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 88786,
+    "checksum": "990b00a5444bec0db6b2c15e626c0569a07cbbb16642c0a67e1e64ccfd392cd5",
+    "posterChecksum": "d841c2256ad2d6b60079d2891cf47a98d68fe12ddf51dc12f51de7dd0c8a32b5",
+    "assetVersion": "990b00a5444b",
+    "views": [
+      {
+        "path": "dumbbell-kickback/view-1.mp4",
+        "checksum": "91af1347f6109c50abf4421a6827935124143dfa476cc86c97a9200004c16c58",
+        "bytes": 47881
+      },
+      {
+        "path": "dumbbell-kickback/view-2.mp4",
+        "checksum": "fba3b810cff0fe59b58d7b2f07a4adc43d95ea34ed1b8092df151f10be0bea6a",
+        "bytes": 34382
+      },
+      {
+        "path": "dumbbell-kickback/view-3.mp4",
+        "checksum": "be66336684ed4602e448313170683b666221fd4099ae8a793950f3429344801b",
+        "bytes": 32719
+      },
+      {
+        "path": "dumbbell-kickback/view-4.mp4",
+        "checksum": "72e8a8a675c1ff63d03206fbb254c01fb86d9ee9a3f5f9d7288fb7a8b9f4333d",
+        "bytes": 28413
+      },
+      {
+        "path": "dumbbell-kickback/view-5.mp4",
+        "checksum": "3e2fed734f1e04c9ff6ea5fc873d6309b55602ed826d82e6bc3d4a40ea0843c3",
+        "bytes": 23696
+      },
+      {
+        "path": "dumbbell-kickback/view-6.mp4",
+        "checksum": "6e90c86be75fbaebbe9af7c9ce63e3bd4dad1d139d192a88a3a757422101b793",
+        "bytes": 25804
+      },
+      {
+        "path": "dumbbell-kickback/view-7.mp4",
+        "checksum": "262c0f0f480c5bbe7167a2e1c9bd30fa1b596b8bc867670c9f4d91358e8f7afe",
+        "bytes": 33422
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-kickback.blend"
+  },
+  "renderedAt": "2026-12-28T12:31:05.998Z"
+}

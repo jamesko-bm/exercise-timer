@@ -1,0 +1,83 @@
+{
+  "exercise": "barbell-shoulder-press",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    55.293,
+    139.671
+  ],
+  "kneeFlexDeg": [
+    21.554,
+    21.587
+  ],
+  "handTwistDeg": [
+    124.802,
+    143.097
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1683,
+      "lengthMaxM": 0.1926,
+      "relativeChange": 0.1261,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.363,
+        "31": 0.965,
+        "61": 0.0,
+        "91": 0.965,
+        "120": 0.365
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1664,
+      "lengthMaxM": 0.1893,
+      "relativeChange": 0.1209,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.276,
+        "31": 0.975,
+        "61": 0.0,
+        "91": 0.975,
+        "120": 0.278
+      }
+    },
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.2959,
+      "lengthMaxM": 0.3791,
+      "relativeChange": 0.2194,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.231,
+        "61": 0.038,
+        "91": 0.231,
+        "120": 0.999
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.2973,
+      "lengthMaxM": 0.3787,
+      "relativeChange": 0.2151,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.206,
+        "61": 0.06,
+        "91": 0.206,
+        "120": 0.999
+      }
+    }
+  }
+}

@@ -599,5 +599,354 @@
     "secondaryMuscles": [],
     "descriptionKo": "패드에 가슴을 대고 앉아 팔을 뒤로 벌렸다가 천천히 모읍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
     "lite": true
+  },
+  {
+    "id": "standing-calf-raise",
+    "nameKo": "스탠딩 카프 레이즈",
+    "nameEn": "Standing Calf Raise",
+    "category": "legs",
+    "equipmentId": "dumbbell",
+    "equipmentNameKo": "덤벨·발판",
+    "primaryMuscles": [
+      "calves"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "발 앞부분을 발판에 올리고 뒤꿈치를 최대한 들었다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "seated-calf-raise",
+    "nameKo": "시티드 카프 레이즈",
+    "nameEn": "Seated Calf Raise",
+    "category": "legs",
+    "equipmentId": "calf-raise-machine",
+    "equipmentNameKo": "시티드 카프 머신",
+    "primaryMuscles": [
+      "calves"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "앉아서 무릎 위에 패드를 올리고 뒤꿈치를 들었다가 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "seated-leg-curl",
+    "nameKo": "시티드 레그 컬",
+    "nameEn": "Seated Leg Curl",
+    "category": "legs",
+    "equipmentId": "leg-curl-machine",
+    "equipmentNameKo": "레그 컬 머신",
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "앉아서 허벅지를 고정하고 발목 패드를 뒤아래로 당겼다가 천천히 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "leg-press",
+    "nameKo": "레그 프레스",
+    "nameEn": "Leg Press",
+    "category": "legs",
+    "equipmentId": "leg-press-machine",
+    "equipmentNameKo": "레그 프레스 머신",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "발판에 발을 두고 무릎을 굽혔다가 밀어내되 무릎을 잠그지 않습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "nameKo": "불가리안 스플릿 스쿼트",
+    "nameEn": "Bulgarian Split Squat",
+    "category": "legs",
+    "equipmentId": "bench",
+    "equipmentNameKo": "벤치",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "뒷발을 벤치에 올리고 앞다리 힘으로 내려갔다가 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "stiff-leg-deadlift",
+    "nameKo": "스티프 레그 데드리프트",
+    "nameEn": "Stiff-leg Deadlift",
+    "category": "legs",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨",
+    "primaryMuscles": [
+      "hamstrings",
+      "gluteus"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "무릎을 거의 편 채 엉덩이를 접어 바를 다리를 따라 내렸다가 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "hip-thrust",
+    "nameKo": "힙 쓰러스트",
+    "nameEn": "Hip Thrust",
+    "category": "legs",
+    "equipmentId": "barbell",
+    "equipmentNameKo": "바벨·벤치",
+    "primaryMuscles": [
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "등 위쪽을 벤치에 대고 바를 골반에 얹어 엉덩이를 밀어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "glute-bridge",
+    "nameKo": "브릿지",
+    "nameEn": "Glute Bridge",
+    "category": "legs",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "누워서 무릎을 세우고 엉덩이를 들어 몸통과 허벅지를 일직선으로 만듭니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "assisted-pull-up",
+    "nameKo": "어시스트 풀업",
+    "nameEn": "Assisted Pull-up",
+    "category": "back",
+    "equipmentId": "assisted-pull-up-machine",
+    "equipmentNameKo": "어시스트 풀업 머신",
+    "primaryMuscles": [
+      "latissimus_dorsi"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "descriptionKo": "무릎을 보조 패드에 대고 매달려 턱이 바에 가까워질 때까지 당깁니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "back-extension",
+    "nameKo": "백 익스텐션",
+    "nameEn": "Back Extension",
+    "category": "back",
+    "equipmentId": "back-extension-bench",
+    "equipmentNameKo": "백 익스텐션 벤치",
+    "primaryMuscles": [
+      "gluteus",
+      "hamstrings"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "골반을 패드에 대고 상체를 숙였다가 몸이 일직선이 될 때까지 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "walking-lunge",
+    "nameKo": "워킹 런지",
+    "nameEn": "Walking Lunge",
+    "category": "legs",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "한 발씩 번갈아 앞으로 내디디며 런지를 이어 갑니다. 영상은 제자리에서 보여 줍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "side-lunge",
+    "nameKo": "사이드 런지",
+    "nameEn": "Side Lunge",
+    "category": "legs",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "한 발을 옆으로 크게 딛고 그쪽 무릎을 굽혀 앉았다가 돌아옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "lunge-knee-kick",
+    "nameKo": "런지 니킥",
+    "nameEn": "Lunge Knee Kick",
+    "category": "legs",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "뒤로 런지한 뒤 뒷다리의 무릎을 앞으로 힘있게 차올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "jumping-lunge",
+    "nameKo": "점핑 런지",
+    "nameEn": "Jumping Lunge",
+    "category": "legs",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "descriptionKo": "런지 자세에서 뛰어올라 공중에서 앞뒤 발을 바꿔 착지합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "plank",
+    "nameKo": "플랭크",
+    "nameEn": "Forearm Plank",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "아래팔과 발끝으로 버티며 머리부터 발끝까지 곧게 유지합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "high-plank",
+    "nameKo": "핸드 플랭크",
+    "nameEn": "High Plank",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "팔을 편 채 손과 발끝으로 버티며 몸을 곧게 유지합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "crunch",
+    "nameKo": "크런치",
+    "nameEn": "Crunch",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "누워서 무릎을 세우고 상체를 말아 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "reverse-crunch",
+    "nameKo": "리버스 크런치",
+    "nameEn": "Reverse Crunch",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "누워서 골반을 가슴 쪽으로 말아 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "leg-raise",
+    "nameKo": "레그 레이즈",
+    "nameEn": "Lying Leg Raise",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "누워서 다리를 편 채 수직 가까이 들었다가 바닥 직전까지 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "hanging-leg-raise",
+    "nameKo": "행잉 레그 레이즈",
+    "nameEn": "Hanging Leg Raise",
+    "category": "core",
+    "equipmentId": "pull-up-bar",
+    "equipmentNameKo": "풀업 바",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "바에 매달려 다리를 편 채 수평까지 들어 올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "russian-twist",
+    "nameKo": "러시안 트위스트",
+    "nameEn": "Russian Twist",
+    "category": "core",
+    "equipmentId": "weight-plate",
+    "equipmentNameKo": "원판",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "상체를 뒤로 기울여 앉아 원판을 잡고 좌우로 번갈아 비틉니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "cat-cow",
+    "nameKo": "캣-카우 스트레칭",
+    "nameEn": "Cat-Cow Stretch",
+    "category": "stretch",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "네발기기 자세에서 등을 둥글게 말았다가 허리를 낮추는 동작을 천천히 반복합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "world-greatest-stretch",
+    "nameKo": "월드 그레이티스트 스트레칭",
+    "nameEn": "World's Greatest Stretch",
+    "category": "stretch",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "gluteus",
+      "hamstrings"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "런지 자세에서 손을 바닥에 짚고 가슴을 열며 한 팔을 천장으로 뻗습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
   }
 ]

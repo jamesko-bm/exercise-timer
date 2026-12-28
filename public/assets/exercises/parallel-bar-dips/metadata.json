@@ -1,0 +1,100 @@
+{
+  "id": "parallel-bar-dips",
+  "nameKo": "패러렐 바 딥스",
+  "nameEn": "Parallel Bar Dips",
+  "category": "arms",
+  "equipmentId": "dip-bars",
+  "equipmentNameKo": "평행봉",
+  "primaryMuscles": [
+    "triceps",
+    "pectoralis_major"
+  ],
+  "secondaryMuscles": [
+    "anterior_deltoid"
+  ],
+  "descriptionKo": "평행봉을 잡고 상체를 약간 숙여 내려갔다가 팔을 펴 올라옵니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "parallel-bar-dips/loop.mp4",
+    "posterPath": "parallel-bar-dips/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 97997,
+    "checksum": "b9ad8573a6466bd8382ab7e9227698743c76bfece765a164b95c799f73b594a8",
+    "posterChecksum": "342b1477a5c3975ffc6f5e7d210de0ddbd6551eed49336d5756a424b617a76b6",
+    "assetVersion": "b9ad8573a646",
+    "views": [
+      {
+        "path": "parallel-bar-dips/view-1.mp4",
+        "checksum": "45da0dddfe656d33c0d2128daae6c45eccb765db5f02d3b9135c6bd40ac6a320",
+        "bytes": 48702
+      },
+      {
+        "path": "parallel-bar-dips/view-2.mp4",
+        "checksum": "f7a5f6ba3cf91fbe46c940c08c9c7afafe585498d8e41c1dc2d57e7d877d22df",
+        "bytes": 52220
+      },
+      {
+        "path": "parallel-bar-dips/view-3.mp4",
+        "checksum": "86a52d959fdbb820d3ac8beac93782e73413c7279b265fe3e4bea86e78bdabda",
+        "bytes": 42769
+      },
+      {
+        "path": "parallel-bar-dips/view-4.mp4",
+        "checksum": "3bf83e3a568ccdfd23357b02c54b52d92a75c823ecc48c37e1cf8b81d52afd27",
+        "bytes": 52691
+      },
+      {
+        "path": "parallel-bar-dips/view-5.mp4",
+        "checksum": "f7a5da3a554c537bb3b8c6c20345ff7e9bbea07cd01db12adb118fc68252dd80",
+        "bytes": 47062
+      },
+      {
+        "path": "parallel-bar-dips/view-6.mp4",
+        "checksum": "838788d852305fc365cec39a06b32460485c6be5a386f4d012be08aac50af561",
+        "bytes": 50985
+      },
+      {
+        "path": "parallel-bar-dips/view-7.mp4",
+        "checksum": "0bddf9b08692d4cf67ecb3db608e0647446a640000ca40674133d0d7d3db5985",
+        "bytes": 47716
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/parallel-bar-dips.blend"
+  },
+  "renderedAt": "2026-12-28T13:33:36.833Z"
+}

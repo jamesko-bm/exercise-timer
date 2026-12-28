@@ -1,0 +1,83 @@
+{
+  "exercise": "pike-push-up",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    60.54,
+    115.414
+  ],
+  "kneeFlexDeg": [
+    16.174,
+    51.082
+  ],
+  "handTwistDeg": [
+    132.596,
+    142.822
+  ],
+  "loopSeamMaxJointStepM": 0.0001,
+  "unintendedIntersections": {},
+  "muscles": {
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1453,
+      "lengthMaxM": 0.1647,
+      "relativeChange": 0.1179,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.564,
+        "61": 1.0,
+        "91": 0.564,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1426,
+      "lengthMaxM": 0.1623,
+      "relativeChange": 0.121,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.564,
+        "61": 1.0,
+        "91": 0.564,
+        "120": 0.001
+      }
+    },
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3504,
+      "lengthMaxM": 0.3721,
+      "relativeChange": 0.0584,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.386,
+        "61": 0.0,
+        "91": 0.386,
+        "120": 0.999
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3511,
+      "lengthMaxM": 0.3721,
+      "relativeChange": 0.0564,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.379,
+        "61": 0.0,
+        "91": 0.379,
+        "120": 0.999
+      }
+    }
+  }
+}

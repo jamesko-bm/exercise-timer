@@ -1,0 +1,83 @@
+{
+  "exercise": "close-grip-bench-press",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    43.251,
+    139.126
+  ],
+  "kneeFlexDeg": [
+    66.517,
+    66.535
+  ],
+  "handTwistDeg": [
+    147.517,
+    155.41
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3023,
+      "lengthMaxM": 0.3396,
+      "relativeChange": 0.1098,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.559,
+        "61": 0.0,
+        "91": 0.559,
+        "120": 1.0
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3018,
+      "lengthMaxM": 0.342,
+      "relativeChange": 0.1176,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.531,
+        "61": 0.0,
+        "91": 0.531,
+        "120": 1.0
+      }
+    },
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.198,
+      "lengthMaxM": 0.2292,
+      "relativeChange": 0.1364,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.945,
+        "61": 0.703,
+        "91": 0.945,
+        "120": 0.002
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.1973,
+      "lengthMaxM": 0.2289,
+      "relativeChange": 0.1379,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.935,
+        "61": 0.747,
+        "91": 0.935,
+        "120": 0.002
+      }
+    }
+  }
+}

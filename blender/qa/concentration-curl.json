@@ -1,0 +1,55 @@
+{
+  "exercise": "concentration-curl",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    30.63,
+    115.5
+  ],
+  "kneeFlexDeg": [
+    65.743,
+    65.753
+  ],
+  "handTwistDeg": [
+    0.155,
+    160.014
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "biceps.L": {
+      "target": true,
+      "lengthMinM": 0.2454,
+      "lengthMaxM": 0.311,
+      "relativeChange": 0.2107,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.491,
+        "61": 1.0,
+        "91": 0.491,
+        "120": 0.001
+      }
+    },
+    "biceps.R": {
+      "target": true,
+      "lengthMinM": 0.2863,
+      "lengthMaxM": 0.2863,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    }
+  }
+}

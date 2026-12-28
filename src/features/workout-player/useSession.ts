@@ -71,7 +71,7 @@ export function useSession(sessionId: string, byId: ReadonlyMap<string, Exercise
       if (next === current) return;
       stateRef.current = next;
       setState(next);
-      const important = next.status !== current.status || next.token !== current.token;
+      const important = next.status !== current.status || next.token !== current.token || next.durationMs !== current.durationMs;
       if (important || clock() - savedAt.current >= 1000) persist(next);
     },
     [persist],

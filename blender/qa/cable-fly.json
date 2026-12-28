@@ -1,0 +1,55 @@
+{
+  "exercise": "cable-fly",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    33.092,
+    39.133
+  ],
+  "kneeFlexDeg": [
+    6.74,
+    8.115
+  ],
+  "handTwistDeg": [
+    5.106,
+    18.771
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.2116,
+      "lengthMaxM": 0.2653,
+      "relativeChange": 0.2024,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.524,
+        "61": 1.0,
+        "91": 0.524,
+        "120": 0.0
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.2104,
+      "lengthMaxM": 0.2623,
+      "relativeChange": 0.198,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.52,
+        "61": 1.0,
+        "91": 0.52,
+        "120": 0.0
+      }
+    }
+  }
+}

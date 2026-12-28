@@ -1,0 +1,55 @@
+{
+  "exercise": "cable-curl",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    22.31,
+    128.643
+  ],
+  "kneeFlexDeg": [
+    21.555,
+    21.586
+  ],
+  "handTwistDeg": [
+    5.804,
+    15.667
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "biceps.L": {
+      "target": true,
+      "lengthMinM": 0.26,
+      "lengthMaxM": 0.3286,
+      "relativeChange": 0.2087,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.532,
+        "61": 1.0,
+        "91": 0.532,
+        "120": 0.0
+      }
+    },
+    "biceps.R": {
+      "target": true,
+      "lengthMinM": 0.2604,
+      "lengthMaxM": 0.3288,
+      "relativeChange": 0.2081,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.528,
+        "61": 1.0,
+        "91": 0.528,
+        "120": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "exercise": "lateral-raise",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    25.628,
+    27.497
+  ],
+  "kneeFlexDeg": [
+    21.556,
+    21.585
+  ],
+  "handTwistDeg": [
+    71.089,
+    79.295
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1747,
+      "lengthMaxM": 0.1798,
+      "relativeChange": 0.0282,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1729,
+      "lengthMaxM": 0.179,
+      "relativeChange": 0.0343,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.444,
+        "61": 1.0,
+        "91": 0.444,
+        "120": 0.0
+      }
+    }
+  }
+}

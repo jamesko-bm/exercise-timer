@@ -1,0 +1,55 @@
+{
+  "exercise": "preacher-curl",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    21.148,
+    86.722
+  ],
+  "kneeFlexDeg": [
+    68.521,
+    68.528
+  ],
+  "handTwistDeg": [
+    3.398,
+    12.652
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "biceps.L": {
+      "target": true,
+      "lengthMinM": 0.2513,
+      "lengthMaxM": 0.3008,
+      "relativeChange": 0.1648,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.418,
+        "61": 1.0,
+        "91": 0.418,
+        "120": 0.0
+      }
+    },
+    "biceps.R": {
+      "target": true,
+      "lengthMinM": 0.2528,
+      "lengthMaxM": 0.3023,
+      "relativeChange": 0.1637,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.418,
+        "61": 1.0,
+        "91": 0.418,
+        "120": 0.0
+      }
+    }
+  }
+}

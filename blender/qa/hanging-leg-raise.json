@@ -1,0 +1,55 @@
+{
+  "exercise": "hanging-leg-raise",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.011
+  ],
+  "elbowFlexDeg": [
+    7.269,
+    32.392
+  ],
+  "kneeFlexDeg": [
+    0.0,
+    0.0
+  ],
+  "handTwistDeg": [
+    107.392,
+    109.457
+  ],
+  "loopSeamMaxJointStepM": 0.0,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.3431,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.1303,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.495,
+        "61": 1.0,
+        "91": 0.495,
+        "120": 0.0
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.3431,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.1303,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.495,
+        "61": 1.0,
+        "91": 0.495,
+        "120": 0.0
+      }
+    }
+  }
+}

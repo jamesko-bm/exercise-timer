@@ -20,6 +20,9 @@ const PAUSE_TEXT: Record<string, string> = {
   restored: '이전 운동을 복구했습니다. 최대 1초 정도 오차가 있을 수 있습니다',
 };
 
+/** +/- 한 번에 바뀌는 시간 */
+const ADJUST_SEC = 10;
+
 export function SessionPage() {
   const { sessionId = '' } = useParams();
   return <Session key={sessionId} sessionId={sessionId} />;
@@ -113,8 +116,11 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const nextPoster = next ? media.get(next.exerciseId)?.posterUrl : null;
   const nextVideo = next ? media.get(next.exerciseId)?.videoUrl : undefined;
 
-  const total = totals(plan.steps).total * 1000;
-  const before = totals(plan.steps.slice(0, state.stepIndex)).total * 1000 + (rest ? step.workSec * 1000 : 0);
+  // +/- 로 조정한 시간도 전체 시간과 진행률에 반영한다
+  const adjusted = state.adjustedMs ?? 0;
+  const total = totals(plan.steps).total * 1000 + adjusted;
+  const earlier = adjusted - (state.durationMs - (rest ? step.restSec : step.workSec) * 1000);
+  const before = totals(plan.steps.slice(0, state.stepIndex)).total * 1000 + (rest ? step.workSec * 1000 : 0) + earlier;
   const progress = total ? (before + state.durationMs - state.remainingMs) / total : 0;
 
   // 단계가 바뀌면 첫 프레임부터
@@ -243,6 +249,18 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
             총 소요시간 <b>{formatClock(elapsed)}</b> / 전체 시간 <b>{formatClock(total / 1000)}</b>
           </p>
           <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} total={state.durationMs / 1000} left={seconds} />
+          <div className="adjust" role="group" aria-label="남은 시간 조정">
+            {[-ADJUST_SEC, ADJUST_SEC].map((sec) => (
+              <button
+                key={sec}
+                type="button"
+                aria-label={`남은 시간 ${Math.abs(sec)}초 ${sec < 0 ? '줄이기' : '늘리기'}`}
+                onClick={() => dispatch({ type: 'ADJUST', deltaMs: sec * 1000, now: clock() })}
+              >
+                {sec < 0 ? '−' : '＋'} {Math.abs(sec)}초
+              </button>
+            ))}
+          </div>
           <div className="info-card" data-testid="info-card">
             {memo && (
               <p className="card-memo" data-testid="memo">
@@ -346,6 +364,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
 function Summary({ plan, state, endedAt }: { plan: RoutineSnapshot; state: TimerState; endedAt: string | null }) {
   const navigate = useNavigate();
   const sum = totals(plan.steps);
+  const planned = sum.total + (state.adjustedMs ?? 0) / 1000;
   return (
     <main className="page">
       <section className="card">
@@ -359,7 +378,7 @@ function Summary({ plan, state, endedAt }: { plan: RoutineSnapshot; state: Timer
           ))}
         </ul>
         <p className="totals">
-          총 소요시간 {formatClock((state.actualWorkMs + state.actualRestMs) / 1000)} / 전체 시간 {formatClock(sum.total)}
+          총 소요시간 {formatClock((state.actualWorkMs + state.actualRestMs) / 1000)} / 전체 시간 {formatClock(planned)}
         </p>
         <p>
           실제 운동 {formatClock(state.actualWorkMs / 1000)} · 실제 준비 {formatClock(state.actualRestMs / 1000)}

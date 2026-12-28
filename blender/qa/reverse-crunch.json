@@ -1,0 +1,55 @@
+{
+  "exercise": "reverse-crunch",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    72.133,
+    72.199
+  ],
+  "kneeFlexDeg": [
+    54.24,
+    74.172
+  ],
+  "handTwistDeg": [
+    71.63,
+    72.112
+  ],
+  "loopSeamMaxJointStepM": 0.0,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.2899,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.265,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.492,
+        "61": 1.0,
+        "91": 0.492,
+        "120": 0.0
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.2899,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.265,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.492,
+        "61": 1.0,
+        "91": 0.492,
+        "120": 0.0
+      }
+    }
+  }
+}

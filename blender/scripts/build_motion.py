@@ -13,6 +13,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bpy  # noqa: E402
 import real as c  # noqa: E402
 import motions_arms  # noqa: E402
+import motions_core  # noqa: E402
+import motions_legs  # noqa: E402
 import motions_upper  # noqa: E402
 from common import V  # noqa: E402
 
@@ -186,6 +188,8 @@ MOTIONS = {
     "deadlift": deadlift,
     **motions_arms.MOTIONS,
     **motions_upper.MOTIONS,
+    **motions_legs.MOTIONS,
+    **motions_core.MOTIONS,
 }
 
 
@@ -201,7 +205,8 @@ def main():
     # 이전 버전 백업(.blend1) 이름 바꾸기가 파일 잠금으로 실패한 적이 있어 끈다(장면은 스크립트로 다시 만든다)
     bpy.context.preferences.filepaths.save_version = 0
     m = MOTIONS[args.id]()
-    c.build_exercise(args.id, m["targets"], m["pose"], m["equipment"], camera=m["camera"], clear_of=m["clear_of"], out=out)
+    c.build_exercise(args.id, m["targets"], m["pose"], m["equipment"], camera=m["camera"], clear_of=m["clear_of"], out=out,
+                     **({"timing": m["timing"]} if "timing" in m else {}))
     # 용량과 렌더 시간을 줄이는 설정(render_exercise.py, package-assets.mjs 가 읽는다)
     bpy.context.scene["lite"] = True
     bpy.ops.wm.save_as_mainfile(filepath=str(out), compress=True)

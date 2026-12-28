@@ -1,0 +1,83 @@
+{
+  "exercise": "stiff-leg-deadlift",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    32.815,
+    34.521
+  ],
+  "kneeFlexDeg": [
+    21.779,
+    30.422
+  ],
+  "handTwistDeg": [
+    100.899,
+    105.9
+  ],
+  "loopSeamMaxJointStepM": 0.0007,
+  "unintendedIntersections": {},
+  "muscles": {
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4356,
+      "lengthMaxM": 0.5499,
+      "relativeChange": 0.2078,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.399,
+        "61": 1.0,
+        "91": 0.399,
+        "120": 0.0
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.4359,
+      "lengthMaxM": 0.5502,
+      "relativeChange": 0.2077,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.399,
+        "61": 1.0,
+        "91": 0.399,
+        "120": 0.0
+      }
+    },
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.2574,
+      "lengthMaxM": 0.3625,
+      "relativeChange": 0.2901,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.273,
+        "61": 1.0,
+        "91": 0.273,
+        "120": 0.0
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.2574,
+      "lengthMaxM": 0.3626,
+      "relativeChange": 0.2902,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.273,
+        "61": 1.0,
+        "91": 0.273,
+        "120": 0.0
+      }
+    }
+  }
+}

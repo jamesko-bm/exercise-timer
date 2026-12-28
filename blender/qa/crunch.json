@@ -1,0 +1,55 @@
+{
+  "exercise": "crunch",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    122.24,
+    125.016
+  ],
+  "kneeFlexDeg": [
+    99.627,
+    99.635
+  ],
+  "handTwistDeg": [
+    33.978,
+    69.277
+  ],
+  "loopSeamMaxJointStepM": 0.0,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.2668,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.3236,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.491,
+        "61": 1.0,
+        "91": 0.491,
+        "120": 0.0
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.2668,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.3236,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.491,
+        "61": 1.0,
+        "91": 0.491,
+        "120": 0.0
+      }
+    }
+  }
+}

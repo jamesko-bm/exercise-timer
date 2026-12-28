@@ -32,6 +32,8 @@ export interface TimerState {
   token: number;
   actualWorkMs: number;
   actualRestMs: number;
+  /** 진행 중 +/- 로 늘리거나 줄인 시간의 합. 예전 기록에는 없다. */
+  adjustedMs?: number;
   outcomes: Record<string, StepOutcome>;
   events: SessionEvent[];
   readyIds: string[];
@@ -47,6 +49,7 @@ export type TimerAction =
   | { type: 'PAUSE'; now: number; reason: PauseReason }
   | { type: 'RESUME'; now: number }
   | { type: 'SKIP'; now: number }
+  | { type: 'ADJUST'; now: number; deltaMs: number }
   | { type: 'PREVIOUS'; now: number }
   | { type: 'STOP'; now: number };
 
@@ -70,6 +73,8 @@ export const initialState: TimerState = {
 };
 
 const MAX_EVENTS = 500;
+const MIN_PHASE_LEFT_MS = 1000;
+const MAX_PHASE_LEFT_MS = 3600_000;
 
 export const isFinished = (s: TimerState) => s.status === 'completed' || s.status === 'stopped';
 
@@ -114,6 +119,21 @@ function enter(state: TimerState, plan: RoutineSnapshot, stepIndex: number, phas
     status: failed ? 'media-error' : hold ? 'paused' : runnable,
     pauseReason: hold && !failed ? state.pauseReason : null,
     resumeStatus: runnable,
+  };
+}
+
+/** 지금 단계의 남은 시간만 늘리거나 줄인다. 1초 아래로는 줄이지 않는다(끝내기는 건너뛰기). */
+function adjust(state: TimerState, deltaMs: number): TimerState {
+  const floor = Math.min(state.remainingMs, MIN_PHASE_LEFT_MS);
+  const remainingMs = Math.max(floor, Math.min(MAX_PHASE_LEFT_MS, state.remainingMs + deltaMs));
+  const applied = remainingMs - state.remainingMs;
+  if (!applied) return state;
+  return {
+    ...state,
+    remainingMs,
+    durationMs: state.durationMs + applied,
+    deadline: state.status === 'running' ? state.deadline + applied : state.deadline,
+    adjustedMs: (state.adjustedMs ?? 0) + applied,
   };
 }
 
@@ -193,10 +213,15 @@ export function reduce(state: TimerState, action: TimerAction, plan: RoutineSnap
     }
     case 'SKIP':
       return advance(current, plan, now, 'skipped');
+    case 'ADJUST':
+      return adjust(current, action.deltaMs);
     case 'PREVIOUS': {
       const outcomes = { ...current.outcomes };
       delete outcomes[step.id];
-      return enter({ ...current, outcomes, events: log(current, plan, 'restarted', now) }, plan, current.stepIndex, 'work', now);
+      // 처음부터 다시 하므로 지금 단계에서 조정한 시간은 뺀다
+      const planned = (current.phase === 'work' ? step.workSec : step.restSec) * 1000;
+      const adjustedMs = (current.adjustedMs ?? 0) - (current.durationMs - planned);
+      return enter({ ...current, adjustedMs, outcomes, events: log(current, plan, 'restarted', now) }, plan, current.stepIndex, 'work', now);
     }
     case 'STOP':
       return { ...current, status: 'stopped', pauseReason: null, events: log(current, plan, 'stopped', now) };

@@ -1,0 +1,55 @@
+{
+  "exercise": "dumbbell-kickback",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    22.627,
+    76.767
+  ],
+  "kneeFlexDeg": [
+    34.445,
+    53.502
+  ],
+  "handTwistDeg": [
+    0.692,
+    161.855
+  ],
+  "loopSeamMaxJointStepM": 0.0001,
+  "unintendedIntersections": {},
+  "muscles": {
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.2933,
+      "lengthMaxM": 0.3124,
+      "relativeChange": 0.0612,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.705,
+        "31": 0.964,
+        "61": 0.0,
+        "91": 0.964,
+        "120": 0.705
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3239,
+      "lengthMaxM": 0.3239,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "exercise": "plank",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    92.912,
+    95.169
+  ],
+  "kneeFlexDeg": [
+    11.117,
+    11.176
+  ],
+  "handTwistDeg": [
+    157.274,
+    157.716
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.3945,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.3945,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    }
+  }
+}

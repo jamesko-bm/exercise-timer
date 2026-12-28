@@ -1,0 +1,83 @@
+{
+  "exercise": "back-extension",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    123.785,
+    128.915
+  ],
+  "kneeFlexDeg": [
+    16.935,
+    16.99
+  ],
+  "handTwistDeg": [
+    65.203,
+    127.973
+  ],
+  "loopSeamMaxJointStepM": 0.0007,
+  "unintendedIntersections": {},
+  "muscles": {
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.2518,
+      "lengthMaxM": 0.3576,
+      "relativeChange": 0.2957,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.363,
+        "61": 1.0,
+        "91": 0.363,
+        "120": 0.0
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.2518,
+      "lengthMaxM": 0.3577,
+      "relativeChange": 0.2959,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.362,
+        "61": 1.0,
+        "91": 0.362,
+        "120": 0.0
+      }
+    },
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4346,
+      "lengthMaxM": 0.5478,
+      "relativeChange": 0.2066,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.44,
+        "61": 1.0,
+        "91": 0.44,
+        "120": 0.0
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.4349,
+      "lengthMaxM": 0.5481,
+      "relativeChange": 0.2065,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.44,
+        "61": 1.0,
+        "91": 0.44,
+        "120": 0.0
+      }
+    }
+  }
+}

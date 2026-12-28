@@ -1,0 +1,55 @@
+{
+  "exercise": "seated-leg-curl",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    36.453,
+    36.943
+  ],
+  "kneeFlexDeg": [
+    9.217,
+    105.143
+  ],
+  "handTwistDeg": [
+    48.116,
+    48.54
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4618,
+      "lengthMaxM": 0.5367,
+      "relativeChange": 0.1396,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.597,
+        "61": 0.939,
+        "91": 0.597,
+        "120": 0.001
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.462,
+      "lengthMaxM": 0.5369,
+      "relativeChange": 0.1396,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.595,
+        "61": 0.942,
+        "91": 0.595,
+        "120": 0.001
+      }
+    }
+  }
+}

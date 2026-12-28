@@ -20,6 +20,26 @@ const apply = (p: RoutineSnapshot, s: TimerState, ...actions: TimerAction[]) => 
 const tick = (now: number): TimerAction => ({ type: 'TICK', now });
 
 describe('타이머 상태 기계', () => {
+  it('+/- 는 지금 단계의 남은 시간만 바꾸고 1초 아래로 줄이지 않는다', () => {
+    let s = apply(sample, started(sample), { type: 'ADJUST', now: 5_000, deltaMs: 10_000 });
+    expect([s.remainingMs, s.durationMs, s.adjustedMs]).toEqual([35_000, 40_000, 10_000]);
+    s = apply(sample, s, tick(39_999));
+    expect([s.phase, s.remainingMs]).toEqual(['work', 1]);
+    s = apply(sample, s, tick(40_000), { type: 'ADJUST', now: 41_000, deltaMs: -60_000 });
+    expect([s.phase, s.remainingMs, s.adjustedMs]).toEqual(['rest', 1_000, 2_000]);
+    s = apply(sample, s, tick(42_000));
+    expect([s.stepIndex, s.phase, s.remainingMs]).toEqual([1, 'work', 30_000]);
+  });
+
+  it('일시정지 중 조정한 시간은 재개 후에도 유지되고, 이전(다시)은 조정분을 되돌린다', () => {
+    let s = apply(sample, started(sample), { type: 'PAUSE', now: 10_000, reason: 'user' }, { type: 'ADJUST', now: 20_000, deltaMs: 10_000 });
+    expect([s.status, s.remainingMs, s.actualWorkMs]).toEqual(['paused', 30_000, 10_000]);
+    s = apply(sample, s, { type: 'RESUME', now: 30_000 }, tick(59_999));
+    expect([s.phase, s.remainingMs]).toEqual(['work', 1]);
+    s = apply(sample, s, { type: 'PREVIOUS', now: 59_999 });
+    expect([s.remainingMs, s.adjustedMs]).toEqual([30_000, 0]);
+  });
+
   it('30/10 3종목은 정확히 110초에 완료하고 실제 시간 90/20초', () => {
     let s = started(sample);
     s = apply(sample, s, tick(109_999));

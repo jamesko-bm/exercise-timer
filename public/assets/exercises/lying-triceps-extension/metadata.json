@@ -1,0 +1,97 @@
+{
+  "id": "lying-triceps-extension",
+  "nameKo": "라잉 트라이셉스 익스텐션",
+  "nameEn": "Lying Triceps Extension",
+  "category": "arms",
+  "equipmentId": "barbell",
+  "equipmentNameKo": "EZ바·벤치",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "벤치에 누워 위팔을 세운 채 바를 머리 쪽으로 내렸다가 팔을 폅니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "lying-triceps-extension/loop.mp4",
+    "posterPath": "lying-triceps-extension/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 145514,
+    "checksum": "72f74c8c07c4e7cc937723f6812b57bde44be86495e7ab88b59d84ecec96ae9a",
+    "posterChecksum": "7829d95561adc77a86fd3598538be4dd43fec6855213f35b2dae60141ae5b05b",
+    "assetVersion": "72f74c8c07c4",
+    "views": [
+      {
+        "path": "lying-triceps-extension/view-1.mp4",
+        "checksum": "7f89aa96c9bc75a22e0f188ffe60e65db3bdb2cc3ed7b7519ae50f1a20685f29",
+        "bytes": 63346
+      },
+      {
+        "path": "lying-triceps-extension/view-2.mp4",
+        "checksum": "c2216746c86f207aed79ab4f81d2ae7f2693512fd17f79501ba786e3dd03be0b",
+        "bytes": 80093
+      },
+      {
+        "path": "lying-triceps-extension/view-3.mp4",
+        "checksum": "f8520e4c1cfaf295924842eb2804d771ef9cfa241495fc2715f75ca085509a88",
+        "bytes": 68608
+      },
+      {
+        "path": "lying-triceps-extension/view-4.mp4",
+        "checksum": "984f54bd5dfc694299cfd087dc4a231a4a7052a87357942fe5ddc86c44483000",
+        "bytes": 74612
+      },
+      {
+        "path": "lying-triceps-extension/view-5.mp4",
+        "checksum": "f43fd27c985ec46b85bbf9ffe90e0b1c73d7555316c4eff228309323f3dd33ee",
+        "bytes": 66589
+      },
+      {
+        "path": "lying-triceps-extension/view-6.mp4",
+        "checksum": "9c65b8043e6613f7a50ba90c2368107bccf67383d6c9c96e2d64e09e8b021220",
+        "bytes": 67472
+      },
+      {
+        "path": "lying-triceps-extension/view-7.mp4",
+        "checksum": "a9f479071db462eb8bbfb423276e280628dc4215255b1b7c7dffb1bc53f6e814",
+        "bytes": 58268
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lying-triceps-extension.blend"
+  },
+  "renderedAt": "2026-12-28T11:20:02.916Z"
+}

@@ -1,0 +1,111 @@
+{
+  "exercise": "incline-push-up",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    47.946,
+    127.494
+  ],
+  "kneeFlexDeg": [
+    11.117,
+    11.176
+  ],
+  "handTwistDeg": [
+    140.591,
+    172.032
+  ],
+  "loopSeamMaxJointStepM": 0.0003,
+  "unintendedIntersections": {},
+  "muscles": {
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1475,
+      "lengthMaxM": 0.2001,
+      "relativeChange": 0.2631,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.435,
+        "61": 1.0,
+        "91": 0.435,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1485,
+      "lengthMaxM": 0.1986,
+      "relativeChange": 0.2526,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.434,
+        "61": 1.0,
+        "91": 0.434,
+        "120": 0.001
+      }
+    },
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.3056,
+      "lengthMaxM": 0.3313,
+      "relativeChange": 0.0777,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.489,
+        "61": 0.0,
+        "91": 0.489,
+        "120": 1.0
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.3041,
+      "lengthMaxM": 0.3321,
+      "relativeChange": 0.0843,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.49,
+        "61": 0.0,
+        "91": 0.49,
+        "120": 1.0
+      }
+    },
+    "pectoralis_major.L": {
+      "target": true,
+      "lengthMinM": 0.193,
+      "lengthMaxM": 0.2409,
+      "relativeChange": 0.1988,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.556,
+        "61": 1.0,
+        "91": 0.556,
+        "120": 0.001
+      }
+    },
+    "pectoralis_major.R": {
+      "target": true,
+      "lengthMinM": 0.193,
+      "lengthMaxM": 0.2398,
+      "relativeChange": 0.195,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.552,
+        "61": 1.0,
+        "91": 0.552,
+        "120": 0.001
+      }
+    }
+  }
+}

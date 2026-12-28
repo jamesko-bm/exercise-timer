@@ -1,0 +1,111 @@
+{
+  "exercise": "bulgarian-split-squat",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    93.636,
+    93.929
+  ],
+  "kneeFlexDeg": [
+    20.173,
+    109.175
+  ],
+  "handTwistDeg": [
+    20.56,
+    21.203
+  ],
+  "loopSeamMaxJointStepM": 0.0004,
+  "unintendedIntersections": {},
+  "muscles": {
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.302,
+      "lengthMaxM": 0.356,
+      "relativeChange": 0.1514,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.308,
+        "61": 0.0,
+        "91": 0.308,
+        "120": 0.998
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.1862,
+      "lengthMaxM": 0.2098,
+      "relativeChange": 0.1126,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.268,
+        "61": 1.0,
+        "91": 0.268,
+        "120": 0.0
+      }
+    },
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4758,
+      "lengthMaxM": 0.4796,
+      "relativeChange": 0.0078,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.3398,
+      "lengthMaxM": 0.3411,
+      "relativeChange": 0.0037,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "quadriceps.L": {
+      "target": true,
+      "lengthMinM": 0.4986,
+      "lengthMaxM": 0.5138,
+      "relativeChange": 0.0295,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "quadriceps.R": {
+      "target": true,
+      "lengthMinM": 0.602,
+      "lengthMaxM": 0.6124,
+      "relativeChange": 0.017,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    }
+  }
+}

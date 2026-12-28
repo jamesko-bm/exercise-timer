@@ -4,6 +4,7 @@ import { OrbitFrame, useOrbit } from './Orbit';
 
 export const MUSCLE_KO: Record<string, string> = {
   quadriceps: '대퇴사두근',
+  abs: '복근',
   pectoralis_major: '대흉근',
   triceps: '상완삼두근',
   anterior_deltoid: '전면 삼각근',

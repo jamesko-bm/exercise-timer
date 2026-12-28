@@ -1,0 +1,83 @@
+{
+  "exercise": "bench-dips",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.009
+  ],
+  "elbowFlexDeg": [
+    7.269,
+    106.394
+  ],
+  "kneeFlexDeg": [
+    7.265,
+    52.657
+  ],
+  "handTwistDeg": [
+    4.966,
+    156.341
+  ],
+  "loopSeamMaxJointStepM": 0.0002,
+  "unintendedIntersections": {},
+  "muscles": {
+    "triceps.L": {
+      "target": true,
+      "lengthMinM": 0.2726,
+      "lengthMaxM": 0.3258,
+      "relativeChange": 0.1632,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.342,
+        "61": 1.0,
+        "91": 0.342,
+        "120": 0.001
+      }
+    },
+    "triceps.R": {
+      "target": true,
+      "lengthMinM": 0.2712,
+      "lengthMaxM": 0.3242,
+      "relativeChange": 0.1634,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.352,
+        "61": 1.0,
+        "91": 0.352,
+        "120": 0.001
+      }
+    },
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1855,
+      "lengthMaxM": 0.217,
+      "relativeChange": 0.1451,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.29,
+        "61": 1.0,
+        "91": 0.29,
+        "120": 0.0
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.185,
+      "lengthMaxM": 0.214,
+      "relativeChange": 0.1357,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.281,
+        "61": 1.0,
+        "91": 0.281,
+        "120": 0.0
+      }
+    }
+  }
+}
