@@ -23,7 +23,7 @@ function Invoke-Blender {
 
 Invoke-Blender --factory-startup --python-exit-code 1 --python blender\scripts\build_avatar.py '--' --force
 Invoke-Blender blender\scenes\avatar_base.blend --python-exit-code 1 --python blender\scripts\validate_scene.py
-foreach ($id in 'leg-extension', 'chest-press', 'lat-pulldown', 'squat', 'bench-press', 'pull-up') {
+foreach ($id in 'leg-extension', 'chest-press', 'lat-pulldown', 'squat', 'bench-press', 'pull-up', 'running') {
     $script = 'blender\scripts\build_' + $id.Replace('-', '_') + '.py'
     Invoke-Blender --factory-startup --python-exit-code 1 --python $script '--' --force
     Invoke-Blender "blender\scenes\$id.blend" --python-exit-code 1 --python blender\scripts\validate_scene.py

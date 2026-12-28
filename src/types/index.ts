@@ -34,6 +34,8 @@ export interface RoutineStep {
   exerciseId: string;
   workSec: number;
   restSec: number;
+  /** 전체화면 보기 오른쪽 아래에 표시하는 메모 */
+  memo?: string;
 }
 
 export interface Routine {

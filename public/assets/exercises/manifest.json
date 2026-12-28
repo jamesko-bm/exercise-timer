@@ -597,6 +597,107 @@
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pull-up.blend"
       },
       "renderedAt": "2026-12-27T19:52:25.945Z"
+    },
+    {
+      "id": "running",
+      "nameKo": "달리기",
+      "nameEn": "Running",
+      "category": "cardio",
+      "equipmentId": "treadmill",
+      "equipmentNameKo": "트레드밀",
+      "primaryMuscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "gluteus"
+      ],
+      "descriptionKo": "상체를 살짝 앞으로 기울이고 팔을 앞뒤로 흔들며 발을 몸 아래에 가볍게 디딥니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "running/loop.mp4",
+        "posterPath": "running/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 1016449,
+        "checksum": "859916c469af48d457d0fbde44db68badb758545faf0bc610b2b9877836e68da",
+        "posterChecksum": "a37eea05709bfd6b1c911d38b2ce64e72c746b100430040102f5cef8d6262a54",
+        "assetVersion": "859916c469af",
+        "views": [
+          {
+            "path": "running/view-1.mp4",
+            "checksum": "f1cd772ff87e11b9365407fbacdfd9f18165655d4b26f0e698f227bc6db90e3b",
+            "bytes": 379703
+          },
+          {
+            "path": "running/view-2.mp4",
+            "checksum": "f7799afda852ae3a3e10d6d676b55ab2327aa5ebd3b64a325e371b69aacec7a3",
+            "bytes": 334689
+          },
+          {
+            "path": "running/view-3.mp4",
+            "checksum": "dce966d87da0a4576d1f5643da8836495004ed09e70e1f9b85b3d15a30283be4",
+            "bytes": 318188
+          },
+          {
+            "path": "running/view-4.mp4",
+            "checksum": "e5a152085c15f3d3fffe03f8cc53a069bf2bebe539ee2e52e91b36ef7829ba68",
+            "bytes": 363912
+          },
+          {
+            "path": "running/view-5.mp4",
+            "checksum": "5d94f14de2fc20530b053936d03e2a1b01c7267f8ad5da22e0ef2b9aee4ec1d9",
+            "bytes": 392087
+          },
+          {
+            "path": "running/view-6.mp4",
+            "checksum": "68cd46e7575f76b2eb047f8f359dac9ebcbd629003c86f8498567018facc8c78",
+            "bytes": 308356
+          },
+          {
+            "path": "running/view-7.mp4",
+            "checksum": "aab4d84bc3ebbae6407603443efaa28a91c1397b1899774c23d457b4de7fde6d",
+            "bytes": 267312
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/running.blend"
+      },
+      "renderedAt": "2026-12-28T00:55:29.427Z"
     }
   ]
 }

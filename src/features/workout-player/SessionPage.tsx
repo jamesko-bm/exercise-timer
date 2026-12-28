@@ -84,12 +84,26 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const [confirming, setConfirming] = useState(false);
   const [previewNext, setPreviewNext] = useState(false);
   const resumeAfterConfirm = useRef(false);
+  // 전체화면 보기: 영상·시간·다음 안내만 남긴다. 전체화면 API 가 없는 기기에서도 배치는 적용한다.
+  const [focus, setFocus] = useState(() => !!document.fullscreenElement);
+  const [menu, setMenu] = useState(false);
+
+  useEffect(() => {
+    const sync = () => {
+      setFocus(!!document.fullscreenElement);
+      setMenu(false);
+    };
+    document.addEventListener('fullscreenchange', sync);
+    return () => document.removeEventListener('fullscreenchange', sync);
+  }, []);
 
   const step = plan.steps[state.stepIndex]!;
   const next = plan.steps[state.stepIndex + 1];
   const rest = state.phase === 'rest';
   const playing = state.status === 'running' && !rest;
   const src = media.get(step.exerciseId)?.videoUrl;
+  // 휴식 중에는 곧 할 운동의 메모를 보여 준다
+  const memo = (rest ? next : step)?.memo?.trim();
   const orbit = useOrbit(video, src, viewsOf(step.exerciseId));
   const seconds = Math.ceil(state.remainingMs / 1000);
   const timeText = timeFormat === 'mmss' || seconds >= 60 ? formatClock(seconds) : String(seconds);
@@ -156,8 +170,20 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
     if (resumeAfterConfirm.current) dispatch({ type: 'RESUME', now: clock() });
   };
 
+  const toggleFocus = () => {
+    setFocus(!focus);
+    setMenu(false);
+    if (document.fullscreenElement) void document.exitFullscreen();
+    else if (!focus) void document.documentElement.requestFullscreen?.().catch(() => undefined);
+  };
+
   return (
-    <div className={`player ${rest ? 'is-rest' : 'is-work'}`}>
+    <div className={`player ${rest ? 'is-rest' : 'is-work'} ${focus ? 'focus' : ''}`}>
+      {focus && (
+        <button type="button" className="menu-button" aria-expanded={menu} onClick={() => setMenu(!menu)}>
+          메뉴
+        </button>
+      )}
       <header>
         <h1>{plan.name}</h1>
         <p>
@@ -224,7 +250,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
             ) : (
               <>
                 <p className="title">{step.name}</p>
-                <p>
+                <p className="count">
                   {state.stepIndex + 1}/{plan.steps.length}
                 </p>
                 <p className="sub">
@@ -257,19 +283,26 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
             </div>
           )}
           {saveFailed && <p role="alert" className="banner warn">진행 상태를 저장하지 못하고 있습니다.</p>}
+          {focus && memo && (
+            <p className="memo" data-testid="memo">
+              <small>{rest ? '다음 운동 메모' : '메모'}</small>
+              {memo}
+            </p>
+          )}
           <span className="visually-hidden" aria-live="assertive">
             {rest ? '휴식' : `${step.name} 운동`}
           </span>
         </aside>
       </div>
 
-      <nav className="controls" aria-label="운동 조작">
+      <nav className="controls" aria-label="운동 조작" hidden={focus && !menu}>
         {state.status === 'paused' ? (
           <button
             type="button"
             className="primary"
             onClick={() => {
               unlockAudio();
+              setMenu(false);
               dispatch({ type: 'RESUME', now: clock() });
             }}
           >
@@ -289,14 +322,8 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         <button type="button" aria-pressed={!sound} onClick={() => (unlockAudio(), toggleSound())}>
           {sound ? '음소거' : '소리 켜기'}
         </button>
-        <button
-          type="button"
-          onClick={() => {
-            if (document.fullscreenElement) void document.exitFullscreen();
-            else void document.documentElement.requestFullscreen?.().catch(() => undefined);
-          }}
-        >
-          전체화면
+        <button type="button" onClick={toggleFocus}>
+          {focus ? '전체화면 나가기' : '전체화면'}
         </button>
         <button type="button" className="danger" onClick={askStop}>
           종료

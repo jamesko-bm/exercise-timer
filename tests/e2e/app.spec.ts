@@ -309,7 +309,7 @@ test('seed 110초 실시간 완주(가속 없음)', async ({ page }) => {
 test('라이브러리의 재생 버튼을 누르면 운동 영상이 재생된다', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '라이브러리' }).click();
-  for (const name of ['레그 익스텐션', '체스트 프레스', '랫 풀다운', '스쿼트', '벤치프레스', '풀업']) {
+  for (const name of ['레그 익스텐션', '체스트 프레스', '랫 풀다운', '스쿼트', '벤치프레스', '풀업', '달리기']) {
     await page.getByRole('button', { name: `${name} 재생` }).click();
     const video = page.getByRole('dialog').locator('video');
     await expect.poll(() => video.evaluate((v: HTMLVideoElement) => !v.paused && v.currentTime > 0.3)).toBe(true);
@@ -356,4 +356,63 @@ test('운동 중에도 회전할 수 있고 타이머는 계속 간다', async (
   await page.getByRole('button', { name: '오른쪽으로 회전' }).click();
   await expect(page.getByTestId('orbit-area')).toHaveAttribute('data-view', '2');
   await expect.poll(async () => (await videoState(page)).paused).toBe(true);
+});
+
+for (const [name, width, height] of [
+  ['desktop', 1440, 900],
+  ['phone-landscape', 844, 390],
+  ['phone-portrait', 390, 844],
+] as const)
+  test(`전체화면 보기 ${name}: 영상·시간·다음 안내와 메뉴 버튼만`, async ({ page }) => {
+    await createRoutine(page, '전체', [['레그 익스텐션', 30, 5], ['스쿼트', 10, 0]]);
+    await start(page);
+    await page.setViewportSize({ width, height });
+    await page.getByRole('button', { name: '전체화면', exact: true }).click();
+    const menu = page.getByRole('button', { name: '메뉴' });
+    await expect(menu).toBeVisible();
+    await expect(page.getByRole('navigation', { name: '운동 조작' })).toBeHidden();
+    await expect(page.getByRole('heading', { name: '전체' })).toBeHidden();
+    await expect(page.getByTestId('info-card')).toContainText('다음: 스쿼트');
+    await expect(page.getByTestId('info-card').getByText('레그 익스텐션')).toBeHidden();
+    const video = (await page.getByTestId('work-video').boundingBox())!;
+    const time = (await page.getByTestId('time').boundingBox())!;
+    if (width > height) expect(time.x).toBeGreaterThan(video.x + video.width - 1);
+    else expect(time.y).toBeGreaterThan(video.y + video.height - 1);
+    for (const box of [video, time, (await page.getByTestId('info-card').boundingBox())!]) {
+      expect(box.x + box.width).toBeLessThanOrEqual(width + 1);
+      expect(box.y + box.height).toBeLessThanOrEqual(height + 1);
+    }
+    await page.screenshot({ path: test.info().outputPath(`focus-${name}.png`) });
+    await menu.click();
+    await page.getByRole('button', { name: '일시정지' }).click();
+    await page.getByRole('button', { name: '재개' }).click();
+    await expect(page.getByRole('navigation', { name: '운동 조작' })).toBeHidden();
+    await menu.click();
+    await page.getByRole('button', { name: '전체화면 나가기' }).click();
+    await expect(menu).toBeHidden();
+    await expect(page.getByRole('navigation', { name: '운동 조작' })).toBeVisible();
+  });
+
+test('운동별 메모: 저장되고 전체화면 오른쪽 아래에 표시된다', async ({ page }) => {
+  await createRoutine(page, '메모', [['레그 익스텐션', 30, 5], ['스쿼트', 10, 0]]);
+  await page.getByLabel('1번 메모').fill('40kg 15회');
+  await page.getByLabel('2번 메모').fill('무릎 주의');
+  await page.getByRole('button', { name: '저장' }).click();
+  await expect(page.getByText('저장했습니다.')).toBeVisible();
+  await page.reload();
+  await expect(page.getByLabel('1번 메모')).toHaveValue('40kg 15회');
+  await start(page);
+  await expect(page.getByTestId('memo')).toBeHidden();
+  await page.getByRole('button', { name: '전체화면', exact: true }).click();
+  const memo = page.getByTestId('memo');
+  await expect(memo).toContainText('40kg 15회');
+  const size = page.viewportSize()!;
+  const box = (await memo.boundingBox())!;
+  expect(box.x + box.width).toBeGreaterThan(size.width - 40);
+  expect(box.y + box.height).toBeGreaterThan(size.height - 40);
+  await page.screenshot({ path: test.info().outputPath('memo.png') });
+  await page.getByRole('button', { name: '메뉴' }).click();
+  await page.getByRole('button', { name: '다음', exact: true }).click();
+  await expect(memo).toContainText('다음 운동 메모');
+  await expect(memo).toContainText('무릎 주의');
 });

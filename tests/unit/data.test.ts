@@ -110,7 +110,7 @@ describe('백업', () => {
 
 describe('manifest', () => {
   const manifest = () => JSON.parse(readFileSync('public/assets/exercises/manifest.json', 'utf8'));
-  it('실제 manifest 6종을 읽는다', () => expect(parseManifest(manifest()).map((e) => e.id)).toEqual(['leg-extension', 'chest-press', 'lat-pulldown', 'squat', 'bench-press', 'pull-up']));
+  it('실제 manifest 7종을 읽는다', () => expect(parseManifest(manifest()).map((e) => e.id)).toEqual(['leg-extension', 'chest-press', 'lat-pulldown', 'squat', 'bench-press', 'pull-up', 'running']));
   it('경로 순회·외부 URL 거부', () => {
     for (const path of ['../secret.mp4', 'http://x/a.mp4', '/etc/a.mp4']) {
       const data = manifest();

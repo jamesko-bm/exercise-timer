@@ -173,6 +173,15 @@ export function EditorPage() {
                   <td className="name">
                     <Thumb exercise={exercise} />
                     <strong>{name}</strong>
+                    <textarea
+                      className="memo-input"
+                      aria-label={`${label} 메모`}
+                      placeholder="메모 (예: 40kg, 15회)"
+                      rows={2}
+                      maxLength={LIMITS.memoMax}
+                      value={step.memo ?? ''}
+                      onChange={(e) => patchStep(i, { memo: e.target.value })}
+                    />
                   </td>
                   <td>
                     <Seconds label={`${label} 운동 시간`} value={step.workSec} min={LIMITS.workMin} max={LIMITS.workMax} onChange={(workSec) => patchStep(i, { workSec })} />
@@ -244,9 +253,6 @@ export function EditorPage() {
         )}
         {notice && <p role="status" className="banner">{notice}</p>}
         <div className="actions bottom">
-          <Link className="btn" to="/admin/exercises/register">
-            운동 등록
-          </Link>
           <button type="button" onClick={() => navigate('/admin/routines')}>
             취소
           </button>

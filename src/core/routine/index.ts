@@ -1,13 +1,14 @@
 import { z } from 'zod';
 import type { Routine, RoutineStep } from '../../types';
 
-export const LIMITS = { nameMax: 80, workMin: 1, workMax: 3600, restMin: 0, restMax: 3600 } as const;
+export const LIMITS = { nameMax: 80, workMin: 1, workMax: 3600, restMin: 0, restMax: 3600, memoMax: 200 } as const;
 
 export const stepSchema = z.object({
   id: z.string().min(1).max(100),
   exerciseId: z.string().regex(/^[a-z0-9-]{1,80}$/),
   workSec: z.number().int().min(LIMITS.workMin).max(LIMITS.workMax),
   restSec: z.number().int().min(LIMITS.restMin).max(LIMITS.restMax),
+  memo: z.string().max(LIMITS.memoMax).optional(),
 });
 
 export const routineSchema = z.object({

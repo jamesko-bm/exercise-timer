@@ -455,7 +455,7 @@ GROUPS = [
     ("quadriceps", r"rectus femoris|vastus"), ("pectoralis_major", r"pectoralis major"),
     ("anterior_deltoid", r"clavicular part of .*deltoid"), ("triceps", r"triceps"), ("biceps", r"biceps brachii"),
     ("upper_back", r"trapezius|rhomboid"), ("latissimus_dorsi", r"latissimus"), ("hamstrings", r"semitendinosus|semimembranosus|biceps femoris"),
-    ("gluteus", r"gluteus"),
+    ("gluteus", r"gluteus"), ("calves", r"gastrocnemius|soleus"),
 ]
 EXTRA_ELEMENTS = r"biceps brachii|triceps brachii|deltoid|pectoralis major|trapezius|biceps femoris|gastrocnemius|rectus femoris|vastus"
 
@@ -744,6 +744,8 @@ def landmarks(body, group, s):
                         ("thigh", add(hip, 0.02, 0.05, -0.13))]
     table["hamstrings"] = [("pelvis", add(hip, -0.02, 0.07, -0.05)), ("thigh", add(hip.lerp(knee, 0.5), 0, 0.06, 0)),
                            ("thigh", add(knee, 0, 0.05, 0.05)), ("shin", add(knee.lerp(ankle, 0.14), 0, 0.035, 0))]
+    table["calves"] = [("thigh", add(knee, 0, 0.045, 0.04)), ("shin", add(knee.lerp(ankle, 0.3), 0, 0.06, 0)),
+                       ("foot", add(ankle, 0, 0.05, -0.02))]
     return [(bone, c.mirrored(p, s)) for bone, p in table[group]]
 
 
@@ -956,10 +958,10 @@ def make_avatar(body):
     return arm, rest, skin
 
 
-def build_exercise(exercise_id, targets, pose_spec, equipment, camera, clear_of, out):
+def build_exercise(exercise_id, targets, pose_spec, equipment, camera, clear_of, out, timing=phase):
     body = BODY
     arm, rest, skin = make_avatar(body)
-    params = [phase(i) for i in range(FRAMES)]
+    params = [timing(i) for i in range(FRAMES)]
     solved = [solve_pose(body, rest, pose_spec(p)) for p in params]
     poses = [s[0] for s in solved]
     animate(body, arm, poses)

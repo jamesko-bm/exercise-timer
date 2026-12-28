@@ -5,6 +5,7 @@ body { margin: 0; }
 h1 { font-size: 1.35rem; margin: 0 0 .75rem; }
 h2 { font-size: 1.1rem; }
 [hidden] { display: none !important; }
+textarea { font: inherit; border: 1px solid var(--line); border-radius: 8px; padding: .4rem .6rem; resize: vertical; }
 button, .btn, input, select { font: inherit; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); padding: 0 .8rem; }
 button, .btn { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; text-decoration: none; white-space: nowrap; }
 button:disabled { opacity: .4; cursor: not-allowed; }
@@ -57,6 +58,7 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .steps .name .thumb { width: 64px; margin-right: .5rem; }
 .steps td.actions { display: table-cell; white-space: nowrap; }
 .steps .actions button { padding: 0 .6rem; margin: 0 .2rem .2rem 0; }
+.memo-input { display: block; width: 100%; min-width: 0; margin-top: .4rem; font-size: .9rem; }
 .drag { cursor: grab; display: block; color: var(--muted); }
 .rest-row td { background: #eefaf3; }
 .seconds { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; }
@@ -117,6 +119,33 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .status-line { margin: 0; min-height: 1.4em; text-align: center; font-weight: 700; }
 .controls { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; padding: .75rem; background: #fff; border-top: 1px solid var(--line); }
 .controls button { min-width: 88px; min-height: 48px; }
+
+/* 전체화면 보기: 좌 영상 / 우 시간·다음 안내, 조작은 [메뉴] 안에 */
+.player.focus { height: 100dvh; min-height: 0; overflow: auto; }
+.player.focus > header, .player.focus .legend, .player.focus .orbit-bar, .player.focus .next-preview button { display: none; }
+.player.focus .stage { grid-template-columns: minmax(0, 70fr) minmax(0, 30fr); grid-template-rows: minmax(0, 1fr); padding: 0 .75rem; align-content: stretch; }
+.player.focus .screen, .player.focus .info { min-width: 0; }
+.player.focus .screen video, .player.focus .screen img { height: 100dvh; max-height: 100dvh; }
+.player.focus .next-preview video, .player.focus .next-preview img { height: 85dvh; }
+.player.focus .ring { width: min(100%, 420px, 55dvh); }
+.player.focus .info-card { width: min(100%, 420px); }
+/* 메모는 오른쪽 아래, 타이머와 안내는 남는 공간의 가운데 */
+.player.focus .info { align-self: stretch; justify-content: center; }
+.player.focus .info:has(.memo) .ring { margin-top: auto; width: min(100%, 420px, 46dvh); }
+.memo { margin: auto 0 .75rem auto; max-width: 100%; max-height: 24dvh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; background: #fff7d6; border: 1px solid #e8d48a; border-radius: 10px; padding: .5rem .8rem; font-size: 1.15rem; font-weight: 700; }
+.memo small { display: block; font-size: .75rem; font-weight: 400; color: var(--muted); }
+/* 운동 중에는 다음 안내만 */
+.player.focus.is-work .info-card .title, .player.focus.is-work .info-card .count { display: none; }
+.player.focus.is-work .info-card .sub { font-size: 1.3rem; color: #fff; }
+.menu-button { position: fixed; top: .6rem; right: .6rem; z-index: 2; background: rgb(255 255 255 / .85); }
+.player.focus .controls { position: fixed; top: 4rem; right: .6rem; bottom: auto; z-index: 2; flex-direction: column; flex-wrap: nowrap; max-height: calc(100dvh - 4.6rem); overflow: auto; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgb(0 0 0 / .2); }
+.player.focus .controls button { flex: none; min-width: 140px; }
+/* 낮은 가로 화면: [메뉴] 자리를 비워 타이머와 겹치지 않게 */
+@media (orientation: landscape) and (max-height: 500px) { .player.focus .stage { padding-right: 5rem; } }
+@media (orientation: portrait) {
+  .player.focus .stage { grid-template-columns: 1fr; grid-template-rows: none; align-content: center; }
+  .player.focus .screen video, .player.focus .screen img { height: auto; max-height: 50dvh; }
+}
 
 @media (max-width: 1100px) {
   .editor { grid-template-columns: 1fr; }
