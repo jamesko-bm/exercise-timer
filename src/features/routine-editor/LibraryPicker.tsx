@@ -41,11 +41,13 @@ export function LibraryPicker({ onAdd }: { onAdd: (exercise: ExerciseInfo) => vo
       </div>
       {found.length === 0 && <p>검색 결과가 없습니다.</p>}
       <ul className={list ? 'cards as-list' : 'cards'}>
-        {found.map((e) => (
+        {found.map((e, i) => (
           <li key={e.id}>
             <Thumb exercise={e} />
             <div>
-              <strong>{e.nameKo}</strong>
+              <strong>
+                {i + 1}. {e.nameKo}
+              </strong>
               <small>{muscleNames(e.primaryMuscles) || CATEGORY_KO[e.category]}</small>
             </div>
             <div className="actions">

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useApp } from '../../app/context';
 import { Modal } from '../../components/ui';
+import type { TimerStyle } from '../../types';
 import { type Backup, exportBackup, findConflicts, importBackup, MAX_BACKUP_BYTES, parseBackup } from '../../data/backup';
 
 // 사용자 요청으로 화면에서 숨김. 기능은 남겨 두었으며 true 로 바꾸면 다시 보인다.
@@ -60,6 +61,14 @@ export function SettingsPage() {
       </label>
       <label>
         <input type="checkbox" checked={settings.fullscreenOnStart} onChange={(e) => updateSettings({ fullscreenOnStart: e.target.checked })} /> 시작할 때 전체 화면
+      </label>
+      <label>
+        타이머 모양
+        <select value={settings.timerStyle} onChange={(e) => updateSettings({ timerStyle: e.target.value as TimerStyle })}>
+          <option value="ring">원형 (아날로그)</option>
+          <option value="flip">플립 시계</option>
+          <option value="digital">디지털 숫자</option>
+        </select>
       </label>
       <label>
         타이머 숫자

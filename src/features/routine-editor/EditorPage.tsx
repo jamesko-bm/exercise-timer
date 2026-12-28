@@ -126,8 +126,8 @@ export function EditorPage() {
           <input value={routine.name} maxLength={LIMITS.nameMax} onChange={(e) => patch({ name: e.target.value })} />
         </label>
         <label>
-          설명
-          <input value={routine.description} maxLength={500} onChange={(e) => patch({ description: e.target.value })} />
+          메모
+          <textarea rows={3} value={routine.description} maxLength={500} onChange={(e) => patch({ description: e.target.value })} />
         </label>
         <p className="totals" data-testid="totals">
           운동 {sum.work}초 · 휴식 {sum.rest}초 · 전체 {sum.total}초 ({formatClock(sum.total)})

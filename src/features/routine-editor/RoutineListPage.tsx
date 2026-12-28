@@ -16,15 +16,16 @@ export function RoutineListPage() {
       <div className="heading">
         <h1>운동 설계</h1>
         <Link className="btn primary" to="/admin/routines/new">
-          새 프로그램
+          새 운동 등록
         </Link>
       </div>
       {routines.length === 0 && <p>저장된 프로그램이 없습니다.</p>}
       <ul className="manage-list">
-        {routines.map((r) => (
+        {routines.map((r, i) => (
           <li key={r.id}>
-            <span>
-              <strong>{r.name}</strong> · {r.steps.length}종목 · {formatClock(totals(r.steps).total)}
+            <span className="routine-name">
+              {i + 1}. <strong>{r.name}</strong> · {r.steps.length}종목 · {formatClock(totals(r.steps).total)}
+              {r.description && <small className="routine-memo">{r.description}</small>}
             </span>
             <span className="actions">
               <Link className="btn" to={`/admin/routines/${r.id}`}>

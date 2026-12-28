@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { useApp } from '../../app/context';
 import { CATEGORY_KO, ExercisePreview, muscleNames, Thumb } from '../../components/ui';
 import type { ExerciseInfo } from '../../types';
@@ -23,7 +22,6 @@ export function LibraryPage() {
     <section className="card">
       <div className="heading">
         <h1>운동 목록</h1>
-        <Link to="/dev/assets">개발용 에셋 상태</Link>
       </div>
       {catalogError && <p role="alert" className="banner warn">{catalogError}</p>}
       <div className="filters">

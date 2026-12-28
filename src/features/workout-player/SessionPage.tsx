@@ -5,7 +5,7 @@ import { OrbitFrame, useOrbit } from '../../components/Orbit';
 import { Modal, MuscleLegend } from '../../components/ui';
 import { formatClock, totals } from '../../core/routine';
 import { isFinished, type TimerState } from '../../core/timer/machine';
-import type { RoutineSnapshot } from '../../types';
+import type { RoutineSnapshot, TimerStyle } from '../../types';
 import { beep, unlockAudio } from './audio';
 import { Ring } from './Ring';
 import { createSession } from './session';
@@ -47,6 +47,7 @@ function Session({ sessionId }: { sessionId: string }) {
       toggleSound={() => updateSettings({ sound: !settings.sound })}
       wakeLock={settings.wakeLock}
       timeFormat={settings.timeFormat}
+      timerStyle={settings.timerStyle}
       showLegend={(id) => byId.get(id)?.origin === 'builtin'}
       viewsOf={(id) => byId.get(id)?.views}
     />
@@ -74,11 +75,12 @@ interface PlayerProps {
   toggleSound: () => void;
   wakeLock: boolean;
   timeFormat: 'seconds' | 'mmss';
+  timerStyle: TimerStyle;
   showLegend: (exerciseId: string) => boolean;
   viewsOf: (exerciseId: string) => string[] | undefined;
 }
 
-function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, toggleSound, wakeLock, timeFormat, showLegend, viewsOf }: PlayerProps) {
+function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, toggleSound, wakeLock, timeFormat, timerStyle, showLegend, viewsOf }: PlayerProps) {
   const video = useRef<HTMLVideoElement>(null);
   const stall = useRef<ReturnType<typeof setTimeout>>(undefined);
   const [confirming, setConfirming] = useState(false);
@@ -240,7 +242,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         </section>
 
         <aside className="info">
-          <Ring label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} ratio={state.durationMs ? state.remainingMs / state.durationMs : 0} />
+          <Ring variant={timerStyle} label={stateLabel} tone={rest ? 'rest' : 'work'} text={timeText} ratio={state.durationMs ? state.remainingMs / state.durationMs : 0} />
           <div className="info-card" data-testid="info-card">
             {rest ? (
               <>

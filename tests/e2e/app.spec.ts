@@ -32,8 +32,15 @@ async function start(page: Page) {
 
 test('seed 샘플 합계와 영상 썸네일', async ({ page }) => {
   await page.goto('/');
+  const item = page.getByRole('button', { name: /1\. 기구 운동 샘플/ });
+  await expect(page.getByText('운동 90초 · 휴식 20초 · 전체 110초')).toBeHidden();
+  await item.click();
   await expect(page.getByText('운동 90초 · 휴식 20초 · 전체 110초')).toBeVisible();
   await expect(page.getByRole('img', { name: '레그 익스텐션 대표 화면' })).toBeVisible();
+  await item.click();
+  await expect(page.getByText('운동 90초 · 휴식 20초 · 전체 110초')).toBeHidden();
+  // 상단 메뉴와 겹치는 아래쪽 버튼은 없다
+  await expect(page.getByRole('main').getByRole('link')).toHaveCount(0);
 });
 
 test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', async ({ page }) => {
@@ -155,19 +162,21 @@ test('일시정지·재개·다음·이전·종료 취소·새로고침 복구·
 test('두 번째 탭은 실행을 소유하지 못한다', async ({ page, context }) => {
   await page.goto('/');
   await page.getByRole('button', { name: '시작', exact: true }).click();
-  await page.getByRole('button', { name: '시작', exact: true }).click();
   await expect(page.getByTestId('phase')).toHaveText('운동');
   const other = await context.newPage();
   await other.goto(page.url());
   await expect(other.getByText('다른 탭에서 운동이 실행 중입니다')).toBeVisible();
 });
 
-test('깨진 영상은 시작 전에 차단한다', async ({ page }) => {
+test('깨진 영상이면 타이머를 시작하지 않고 알려 준다', async ({ page }) => {
   await page.route('**/leg-extension/loop.mp4*', (route) => route.fulfill({ status: 200, contentType: 'video/mp4', body: 'broken' }));
   await page.goto('/');
   await page.getByRole('button', { name: '시작', exact: true }).click();
-  await expect(page.getByRole('alert')).toContainText('레그 익스텐션');
-  await expect(page.getByRole('button', { name: '시작', exact: true })).toBeDisabled();
+  await expect(page.getByTestId('phase')).toHaveText('영상 오류');
+  await expect(page.getByRole('alert')).toContainText('영상을 불러오거나 재생할 수 없습니다');
+  const frozen = await page.getByTestId('time').textContent();
+  await page.waitForTimeout(1500);
+  await expect(page.getByTestId('time')).toHaveText(frozen!);
 });
 
 test('자동 재생이 거부되면 시간을 멈추고 재개를 안내한다', async ({ page }) => {
@@ -182,7 +191,6 @@ test('자동 재생이 거부되면 시간을 멈추고 재개를 안내한다',
   });
   await page.goto('/');
   await page.getByRole('button', { name: '시작', exact: true }).click();
-  await page.getByRole('button', { name: '시작', exact: true }).click();
   await expect(page.getByText('자동 재생을 막았습니다')).toBeVisible();
   const frozen = await page.getByTestId('time').textContent();
   await page.waitForTimeout(1500);
@@ -193,7 +201,6 @@ test('자동 재생이 거부되면 시간을 멈추고 재개를 안내한다',
 
 test('실행 중 영상 오류: 시계를 멈추고 다시 시도로 복구', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('button', { name: '시작', exact: true }).click();
   await page.getByRole('button', { name: '시작', exact: true }).click();
   await expect(page.getByTestId('phase')).toHaveText('운동');
   await video(page).evaluate((v) => v.dispatchEvent(new Event('error')));
@@ -208,8 +215,6 @@ test('실행 중 영상 오류: 시계를 멈추고 다시 시도로 복구', as
 
 test('느린 영상 로드 시간은 카운트다운에 포함하지 않는다', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('button', { name: '시작', exact: true }).click();
-  await expect(page.getByRole('button', { name: '시작', exact: true })).toBeEnabled();
   await page.route('**/loop.mp4*', async (route) => {
     await new Promise((resolve) => setTimeout(resolve, 2000));
     await route.continue();
@@ -248,9 +253,11 @@ for (const [name, width, height] of [['desktop', 1440, 900], ['tablet', 768, 102
       await page.screenshot({ path: info.outputPath(`${name}-${label}.png`) });
     };
     await page.goto('/');
+    await page.getByRole('button', { name: /기구 운동 샘플/ }).click();
     await expect(page.getByText('전체 110초')).toBeVisible();
     await check('home');
-    await page.getByRole('link', { name: '운동 설계' }).last().click();
+    await page.getByRole('link', { name: '운동 설계' }).click();
+    await page.getByRole('link', { name: '편집' }).click();
     await expect(page.getByTestId('step')).toHaveCount(3);
     await check('editor');
     await start(page);
@@ -280,7 +287,6 @@ test('오프라인: 최초 캐시 후 네트워크 없이 운동 실행', async 
   await context.setOffline(true);
   await page.reload();
   await page.getByRole('button', { name: '시작', exact: true }).click();
-  await page.getByRole('button', { name: '시작', exact: true }).click();
   await expect(page.getByTestId('phase')).toHaveText('운동', { timeout: 20_000 });
   await expect.poll(async () => (await videoState(page)).time).toBeGreaterThan(0.3);
   await context.close();
@@ -288,7 +294,6 @@ test('오프라인: 최초 캐시 후 네트워크 없이 운동 실행', async 
 
 test('seed 110초 실시간 완주(가속 없음)', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('button', { name: '시작', exact: true }).click();
   await page.getByRole('button', { name: '시작', exact: true }).click();
   await expect(page.getByTestId('phase')).toHaveText('운동');
   const begin = Date.now();
@@ -431,4 +436,53 @@ test('시간만 보기: 동작을 숨겨도 타이머는 계속 가고 다시 �
   await page.getByRole('button', { name: '휴식 건너뛰기' }).click();
   await expect(video(page)).toBeVisible();
   await expect.poll(async () => (await videoState(page)).paused).toBe(false);
+});
+
+for (const [style, name] of [['flip', '플립 시계'], ['digital', '디지털 숫자'], ['ring', '원형 (아날로그)']] as const)
+  test(`타이머 모양 ${name}: 설정에서 고르면 저장되고 운동 화면에 쓰인다`, async ({ page }) => {
+    await page.goto('/settings');
+    await page.getByLabel('타이머 모양').selectOption({ label: name });
+    await page.reload();
+    await expect(page.getByLabel('타이머 모양')).toHaveValue(style);
+    await createRoutine(page, style, [['레그 익스텐션', 75, 0]]);
+    await start(page);
+    const timer = page.getByRole('timer');
+    await expect(timer).toHaveClass(new RegExp(`style-${style}`));
+    const before = await page.getByTestId('time').textContent();
+    await expect(page.getByTestId('time')).not.toHaveText(before!);
+    await page.waitForTimeout(700);
+    await page.screenshot({ path: test.info().outputPath(`timer-${style}.png`) });
+    await page.setViewportSize({ width: 390, height: 844 });
+    const box = (await timer.boundingBox())!;
+    expect(box.x + box.width).toBeLessThanOrEqual(391);
+    await page.screenshot({ path: test.info().outputPath(`timer-${style}-phone.png`) });
+  });
+
+test('운동 목록에 개발용 링크가 보이지 않는다', async ({ page }) => {
+  await page.goto('/admin/exercises');
+  await expect(page.getByRole('heading', { name: '운동 목록' })).toBeVisible();
+  await expect(page.getByText('개발용')).toHaveCount(0);
+});
+
+test('운동 설계: 일련번호와 등록 메모', async ({ page }) => {
+  await createRoutine(page, '번호확인', [['레그 익스텐션', 10, 0]]);
+  await expect(page.getByRole('complementary', { name: '운동 목록' }).getByText('1. 레그 익스텐션')).toBeVisible();
+  await page.getByLabel('메모', { exact: true }).fill('월요일\n하체');
+  await page.getByRole('button', { name: '저장' }).click();
+  await expect(page.getByText('저장했습니다.')).toBeVisible();
+  await page.goto('/admin/routines');
+  await expect(page.getByRole('link', { name: '새 운동 등록' })).toBeVisible();
+  const items = page.locator('.manage-list li');
+  await expect(items.first()).toContainText('1. ');
+  await expect(items.filter({ hasText: '번호확인' })).toContainText('월요일');
+});
+
+test('목록의 [시작]은 펼침 여부와 상관없이 바로 시작한다', async ({ page }) => {
+  for (const expand of [false, true]) {
+    await page.goto('/');
+    if (expand) await page.getByRole('button', { name: /기구 운동 샘플/ }).click();
+    await page.getByRole('button', { name: '시작', exact: true }).click();
+    await expect(page).toHaveURL(/\/session\//);
+    await expect(page.getByTestId('phase')).toHaveText('운동');
+  }
 });

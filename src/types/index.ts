@@ -63,4 +63,7 @@ export interface Settings {
   wakeLock: boolean;
   fullscreenOnStart: boolean;
   timeFormat: 'seconds' | 'mmss';
+  timerStyle: TimerStyle;
 }
+
+export type TimerStyle = 'ring' | 'flip' | 'digital';

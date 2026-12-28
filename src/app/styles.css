@@ -34,6 +34,17 @@ ul, ol { padding-left: 1.2rem; }
 .routine-list button[aria-pressed='true'] { border: 2px solid var(--accent); background: #e8f1f6; }
 .routine-list span { color: var(--muted); font-size: .85rem; }
 .manage-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.program-list { list-style: none; padding: 0; margin: 0; }
+.program-list > li { border: 1px solid var(--line); border-radius: 10px; margin-bottom: .6rem; padding: .5rem; }
+.program-head { display: flex; gap: .5rem; align-items: center; }
+.program-head .program-toggle { flex: 1; min-width: 0; justify-content: flex-start; gap: .7rem; border: 0; text-align: left; white-space: normal; padding: .4rem; }
+.program-toggle strong, .program-toggle small { display: block; overflow-wrap: anywhere; }
+.program-toggle small { color: var(--muted); }
+.program-head > .primary { flex: none; min-width: 80px; }
+.program-body { border-top: 1px solid var(--line); margin-top: .5rem; padding: .6rem .4rem 0; }
+.program-body .routine-memo { margin: 0 0 .5rem; }
+.routine-memo { display: block; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--muted); }
+.routine-name { min-width: 0; }
 .step-preview li { display: flex; gap: .8rem; align-items: center; margin-bottom: .5rem; }
 .thumb { width: 96px; aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; flex: none; vertical-align: middle; }
 .thumb-empty { display: inline-grid; place-items: center; background: #e5e7eb; font-size: .7rem; color: var(--muted); }
@@ -111,6 +122,33 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .ring.rest .ring-label { color: var(--rest); }
 .ring-time { font-weight: 800; font-size: 34cqw; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .ring-time.long { font-size: 22cqw; }
+.ring.style-flip, .ring.style-digital { aspect-ratio: auto; container-type: inline-size; }
+.board { display: flex; flex-direction: column; align-items: center; gap: 4cqw; width: 100%; padding: 5cqw 4cqw; background: var(--dark); border-radius: 6cqw; color: #fff; }
+.digits { --digit: 30cqw; display: flex; justify-content: center; align-items: center; gap: 2cqw; }
+.digits.long { --digit: 18cqw; }
+.colon { font-size: var(--digit); font-weight: 800; line-height: 1; }
+.board-bar { width: 100%; height: 3cqw; border-radius: 2cqw; background: #5a5a5a; overflow: hidden; }
+.board-bar span { display: block; height: 100%; }
+.ring.work .board-bar span { background: var(--work); }
+.ring.rest .board-bar span { background: var(--rest); }
+.segment { width: var(--digit); height: calc(var(--digit) * 5 / 3); }
+.segment .off { fill: #454443; }
+.ring.work .segment .on, .ring.work .style-digital .colon { fill: var(--work); }
+.ring.rest .segment .on { fill: var(--rest); }
+.ring.work.style-digital .colon { color: var(--work); }
+.ring.rest.style-digital .colon { color: var(--rest); }
+.flip { position: relative; width: var(--digit); height: calc(var(--digit) * 1.5); perspective: 60cqw; font-size: calc(var(--digit) * 1.25); font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1; }
+.flip .half { position: absolute; left: 0; right: 0; height: 50%; overflow: hidden; background: #111; backface-visibility: hidden; }
+.flip .half b { position: absolute; left: 0; right: 0; height: 200%; display: flex; align-items: center; justify-content: center; }
+.flip .top { top: 0; border-radius: 2cqw 2cqw 0 0; border-bottom: 1px solid #000; transform-origin: bottom; }
+.flip .top b { top: 0; }
+.flip .bottom { bottom: 0; border-radius: 0 0 2cqw 2cqw; background: #1c1c1c; transform-origin: top; }
+.flip .bottom b { bottom: 0; }
+/* 위 판이 접힌 뒤 아래 판이 펼쳐진다. 동작을 끈 환경에서는 새 숫자만 보인다 */
+.flip .flap-top { transform: rotateX(-90deg); animation: flap-top .25s ease-in; }
+.flip .flap-bottom { animation: flap-bottom .25s .25s ease-out backwards; }
+@keyframes flap-top { from { transform: rotateX(0); } to { transform: rotateX(-90deg); } }
+@keyframes flap-bottom { from { transform: rotateX(90deg); } to { transform: rotateX(0); } }
 .info-card { width: min(100%, 340px); background: var(--dark); color: #fff; text-align: center; border-radius: 14px; padding: .8rem; border-bottom: 6px solid var(--work); }
 .is-rest .info-card { border-bottom-color: var(--rest); }
 .info-card p { margin: .2rem 0; font-weight: 700; }
