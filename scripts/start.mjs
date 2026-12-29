@@ -17,7 +17,7 @@ if (!existsSync(vite)) {
 
 const running = await fetch(url).then((r) => r.text(), () => null);
 if (running !== null) {
-  if (running.includes('<title>AI 운동 타이머</title>')) {
+  if (running.includes('<title>운동 타이머</title>')) {
     console.log(`이미 실행 중입니다: ${url}`);
     open();
     process.exit(0);

@@ -3,7 +3,7 @@
  * 썸네일과 모든 영상은 화면(src/data/download.ts)이 진행 막대를 보여 주며 MEDIA 캐시에 받는다.
  * MEDIA 는 버전이 바뀌어도 지우지 않는다.
  */
-const VERSION = 'exercise-timer-v5';
+const VERSION = 'exercise-timer-v6';
 const MEDIA = 'exercise-timer-media';
 
 self.addEventListener('install', (event) => {

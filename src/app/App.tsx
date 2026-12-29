@@ -22,7 +22,7 @@ function Shell() {
     <>
       <header className="topbar">
         <Link to="/" className="brand">
-          AI 운동 타이머
+          운동 타이머
         </Link>
         <nav aria-label="주 메뉴">
           <NavLink to="/admin/routines">운동 프로그램 목록</NavLink>
