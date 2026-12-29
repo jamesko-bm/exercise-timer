@@ -21,45 +21,45 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 88865,
-    "checksum": "176f3ed7080a271e7eee83f0f5988de27e288e433e63f8c78eeab74089555ea5",
-    "posterChecksum": "fb807677889efbbfd846cee108d9dd2c153c0936e0ab931da05432a1c03adcd9",
-    "assetVersion": "176f3ed7080a",
+    "bytes": 74535,
+    "checksum": "6180302fae5b49bf0f1b3da0b4b7f2530b9a994b801eedad007599f6a05ed280",
+    "posterChecksum": "04f7ff366fd153fe5046ad33ad4dafd82438ce7726f61552191a3f6389ca705f",
+    "assetVersion": "6180302fae5b",
     "views": [
       {
         "path": "overhead-triceps-extension/view-1.mp4",
-        "checksum": "42d94cd774a37adbf0c3ba6f0c61ea5b61d9c015f1c7452ab79e44215e1aaf5a",
-        "bytes": 46362
+        "checksum": "f63f932c6fbf4b8944648513b57db0b3d0f093ef1830619b058ab0a2870fa035",
+        "bytes": 36887
       },
       {
         "path": "overhead-triceps-extension/view-2.mp4",
-        "checksum": "8d5067e7cd902d0963704c3c55848ecb5de2f461fe9915cffc1f3a639213f4a6",
-        "bytes": 45410
+        "checksum": "5371a7e18aab6cc440d0a0b4d4098c1eee2372e8016a80690eed43bfbc30b922",
+        "bytes": 38253
       },
       {
         "path": "overhead-triceps-extension/view-3.mp4",
-        "checksum": "ab55f4dbeae54103b442862bee08dcb33795994c579164e3e2751968997d386f",
-        "bytes": 42330
+        "checksum": "3d62b0f96a31ae5ec12e44ea65d6a0345b4345bb1570def8962f9494e5b7a240",
+        "bytes": 33003
       },
       {
         "path": "overhead-triceps-extension/view-4.mp4",
-        "checksum": "31b5880ea469101d05f23b9db744be99af99a7ddec50b833ee613e45e32f133e",
-        "bytes": 43269
+        "checksum": "a6fca4a3c04c7d9efec124afdc9104dfd9cb2ec3759e31d5ed058072bc461590",
+        "bytes": 37234
       },
       {
         "path": "overhead-triceps-extension/view-5.mp4",
-        "checksum": "4a28d2c7c1cf524914a8b5f7f83a16b10bfa6a6b8dadcb6e86c93d952b835fca",
-        "bytes": 45747
+        "checksum": "4f7d58683fca412c78cb28692f0aba26fb7cbe1210f794d30e1dfb296ed85a15",
+        "bytes": 38222
       },
       {
         "path": "overhead-triceps-extension/view-6.mp4",
-        "checksum": "b260dc144032c102e4a7822f08eb614fde109a9b743fe41a1a56cca03fe742b6",
-        "bytes": 43368
+        "checksum": "cb4a08c141c7efea8f06c3bfc7e925cb15f8cc7f69681c895dec23ccb63cca1a",
+        "bytes": 37205
       },
       {
         "path": "overhead-triceps-extension/view-7.mp4",
-        "checksum": "32c545233dc94e6ff982a532a5c354ec2fe2cb9102dd68df901f0be1bda6ad56",
-        "bytes": 38832
+        "checksum": "c903fd6107fd2722ce3e12fd5251a9629a0bce93cfffcd58366d9062ab8eebab",
+        "bytes": 32484
       }
     ]
   },
@@ -93,5 +93,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/overhead-triceps-extension.blend"
   },
-  "renderedAt": "2026-12-28T11:59:30.003Z"
+  "renderedAt": "2026-12-29T04:00:06.819Z"
 }

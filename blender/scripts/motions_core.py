@@ -260,6 +260,13 @@ def crunch():
     return motion(pose, floor_mat(), {"abs"}, ((2.9, -1.3, 1.35), (0.0, -0.05, 0.28), 45))
 
 
+def _supine_foot(shin, s):
+    """누워서 다리를 든 자세의 발 방향: 정강이와 서 있을 때만큼의 각도를 두고 발가락이 정강이 앞쪽을 향한다."""
+    d = V(shin).normalized()
+    front = V((0.0, d.z, -d.y))  # 다리가 바닥과 나란하면 위, 수직으로 서면 머리 쪽
+    return d * 0.39 + front * 0.92 + V((0.04 * s, 0, 0))
+
+
 def reverse_crunch():
     anchor_rest = V((0, 0.0, 1.38))
     chest_at = V((0, 0.33, 0.135))
@@ -277,7 +284,7 @@ def reverse_crunch():
             thigh = lerp((0.02 * s, -0.55, 0.85), (0.02 * s, 0.35, 0.94), k).normalized()
             shin = lerp((0.0, -1.0, 0.05), (0.0, -0.75, 0.55), k).normalized()
             knee = joint_of(hip, lean, side) + thigh * BODY.thigh
-            return knee, knee + shin * BODY.shin, V((0.05 * s, -0.8, 0.6))
+            return knee, knee + shin * BODY.shin, _supine_foot(shin, s)
 
         return spec(hip, lean, hand, leg, lambda side, s: (0, 0, -1), bend=bend, nod=0.1)
 
@@ -295,7 +302,7 @@ def leg_raise():
             return V((0.29 * s, -0.09, 0.045)), V((1.0 * s, 0.1, 0.4))
 
         def leg(side, s):
-            return straight_leg(hip, SUPINE, side, s, direction, (0.05, -math.sin(a) * 0.6 - 0.2, math.cos(a)))
+            return straight_leg(hip, SUPINE, side, s, direction, _supine_foot(direction, s))
 
         return spec(hip, SUPINE, hand, leg, lambda side, s: (0, 0, -1))
 

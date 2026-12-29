@@ -6,7 +6,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 B="${BLENDER_EXE:-/c/Program Files/Blender Foundation/Blender 5.3/blender.exe}"
-Q=blender/renders/queue.txt
+Q=${QUEUE:-blender/renders/queue.txt}  # FORCE=1 은 대기열 전체를 다시 만들므로 QUEUE 로 새 파일을 지정한다
 mkdir -p blender/renders/logs
 for id in "$@"; do echo "$id" >> "$Q"; done
 

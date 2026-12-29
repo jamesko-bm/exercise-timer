@@ -21,45 +21,45 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 124702,
-    "checksum": "2d6448864fead2df8d11f13dc4f99685b47aae4290885422d01fbf27b6507ca4",
-    "posterChecksum": "5f03b774517f9a916f6cca4cfb591d2bd1b5304b39c9da3db6a4b86d442b9fbc",
-    "assetVersion": "2d6448864fea",
+    "bytes": 122367,
+    "checksum": "8e38bf9cdb46e40bdc896a9d8632bf36589c00e540ba676ab4edf9e12b1921e9",
+    "posterChecksum": "6ff239cd1df37469b9a74eee1a7cb19732efd232f1ab235492f5f8fb497d1f5d",
+    "assetVersion": "8e38bf9cdb46",
     "views": [
       {
         "path": "reverse-crunch/view-1.mp4",
-        "checksum": "85790b065343c7aac2182580177c168fa4db6b3abcf2d5b8104086145b6e18ea",
-        "bytes": 61710
+        "checksum": "8f3274d01402a86ba51a177e21935e6054527f81fb08fa76b25b055341f5a485",
+        "bytes": 64602
       },
       {
         "path": "reverse-crunch/view-2.mp4",
-        "checksum": "f256530c236fe382e667f9afcec8d834ba84bec40c89357d0d29e34f9aebceae",
-        "bytes": 54447
+        "checksum": "6d4e9bbc3a8b2de828b7e8b7aa1aa8aa5a2e3cbbeeb311d00c812f2d8d80e915",
+        "bytes": 56338
       },
       {
         "path": "reverse-crunch/view-3.mp4",
-        "checksum": "4456f0427dd4baf8de3519d26f78820346483b353e3a291e0a548a49a62962c1",
-        "bytes": 53176
+        "checksum": "334ebb1711cfd1f5696cf6affcce4e6151743dbf72894e9062f47d087e94140e",
+        "bytes": 54857
       },
       {
         "path": "reverse-crunch/view-4.mp4",
-        "checksum": "c4e1b791a02406b413d7fe866fb34dcb77ee3ac526060f2fee191c5246547ea0",
-        "bytes": 62766
+        "checksum": "230c2e32016f4507e88d8d2d871aec70e81dcdd99f0cabeaa5539d8f308335cd",
+        "bytes": 64232
       },
       {
         "path": "reverse-crunch/view-5.mp4",
-        "checksum": "43aa570142cd95443ed27ab76d28b8ed4cc369805f5af4098215a6bad04a87ad",
-        "bytes": 66392
+        "checksum": "9b6ca57aa7b7285608d74e7fc2eec40fba8cfd722cc323ffd723d9e017836399",
+        "bytes": 67287
       },
       {
         "path": "reverse-crunch/view-6.mp4",
-        "checksum": "eb623660e988cade1dd6a1086e70c1e0e27626dd2c9ea2742ac2204aefaaa48b",
-        "bytes": 60932
+        "checksum": "76a7a9fcb13704b3cd46179718a556e91460ef28b2d3000187c948708dd5357c",
+        "bytes": 62376
       },
       {
         "path": "reverse-crunch/view-7.mp4",
-        "checksum": "501cb74d0091aa0377f72698ebbb25a827a93d26f6d9edce50f9e591c5a21c80",
-        "bytes": 58418
+        "checksum": "3aecf9040b65f37d9551772d5159a40b3135973813e2d6cd9b6b8d09858eacdd",
+        "bytes": 60185
       }
     ]
   },
@@ -93,5 +93,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-crunch.blend"
   },
-  "renderedAt": "2026-12-29T01:02:08.027Z"
+  "renderedAt": "2026-12-29T04:42:04.423Z"
 }
