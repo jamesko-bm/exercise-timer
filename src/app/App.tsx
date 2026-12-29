@@ -29,7 +29,7 @@ function Shell() {
           <NavLink to="/" end>
             운동 시작
           </NavLink>
-          <NavLink to="/admin/routines">운동 설계</NavLink>
+          <NavLink to="/admin/routines">운동 프로그램 목록</NavLink>
           <NavLink to="/admin/exercises" end>
             운동 목록
           </NavLink>

@@ -255,4 +255,4 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .preview-frame.full .preview-video { width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
 .preview-frame.full .orbit-bar { display: none; }
 .preview-frame.full .preview-buttons { bottom: calc(.5rem + env(safe-area-inset-bottom)); }
-@media (max-width: 500px) { .topbar nav { flex-wrap: nowrap; gap: 0; width: 100%; justify-content: space-between; font-size: min(.9rem, 3.7vw); white-space: nowrap; } }
+@media (max-width: 500px) { .topbar nav { flex-wrap: nowrap; gap: 0; width: 100%; justify-content: space-between; font-size: min(.9rem, 3.1vw); white-space: nowrap; } .topbar nav a { padding-left: .1rem; padding-right: .1rem; } }

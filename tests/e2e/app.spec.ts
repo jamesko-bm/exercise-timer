@@ -323,7 +323,7 @@ for (const [name, width, height] of [['desktop', 1440, 900], ['tablet', 768, 102
     await page.getByRole('button', { name: /1\. 기구 운동 샘플/ }).click();
     await expect(page.getByText('전체 110초')).toBeVisible();
     await check('home');
-    await page.getByRole('link', { name: '운동 설계' }).click();
+    await page.getByRole('link', { name: '운동 프로그램 목록' }).click();
     await page.getByRole('link', { name: '편집' }).click();
     await expect(page.getByTestId('step')).toHaveCount(3);
     await check('editor');
@@ -650,7 +650,7 @@ test('운동 시작·운동 설계: 버튼과 끌기로 순서를 바꾸고 저�
   await dragTo(page, items.nth(1).locator('.drag-handle'), items.nth(0));
   await expect(titles).toHaveText(['1. 둘째', '2. 기구 운동 샘플']);
 
-  await page.getByRole('link', { name: '운동 설계' }).click();
+  await page.getByRole('link', { name: '운동 프로그램 목록' }).click();
   const rows = page.locator('.manage-list li');
   await expect(rows.nth(0)).toContainText('1. 둘째');
   await dragTo(page, rows.nth(0).locator('.drag-handle'), rows.nth(1));
@@ -884,4 +884,11 @@ test('좁은 폰(320·360·390)과 큰 글꼴에서도 상단 메뉴는 한 줄�
     expect(boxes.at(-1)!.right).toBeLessThanOrEqual(width);
     if (width === 320) await page.screenshot({ path: 'test-results/menu-320.png', clip: { x: 0, y: 0, width, height: 180 } });
   }
+});
+
+test('운동 프로그램 목록의 시작 버튼으로 바로 운동한다', async ({ page }) => {
+  await page.goto('/admin/routines');
+  await expect(page.getByRole('heading', { name: '운동 프로그램 목록' })).toBeVisible();
+  await page.getByRole('button', { name: '기구 운동 샘플 시작' }).click();
+  await expect(page.getByTestId('phase')).toHaveText('남은 시간', { timeout: 20_000 });
 });
