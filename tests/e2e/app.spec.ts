@@ -351,6 +351,29 @@ test('오프라인: 최초 캐시 후 네트워크 없이 운동 실행', async 
   const page = await context.newPage();
   await page.goto('/');
   await page.evaluate(() => navigator.serviceWorker.ready);
+  // 최초 다운로드 진행 막대가 보이고, 다 받으면 사라진다
+  const bar = page.getByRole('progressbar', { name: '운동 자료 다운로드' });
+  await expect(bar).toBeVisible();
+  await expect(bar).toBeHidden({ timeout: 90_000 });
+  // 모든 동작의 썸네일과 영상이 저장된다
+  const counts = await page.evaluate(async () => {
+    const manifest = await (await fetch('/assets/exercises/manifest.json')).json();
+    const expected = manifest.exercises.reduce((n: number, e: { media: { views?: unknown[] } }) => n + 2 + (e.media.views?.length ?? 0), 0);
+    return { expected, stored: (await (await caches.open('exercise-timer-media')).keys()).length };
+  });
+  expect(counts.stored).toBe(counts.expected);
+  // 목록이 바뀌어 일부가 없으면 업데이트 막대를 보여 주고 다시 받는다
+  await page.evaluate(async () => {
+    const cache = await caches.open('exercise-timer-media');
+    // 첫 화면에 보이지 않는 동작을 지운다(보이는 그림은 화면이 먼저 다시 받는다)
+    const posters = (await cache.keys()).filter((r) => /\/(barbell-curl|cable-curl|push-up)\/poster/.test(r.url));
+    for (const request of posters) await cache.delete(request);
+  });
+  await page.reload();
+  const update = page.getByRole('progressbar', { name: '운동 목록 업데이트 다운로드' });
+  await expect(update).toBeVisible();
+  await expect(update).toHaveAttribute('max', '3');
+  await expect(update).toBeHidden({ timeout: 60_000 });
   await context.setOffline(true);
   await page.reload();
   await page.getByRole('button', { name: '시작', exact: true }).click();
@@ -382,6 +405,32 @@ test('운동 목록의 재생 버튼을 누르면 운동 영상이 재생된다'
     await page.getByRole('button', { name: '닫기' }).click();
     await expect(page.getByRole('dialog')).toHaveCount(0);
   }
+});
+
+test('운동 영상의 일시정지·전체 보기 버튼은 아래 가운데에 작게 있다', async ({ page }) => {
+  await page.setViewportSize({ width: 844, height: 390 });
+  await page.goto('/admin/exercises');
+  await page.getByRole('button', { name: '체스트 프레스 재생', exact: true }).click();
+  const dialog = page.getByRole('dialog');
+  const video = dialog.locator('video');
+  const paused = () => video.evaluate((v: HTMLVideoElement) => v.paused);
+  await expect.poll(paused).toBe(false);
+  expect(await video.evaluate((v: HTMLVideoElement) => v.controls)).toBe(false);
+  await dialog.getByRole('button', { name: '전체 보기', exact: true }).click();
+  const pause = dialog.getByRole('button', { name: '일시정지' });
+  await expect.poll(async () => Math.round((await video.boundingBox())!.width)).toBeGreaterThan(800);
+  const button = (await pause.boundingBox())!;
+  const screen = (await video.boundingBox())!;
+  expect(button.width).toBeLessThanOrEqual(40);
+  expect(button.y).toBeGreaterThan(screen.y + screen.height * 0.8);
+  expect(Math.abs(button.x + button.width / 2 - (screen.x + screen.width / 2))).toBeLessThan(40);
+  await page.screenshot({ path: 'test-results/preview-full.png' });
+  await pause.click();
+  await expect.poll(paused).toBe(true);
+  await dialog.getByRole('button', { name: '재생', exact: true }).click();
+  await expect.poll(paused).toBe(false);
+  await dialog.getByRole('button', { name: '전체 보기 끝내기' }).click();
+  await expect(dialog.getByRole('button', { name: '전체 보기', exact: true })).toBeVisible();
 });
 
 test('운동 영상을 끌거나 버튼으로 회전해도 재생이 이어진다', async ({ page }) => {

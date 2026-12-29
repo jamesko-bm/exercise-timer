@@ -1,0 +1,100 @@
+{
+  "id": "walking-lunge",
+  "nameKo": "워킹 런지",
+  "nameEn": "Walking Lunge",
+  "category": "legs",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "한 발씩 번갈아 앞으로 내디디며 런지를 이어 갑니다. 영상은 제자리에서 보여 줍니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "walking-lunge/loop.mp4",
+    "posterPath": "walking-lunge/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 145217,
+    "checksum": "773f89b67e93f5ad73e70c9d7daa16d8ec1b22bb981a892aef8c33ed8e275884",
+    "posterChecksum": "fef286964dc4762ce24c31e1176d9e213a5667133a649b3198202e5fe6c0f869",
+    "assetVersion": "773f89b67e93",
+    "views": [
+      {
+        "path": "walking-lunge/view-1.mp4",
+        "checksum": "ce7c8f9f28428db9863c1913693fd16583a9fb7c02ea0edbbf1253f17401b6d2",
+        "bytes": 66457
+      },
+      {
+        "path": "walking-lunge/view-2.mp4",
+        "checksum": "ff94bbe9a12283970ac70f767b872f72d58e1aae9160220cdd22e840a903bce8",
+        "bytes": 67188
+      },
+      {
+        "path": "walking-lunge/view-3.mp4",
+        "checksum": "803c08699dbd90714edb20708ab3d80c33f01db2cfd820d1e72683126b442e26",
+        "bytes": 65464
+      },
+      {
+        "path": "walking-lunge/view-4.mp4",
+        "checksum": "7b3a00b52f0cf3e79d9059f9865abd7e6b48954e3e5c23a00773e9b6cac2afa7",
+        "bytes": 65973
+      },
+      {
+        "path": "walking-lunge/view-5.mp4",
+        "checksum": "4008ea0cea5d2940d92e4c25d6f4118b2d49079e2983fc75112f3b95a79e0f9f",
+        "bytes": 70270
+      },
+      {
+        "path": "walking-lunge/view-6.mp4",
+        "checksum": "63610bf976c3b176af627c3d2dc58002bfa542cca14156b42ac12c7865c53bb0",
+        "bytes": 70020
+      },
+      {
+        "path": "walking-lunge/view-7.mp4",
+        "checksum": "d7af196efe78024df7acdbec96e9f97f1bfe497592f79a4b0db7357e0fce51b8",
+        "bytes": 69266
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/walking-lunge.blend"
+  },
+  "renderedAt": "2026-12-28T22:25:18.594Z"
+}

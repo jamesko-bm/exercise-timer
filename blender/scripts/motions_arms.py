@@ -279,7 +279,7 @@ def overhead_triceps_extension():
             ends.append(((left + right) / 2 + f * 0.03, f))
         dumbbell("db", ends)
 
-    return motion(pose, equipment, {"triceps"}, ((2.6, 1.9, 1.7), (0.0, 0.05, 1.14), 36))
+    return motion(pose, equipment, {"triceps"}, ((2.6, 1.9, 1.7), (0.0, 0.05, 1.19), 32))
 
 
 LIE_HIP = V((0, 0.0, 0.578))

@@ -23,34 +23,6 @@
   "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
   "muscles": {
-    "gluteus.L": {
-      "target": true,
-      "lengthMinM": 0.3346,
-      "lengthMaxM": 0.3346,
-      "relativeChange": 0.0,
-      "colorAnimated": false,
-      "shortening": {
-        "1": 0.5,
-        "31": 0.5,
-        "61": 0.5,
-        "91": 0.5,
-        "120": 0.5
-      }
-    },
-    "gluteus.R": {
-      "target": true,
-      "lengthMinM": 0.2587,
-      "lengthMaxM": 0.2587,
-      "relativeChange": 0.0,
-      "colorAnimated": false,
-      "shortening": {
-        "1": 0.5,
-        "31": 0.5,
-        "61": 0.5,
-        "91": 0.5,
-        "120": 0.5
-      }
-    },
     "hamstrings.L": {
       "target": true,
       "lengthMinM": 0.4988,
@@ -69,6 +41,34 @@
       "target": true,
       "lengthMinM": 0.4356,
       "lengthMaxM": 0.4356,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.3346,
+      "lengthMaxM": 0.3346,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.2587,
+      "lengthMaxM": 0.2587,
       "relativeChange": 0.0,
       "colorAnimated": false,
       "shortening": {

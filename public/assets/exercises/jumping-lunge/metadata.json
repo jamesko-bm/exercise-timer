@@ -1,0 +1,100 @@
+{
+  "id": "jumping-lunge",
+  "nameKo": "점핑 런지",
+  "nameEn": "Jumping Lunge",
+  "category": "legs",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "런지 자세에서 뛰어올라 공중에서 앞뒤 발을 바꿔 착지합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "jumping-lunge/loop.mp4",
+    "posterPath": "jumping-lunge/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 136378,
+    "checksum": "61edddd25282f6e45cf2e32374a8dc65b03a65d0c149c77bca4bc09307156fb8",
+    "posterChecksum": "d70b2661a231ef8dd150af586664a9c4d541108e481fd64a784382d10f1ce22f",
+    "assetVersion": "61edddd25282",
+    "views": [
+      {
+        "path": "jumping-lunge/view-1.mp4",
+        "checksum": "a71ac1ef12f40f0647d4b96efbc45e182fe7cabdc64ffcd76cdea9bb1e884c31",
+        "bytes": 63280
+      },
+      {
+        "path": "jumping-lunge/view-2.mp4",
+        "checksum": "333e7eecf0e7599979f688d0467d034633793bfc115ba7d504878ce16cd8b42f",
+        "bytes": 59276
+      },
+      {
+        "path": "jumping-lunge/view-3.mp4",
+        "checksum": "eeeab508444a152e62c459a1faa6b68a23375ad1dd1cf69592c793628fd62570",
+        "bytes": 59301
+      },
+      {
+        "path": "jumping-lunge/view-4.mp4",
+        "checksum": "97e47b5c6a83fcc91510a82421735529de4685e9e3b7a57e7b7738e7569078c8",
+        "bytes": 64688
+      },
+      {
+        "path": "jumping-lunge/view-5.mp4",
+        "checksum": "be4dc58efb67c000fcf088e9c689d928faef773305ac1785668605c99eae5c7c",
+        "bytes": 67312
+      },
+      {
+        "path": "jumping-lunge/view-6.mp4",
+        "checksum": "15a66c5cb6b4847c675dbcd5ff01b6b445501fe185e5c8a3fff4ed9f60e0348d",
+        "bytes": 64636
+      },
+      {
+        "path": "jumping-lunge/view-7.mp4",
+        "checksum": "ad338d70b447491ebbaa9a3a96d79e8df51de2560fa8498a202a3c8cc54c4e71",
+        "bytes": 61749
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/jumping-lunge.blend"
+  },
+  "renderedAt": "2026-12-28T23:31:58.516Z"
+}

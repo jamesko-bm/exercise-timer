@@ -1,0 +1,97 @@
+{
+  "id": "crunch",
+  "nameKo": "크런치",
+  "nameEn": "Crunch",
+  "category": "core",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "abs"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "누워서 무릎을 세우고 상체를 말아 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "crunch/loop.mp4",
+    "posterPath": "crunch/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 96472,
+    "checksum": "2493ccec334022e837775279ea9aeb7f138635fe9c3459d5c77ec7f0ae32af83",
+    "posterChecksum": "6562e33c6309a38b5bec34100b6e9d99e45ca8351eb0aaff3a049a31feff6b4a",
+    "assetVersion": "2493ccec3340",
+    "views": [
+      {
+        "path": "crunch/view-1.mp4",
+        "checksum": "8e50e2d5cbf06533ad2b19061bc450cdc184d0603dee79d8e756c1e30a95f268",
+        "bytes": 51958
+      },
+      {
+        "path": "crunch/view-2.mp4",
+        "checksum": "fb11827b702149b771409b16501f4dc01f125831de272a2c718a75b0c21e53f4",
+        "bytes": 55964
+      },
+      {
+        "path": "crunch/view-3.mp4",
+        "checksum": "81bd1bfdac87ef9118cb70d8627f13db4be42c55bd6bbc8ecea96a25bb3faf41",
+        "bytes": 55556
+      },
+      {
+        "path": "crunch/view-4.mp4",
+        "checksum": "a2eca15a796a43a8d18e1ecc1d744032df0cd0493a19629e274b166b1460f1a0",
+        "bytes": 51456
+      },
+      {
+        "path": "crunch/view-5.mp4",
+        "checksum": "1488f664d32b72b2e982783ee46d7927d45a5e40f06d3e4c43f0bd27965a5a5c",
+        "bytes": 47903
+      },
+      {
+        "path": "crunch/view-6.mp4",
+        "checksum": "1d7569b282db1f530f88991d1254895e4f8f7fdfd3aaa69dd5a6c9e9e5396f23",
+        "bytes": 41865
+      },
+      {
+        "path": "crunch/view-7.mp4",
+        "checksum": "62d130df5792ea54a39f4c7d148b4612b13b3c57128fd3bc078e5996e0308ce0",
+        "bytes": 41973
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/crunch.blend"
+  },
+  "renderedAt": "2026-12-29T00:39:29.122Z"
+}

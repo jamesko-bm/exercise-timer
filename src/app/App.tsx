@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { createBrowserRouter, Link, NavLink, Outlet, RouterProvider } from 'react-router-dom';
+import { DownloadStatus } from '../components/DownloadStatus';
 import { applyOrder, EXERCISE_ORDER_KEY, loadOrder, storeOrder } from '../core/order';
 import { loadCatalog } from '../data/catalog';
 import { seedOnce } from '../data/repository';
@@ -107,6 +108,7 @@ export function App() {
   return (
     <AppContext.Provider value={value}>
       <RouterProvider router={router} />
+      <DownloadStatus exercises={value.exercises} />
     </AppContext.Provider>
   );
 }

@@ -1,9 +1,10 @@
 /*
- * 운영 빌드 전용 오프라인 캐시. 설치 시에는 앱 셸, 모든 썸네일, 샘플 프로그램의 영상만 받고
- * 나머지 영상은 처음 볼 때 저장한다(동작이 늘어 전부 받으면 100MB 가까이 된다).
+ * 운영 빌드 전용 오프라인 캐시. 설치 시에는 앱 셸과 운동 목록만 받는다.
+ * 썸네일과 모든 영상은 화면(src/data/download.ts)이 진행 막대를 보여 주며 MEDIA 캐시에 받는다.
+ * MEDIA 는 버전이 바뀌어도 지우지 않는다.
  */
-const VERSION = 'exercise-timer-v4';
-const SAMPLE_IDS = ['leg-extension', 'chest-press', 'lat-pulldown'];
+const VERSION = 'exercise-timer-v5';
+const MEDIA = 'exercise-timer-media';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -11,17 +12,7 @@ self.addEventListener('install', (event) => {
       const cache = await caches.open(VERSION);
       const html = await (await fetch('/', { cache: 'reload' })).text();
       const shell = [...html.matchAll(/(?:src|href)="(\/[^"]+)"/g)].map((m) => m[1]);
-      const manifest = await (await fetch('/assets/exercises/manifest.json', { cache: 'reload' })).json();
-      const media = manifest.exercises.flatMap((e) => [
-        `/assets/exercises/${e.media.posterPath}?v=${e.media.assetVersion}`,
-        ...(SAMPLE_IDS.includes(e.id)
-          ? [
-              `/assets/exercises/${e.media.videoPath}?v=${e.media.assetVersion}`,
-              ...(e.media.views ?? []).map((v) => `/assets/exercises/${v.path}?v=${v.checksum.slice(0, 12)}`),
-            ]
-          : []),
-      ]);
-      await cache.addAll(['/', '/assets/exercises/manifest.json', ...shell, ...media]);
+      await cache.addAll(['/', '/assets/exercises/manifest.json', ...shell]);
       await self.skipWaiting();
     })(),
   );
@@ -30,7 +21,15 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
-      for (const key of await caches.keys()) if (key !== VERSION) await caches.delete(key);
+      const media = await caches.open(MEDIA);
+      for (const key of await caches.keys()) {
+        if (key === VERSION || key === MEDIA) continue;
+        const old = await caches.open(key);
+        for (const request of await old.keys())
+          if (/\/assets\/exercises\/[^/]+\//.test(new URL(request.url).pathname))
+            await media.put(request, await old.match(request));
+      }
+      for (const key of await caches.keys()) if (key !== VERSION && key !== MEDIA) await caches.delete(key);
       await self.clients.claim();
     })(),
   );
@@ -54,10 +53,11 @@ self.addEventListener('fetch', (event) => {
           return (await fallback()) ?? Response.error();
         }
       }
-      const hit = await cache.match(request, { ignoreVary: true });
+      const hit = await caches.match(request, { ignoreVary: true });
       if (hit) return hit;
       const fresh = await fetch(request);
-      if (fresh.ok) await cache.put(request, fresh.clone());
+      const store = url.pathname.startsWith('/assets/exercises/') ? await caches.open(MEDIA) : cache;
+      if (fresh.ok) await store.put(request, fresh.clone());
       return fresh;
     })(),
   );

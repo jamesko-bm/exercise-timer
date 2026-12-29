@@ -79,6 +79,7 @@ def two_bone_ik(start, target, a, b, pole):
 # ---------------------------------------------------------------- 장면 기본
 def reset_scene():
     bpy.ops.wm.read_factory_settings(use_empty=True)
+    bpy.context.preferences.filepaths.save_version = 0  # 초기화가 백업 설정을 되살리므로 여기서 끈다
     scene = bpy.context.scene
     scene.render.fps = FPS
     scene.frame_start, scene.frame_end = 1, FRAMES

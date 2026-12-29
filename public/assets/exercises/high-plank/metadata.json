@@ -1,0 +1,97 @@
+{
+  "id": "high-plank",
+  "nameKo": "핸드 플랭크",
+  "nameEn": "High Plank",
+  "category": "core",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "abs"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "팔을 편 채 손과 발끝으로 버티며 몸을 곧게 유지합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "high-plank/loop.mp4",
+    "posterPath": "high-plank/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 56709,
+    "checksum": "30e3dd60f70d76e87d8ac39682d1cf3bf4b4b42c7538bada113684fe6e53ff28",
+    "posterChecksum": "03e07e0396cd4fd79a701f4911c34113b6940bfeea050d7ef9a6c04d654cf2b6",
+    "assetVersion": "30e3dd60f70d",
+    "views": [
+      {
+        "path": "high-plank/view-1.mp4",
+        "checksum": "d04d6bfc61f8a77b599db8c85ee2154a07fc5d078db9f8f741e6e47afdbaa0aa",
+        "bytes": 27175
+      },
+      {
+        "path": "high-plank/view-2.mp4",
+        "checksum": "5f561213e23aabc0b6255ad91ba0d83a39dac55e99a9f80c03ddafbb40547c81",
+        "bytes": 23570
+      },
+      {
+        "path": "high-plank/view-3.mp4",
+        "checksum": "889d12499c53feb97cebfcd5ee7d08cd08e4fca694da9a271c492d9a6a902f1f",
+        "bytes": 24337
+      },
+      {
+        "path": "high-plank/view-4.mp4",
+        "checksum": "597613e6b4632e3beedfa0083808f22e9135b75343ed904e13008cd22c1a07ed",
+        "bytes": 27978
+      },
+      {
+        "path": "high-plank/view-5.mp4",
+        "checksum": "1544711bf23882173d4e67c73936482392bf14b620c619905b388730cef78441",
+        "bytes": 28556
+      },
+      {
+        "path": "high-plank/view-6.mp4",
+        "checksum": "b777c1a8779f23d3139f0937223e213eda05a52fe58a98ce98babb9a509b7bfa",
+        "bytes": 26295
+      },
+      {
+        "path": "high-plank/view-7.mp4",
+        "checksum": "ff39738a6ae5c419059fd96414a89cb6f36d83afe5942ae6b84feb2fe25af1e7",
+        "bytes": 25958
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/high-plank.blend"
+  },
+  "renderedAt": "2026-12-29T00:16:32.062Z"
+}

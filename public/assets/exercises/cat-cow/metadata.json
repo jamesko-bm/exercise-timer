@@ -1,0 +1,97 @@
+{
+  "id": "cat-cow",
+  "nameKo": "캣-카우 스트레칭",
+  "nameEn": "Cat-Cow Stretch",
+  "category": "stretch",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "abs"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "네발기기 자세에서 등을 둥글게 말았다가 허리를 낮추는 동작을 천천히 반복합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "cat-cow/loop.mp4",
+    "posterPath": "cat-cow/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 104719,
+    "checksum": "a9179e381fe2efe2f5e85df812359ab95e1912cef3430619de96e0d97cb27c93",
+    "posterChecksum": "2529acb1372a662e884d3e054681acb70419e236369325da9f4bef8b554b0f63",
+    "assetVersion": "a9179e381fe2",
+    "views": [
+      {
+        "path": "cat-cow/view-1.mp4",
+        "checksum": "1dbb7642aa69b897da57cc21ed47617b0cf33436dfb485700270f101cd2f3a0b",
+        "bytes": 50783
+      },
+      {
+        "path": "cat-cow/view-2.mp4",
+        "checksum": "de2ba1c268f6b24badafdf8ebfe30ca64cfc84978aebb8b962b8d59153a484c5",
+        "bytes": 42147
+      },
+      {
+        "path": "cat-cow/view-3.mp4",
+        "checksum": "6f29de29aef2e8a2e4aeb422890c0f78dc866944697f345f821c22985aa0987b",
+        "bytes": 42610
+      },
+      {
+        "path": "cat-cow/view-4.mp4",
+        "checksum": "8925d8450ede50de1299ae42578dc8f881b3504c9abfe88498e72b7d3ee8fce4",
+        "bytes": 52720
+      },
+      {
+        "path": "cat-cow/view-5.mp4",
+        "checksum": "d9cda9febee829252b35fa45a316ac2469ee6ab43c7812db530944e681911f70",
+        "bytes": 55103
+      },
+      {
+        "path": "cat-cow/view-6.mp4",
+        "checksum": "6443d0c5818c809212059faafe724db89aa1001c734f70d74cc3c044e54801e0",
+        "bytes": 45719
+      },
+      {
+        "path": "cat-cow/view-7.mp4",
+        "checksum": "2595fe1ab69278ed8e9a4fbfc01f47f99d901224273824cc2047238553b7d960",
+        "bytes": 47246
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cat-cow.blend"
+  },
+  "renderedAt": "2026-12-29T02:27:10.576Z"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "leg-raise",
+  "nameKo": "레그 레이즈",
+  "nameEn": "Lying Leg Raise",
+  "category": "core",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "abs"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "누워서 다리를 편 채 수직 가까이 들었다가 바닥 직전까지 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "leg-raise/loop.mp4",
+    "posterPath": "leg-raise/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 116023,
+    "checksum": "c1f339e06201dd254eb603c7f9b30e580be631e18842ce2188aaa261462610d9",
+    "posterChecksum": "9b17189bafbddd3ec35390979742ec13498948d5551cbf9275f2628b5d4a0791",
+    "assetVersion": "c1f339e06201",
+    "views": [
+      {
+        "path": "leg-raise/view-1.mp4",
+        "checksum": "44b867bf49eef2cf7975b5fa02a3b3fcf1ec8a6f60cab3b404088be36c10a688",
+        "bytes": 58895
+      },
+      {
+        "path": "leg-raise/view-2.mp4",
+        "checksum": "542a6b8e3e46b40fe71384f890d63c22e1e34372d05c04eef6b642aa68ce75f7",
+        "bytes": 50049
+      },
+      {
+        "path": "leg-raise/view-3.mp4",
+        "checksum": "bd4e4c9fcf700fedf2e9870299dd9115e253fd39a2e107377b97921965cc4966",
+        "bytes": 49115
+      },
+      {
+        "path": "leg-raise/view-4.mp4",
+        "checksum": "354e36efde65073a6cdafaf7b130d8a2102e0f8c227fbedcb4eb5fbbe51b5d35",
+        "bytes": 58232
+      },
+      {
+        "path": "leg-raise/view-5.mp4",
+        "checksum": "6821cd3efd3656cc3b8371ec02832aafde9cbd8bd8c281a91c1df82b3ce24f80",
+        "bytes": 61431
+      },
+      {
+        "path": "leg-raise/view-6.mp4",
+        "checksum": "8e2676f5c1746b68f393b37c82ba46a19c3e50df8c7d28c3c3da66d3388017b0",
+        "bytes": 60159
+      },
+      {
+        "path": "leg-raise/view-7.mp4",
+        "checksum": "255836b5097ce29d541beb9e92f28306110fcfced044b9657a86e7f374fb04d3",
+        "bytes": 59770
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-raise.blend"
+  },
+  "renderedAt": "2026-12-29T01:24:11.425Z"
+}

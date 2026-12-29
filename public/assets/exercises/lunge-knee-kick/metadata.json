@@ -1,0 +1,100 @@
+{
+  "id": "lunge-knee-kick",
+  "nameKo": "런지 니킥",
+  "nameEn": "Lunge Knee Kick",
+  "category": "legs",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "descriptionKo": "뒤로 런지한 뒤 뒷다리의 무릎을 앞으로 힘있게 차올립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "lunge-knee-kick/loop.mp4",
+    "posterPath": "lunge-knee-kick/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 110495,
+    "checksum": "69a0c26d32d0101dc35eea9f77c2e7b569a9265a521644250e94e98a51152479",
+    "posterChecksum": "4cdcc23b96b63f1302680026d774e8bb686fa42e20b80fadc21486b944702a08",
+    "assetVersion": "69a0c26d32d0",
+    "views": [
+      {
+        "path": "lunge-knee-kick/view-1.mp4",
+        "checksum": "4a0d6d6915b7df81a031a430035c9f3a7776851b48d35637e5bacf3f2088f319",
+        "bytes": 51588
+      },
+      {
+        "path": "lunge-knee-kick/view-2.mp4",
+        "checksum": "da983dada104c44da403caedf149b9258c061e7ac32426591a20deb2cf1b0967",
+        "bytes": 48647
+      },
+      {
+        "path": "lunge-knee-kick/view-3.mp4",
+        "checksum": "a82b51aaf796ffb25f9f3ec7c188e70b05e8572c68b39f13b068d6e152fb9847",
+        "bytes": 47476
+      },
+      {
+        "path": "lunge-knee-kick/view-4.mp4",
+        "checksum": "c3ac7fe43d348150d6ba16800e16ad4be0ab9bb5d7c6004e82cc44712c3d68ea",
+        "bytes": 52745
+      },
+      {
+        "path": "lunge-knee-kick/view-5.mp4",
+        "checksum": "ab822192a721e078274f958298b98bfcae9bff37b3e373f436b4f39157616a63",
+        "bytes": 59567
+      },
+      {
+        "path": "lunge-knee-kick/view-6.mp4",
+        "checksum": "9ec9f09ad68e3f704d2d33f933fb61f616a4122d83c497d4ed15c2ac88fcdb09",
+        "bytes": 60071
+      },
+      {
+        "path": "lunge-knee-kick/view-7.mp4",
+        "checksum": "1e8455196dd6b0a448633f3458ac60686f3fbdbeedd77cbbc9891e971078768c",
+        "bytes": 55874
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lunge-knee-kick.blend"
+  },
+  "renderedAt": "2026-12-28T23:10:12.202Z"
+}

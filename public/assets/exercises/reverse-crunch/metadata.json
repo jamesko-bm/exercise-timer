@@ -1,0 +1,97 @@
+{
+  "id": "reverse-crunch",
+  "nameKo": "리버스 크런치",
+  "nameEn": "Reverse Crunch",
+  "category": "core",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "abs"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "누워서 골반을 가슴 쪽으로 말아 올렸다가 천천히 내립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "reverse-crunch/loop.mp4",
+    "posterPath": "reverse-crunch/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 124702,
+    "checksum": "2d6448864fead2df8d11f13dc4f99685b47aae4290885422d01fbf27b6507ca4",
+    "posterChecksum": "5f03b774517f9a916f6cca4cfb591d2bd1b5304b39c9da3db6a4b86d442b9fbc",
+    "assetVersion": "2d6448864fea",
+    "views": [
+      {
+        "path": "reverse-crunch/view-1.mp4",
+        "checksum": "85790b065343c7aac2182580177c168fa4db6b3abcf2d5b8104086145b6e18ea",
+        "bytes": 61710
+      },
+      {
+        "path": "reverse-crunch/view-2.mp4",
+        "checksum": "f256530c236fe382e667f9afcec8d834ba84bec40c89357d0d29e34f9aebceae",
+        "bytes": 54447
+      },
+      {
+        "path": "reverse-crunch/view-3.mp4",
+        "checksum": "4456f0427dd4baf8de3519d26f78820346483b353e3a291e0a548a49a62962c1",
+        "bytes": 53176
+      },
+      {
+        "path": "reverse-crunch/view-4.mp4",
+        "checksum": "c4e1b791a02406b413d7fe866fb34dcb77ee3ac526060f2fee191c5246547ea0",
+        "bytes": 62766
+      },
+      {
+        "path": "reverse-crunch/view-5.mp4",
+        "checksum": "43aa570142cd95443ed27ab76d28b8ed4cc369805f5af4098215a6bad04a87ad",
+        "bytes": 66392
+      },
+      {
+        "path": "reverse-crunch/view-6.mp4",
+        "checksum": "eb623660e988cade1dd6a1086e70c1e0e27626dd2c9ea2742ac2204aefaaa48b",
+        "bytes": 60932
+      },
+      {
+        "path": "reverse-crunch/view-7.mp4",
+        "checksum": "501cb74d0091aa0377f72698ebbb25a827a93d26f6d9edce50f9e591c5a21c80",
+        "bytes": 58418
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-crunch.blend"
+  },
+  "renderedAt": "2026-12-29T01:02:08.027Z"
+}

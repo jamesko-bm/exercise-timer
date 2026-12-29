@@ -1,0 +1,97 @@
+{
+  "id": "plank",
+  "nameKo": "플랭크",
+  "nameEn": "Forearm Plank",
+  "category": "core",
+  "equipmentId": "bodyweight",
+  "equipmentNameKo": "맨몸",
+  "primaryMuscles": [
+    "abs"
+  ],
+  "secondaryMuscles": [],
+  "descriptionKo": "아래팔과 발끝으로 버티며 머리부터 발끝까지 곧게 유지합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "plank/loop.mp4",
+    "posterPath": "plank/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 58732,
+    "checksum": "a9f605801c1e0a4e7f0e7f6f011d887c2b246a3ccca22aada77027f8e4d2f01a",
+    "posterChecksum": "c59774e8038ab4a2a48de3db659d3caab5c32dcaa7250ba3958fae37ca1fb552",
+    "assetVersion": "a9f605801c1e",
+    "views": [
+      {
+        "path": "plank/view-1.mp4",
+        "checksum": "bd0994f6d275acc2ba7ac27235df8a1330a1432acca149e201ca5b5bbc15acce",
+        "bytes": 25304
+      },
+      {
+        "path": "plank/view-2.mp4",
+        "checksum": "3ac1d37dac2ccfa9f55d20722064beee44d22d13d28b7ffcabcac557518ef948",
+        "bytes": 20803
+      },
+      {
+        "path": "plank/view-3.mp4",
+        "checksum": "2d2eaebaa5837eb37071077d6e1771874552aebebbcbb80b7006e030b440b3a2",
+        "bytes": 21236
+      },
+      {
+        "path": "plank/view-4.mp4",
+        "checksum": "9fa9b7a04cfe124c857c3447da17c59d9c975f0b24b8b0bcc95822b5b9e2a428",
+        "bytes": 24796
+      },
+      {
+        "path": "plank/view-5.mp4",
+        "checksum": "791691a7c973c0c500d0025846c5941fd1b4e6343ca4b645ef0b69d429545b9d",
+        "bytes": 27807
+      },
+      {
+        "path": "plank/view-6.mp4",
+        "checksum": "b28c701079294289bcfddee9c211af6c81da500124a388f1475ecf22ce0a1505",
+        "bytes": 24458
+      },
+      {
+        "path": "plank/view-7.mp4",
+        "checksum": "fd0ff26dcbf965ad5d83af07521c071fba18f754c0d8283a8493af7ca12d2668",
+        "bytes": 24083
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/plank.blend"
+  },
+  "renderedAt": "2026-12-28T23:53:34.986Z"
+}

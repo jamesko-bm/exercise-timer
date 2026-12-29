@@ -85,25 +85,57 @@ export function ExercisePreview({ exercise, onClose, autoPlay = false }: { exerc
   const [error, setError] = useState(false);
   const element = useRef<HTMLVideoElement>(null);
   const orbit = useOrbit(element, video ?? undefined, exercise.views);
+  // 브라우저 기본 컨트롤은 화면 가운데에 큰 버튼을 띄워 동작을 가리므로 아래쪽에 작은 버튼을 직접 둔다.
+  const [playing, setPlaying] = useState(false);
+  const [full, setFull] = useState(false);
+  const frame = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const sync = () => !document.fullscreenElement && setFull(false);
+    document.addEventListener('fullscreenchange', sync);
+    return () => document.removeEventListener('fullscreenchange', sync);
+  }, []);
+  const toggleFull = () => {
+    // 요소 전체 화면을 지원하지 않는 기기(iPhone)에서는 CSS 로만 화면을 채운다.
+    if (!full) void frame.current?.requestFullscreen?.().catch(() => undefined);
+    else if (document.fullscreenElement === frame.current) void document.exitFullscreen().catch(() => undefined);
+    setFull(!full);
+  };
+  const togglePlay = () => {
+    const v = element.current;
+    if (!v) return;
+    if (v.paused) void v.play().catch(() => undefined);
+    else v.pause();
+  };
   return (
     <Modal title={`${exercise.nameKo} ${exercise.nameEn}`} onClose={onClose}>
       {video && !error ? (
         <>
-          <OrbitFrame orbit={orbit}>
-            <video
-              ref={element}
-              className="preview-video"
-              src={orbit.src}
-              poster={poster ?? undefined}
-              controls
-              autoPlay={autoPlay}
-              loop
-              muted
-              playsInline
-              onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
-              onError={() => setError(true)}
-            />
-          </OrbitFrame>
+          <div ref={frame} className={full ? 'preview-frame full' : 'preview-frame'}>
+            <OrbitFrame orbit={orbit}>
+              <video
+                ref={element}
+                className="preview-video"
+                src={orbit.src}
+                poster={poster ?? undefined}
+                autoPlay={autoPlay}
+                loop
+                muted
+                playsInline
+                onPlay={() => setPlaying(true)}
+                onPause={() => setPlaying(false)}
+                onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+                onError={() => setError(true)}
+              />
+              <div className="preview-buttons">
+                <button type="button" aria-label={playing ? '일시정지' : '재생'} onClick={togglePlay}>
+                  {playing ? '❚❚' : '▶'}
+                </button>
+                <button type="button" aria-label={full ? '전체 보기 끝내기' : '전체 보기'} onClick={toggleFull}>
+                  {full ? '✕' : '⛶'}
+                </button>
+              </div>
+            </OrbitFrame>
+          </div>
           <p>
             진행 {time.toFixed(1)}초 / {exercise.durationSec?.toFixed(1) ?? '?'}초
           </p>

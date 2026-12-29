@@ -23,31 +23,31 @@
   "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
   "muscles": {
-    "gluteus.L": {
+    "hamstrings.L": {
       "target": true,
-      "lengthMinM": 0.2567,
-      "lengthMaxM": 0.3445,
-      "relativeChange": 0.2549,
+      "lengthMinM": 0.4363,
+      "lengthMaxM": 0.4802,
+      "relativeChange": 0.0912,
       "colorAnimated": true,
       "shortening": {
-        "1": 1.0,
-        "31": 0.165,
+        "1": 0.997,
+        "31": 0.602,
         "61": 0.0,
-        "91": 0.165,
-        "120": 1.0
+        "91": 0.602,
+        "120": 0.997
       }
     },
-    "gluteus.R": {
+    "hamstrings.R": {
       "target": true,
-      "lengthMinM": 0.2587,
-      "lengthMaxM": 0.3414,
-      "relativeChange": 0.2422,
+      "lengthMinM": 0.4369,
+      "lengthMaxM": 0.484,
+      "relativeChange": 0.0973,
       "colorAnimated": true,
       "shortening": {
         "1": 1.0,
-        "31": 0.257,
+        "31": 0.497,
         "61": 0.0,
-        "91": 0.257,
+        "91": 0.497,
         "120": 1.0
       }
     },
@@ -79,31 +79,31 @@
         "120": 0.003
       }
     },
-    "hamstrings.L": {
+    "gluteus.L": {
       "target": true,
-      "lengthMinM": 0.4363,
-      "lengthMaxM": 0.4802,
-      "relativeChange": 0.0912,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.997,
-        "31": 0.602,
-        "61": 0.0,
-        "91": 0.602,
-        "120": 0.997
-      }
-    },
-    "hamstrings.R": {
-      "target": true,
-      "lengthMinM": 0.4369,
-      "lengthMaxM": 0.484,
-      "relativeChange": 0.0973,
+      "lengthMinM": 0.2567,
+      "lengthMaxM": 0.3445,
+      "relativeChange": 0.2549,
       "colorAnimated": true,
       "shortening": {
         "1": 1.0,
-        "31": 0.497,
+        "31": 0.165,
         "61": 0.0,
-        "91": 0.497,
+        "91": 0.165,
+        "120": 1.0
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.2587,
+      "lengthMaxM": 0.3414,
+      "relativeChange": 0.2422,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.257,
+        "61": 0.0,
+        "91": 0.257,
         "120": 1.0
       }
     }
