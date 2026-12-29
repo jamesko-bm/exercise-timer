@@ -10,6 +10,7 @@ import { RoutineListPage } from '../features/routine-editor/RoutineListPage';
 import { AssetStatusPage } from '../features/exercise-library/AssetStatusPage';
 import { LibraryPage } from '../features/exercise-library/LibraryPage';
 import { RegisterPage } from '../features/exercise-library/RegisterPage';
+import { HistoryPage } from '../features/history/HistoryPage';
 import { HomePage } from '../features/home/HomePage';
 import { SettingsPage } from '../features/settings/SettingsPage';
 import { PreparePage } from '../features/workout-player/PreparePage';
@@ -32,6 +33,7 @@ function Shell() {
           <NavLink to="/admin/exercises" end>
             운동 목록
           </NavLink>
+          <NavLink to="/history">운동 이력</NavLink>
           <NavLink to="/settings">설정</NavLink>
         </nav>
       </header>
@@ -53,6 +55,7 @@ const router = createBrowserRouter([
       { path: '/admin/exercises', element: <LibraryPage /> },
       { path: '/admin/exercises/register', element: <RegisterPage /> },
       { path: '/workout/:routineId', element: <PreparePage /> },
+      { path: '/history', element: <HistoryPage /> },
       { path: '/settings', element: <SettingsPage /> },
       { path: '/dev/assets', element: <AssetStatusPage /> },
       { path: '*', element: <p>페이지를 찾을 수 없습니다.</p> },

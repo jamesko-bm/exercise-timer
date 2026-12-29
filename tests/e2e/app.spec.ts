@@ -838,3 +838,50 @@ test('근육 색상 안내는 설정에만 있고 운동 화면·상세에는 �
   await expect(page.locator('.legend')).toHaveCount(0);
   await expect(page.getByText('EMG')).toHaveCount(0);
 });
+
+test('폰 운동 설계: 운동 추가 버튼은 목록 아래에 있다', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/admin/routines/new');
+  const add = page.getByRole('button', { name: '운동 추가', exact: true });
+  for (const name of ['레그 익스텐션', '스쿼트']) {
+    await add.click();
+    await page.getByRole('button', { name: `${name} 추가`, exact: true }).click();
+  }
+  const last = (await page.getByTestId('step').last().boundingBox())!;
+  expect((await add.boundingBox())!.y).toBeGreaterThanOrEqual(last.y + last.height);
+});
+
+test('운동 이력: 마친 운동이 번호·일시·소요시간과 함께 남고 이동·삭제할 수 있다', async ({ page }) => {
+  await createRoutine(page, '이력', [['레그 익스텐션', 5, 0]]);
+  await start(page);
+  await expect(page.getByRole('heading', { name: '운동 완료' })).toBeVisible({ timeout: 20_000 });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/history');
+  const row = page.getByTestId('history');
+  await expect(row).toHaveCount(1);
+  await expect(row).toContainText('1. 이력');
+  await expect(row).toContainText('소요시간 00:05');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: 'test-results/history.png' });
+  await page.getByRole('link', { name: '1번 프로그램으로 이동' }).click();
+  await expect(page.getByLabel('프로그램명')).toHaveValue('이력');
+  await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 이력' }).click();
+  await page.getByRole('button', { name: '1번 이력 삭제' }).click();
+  await page.getByRole('button', { name: '삭제 확인' }).click();
+  await expect(row).toHaveCount(0);
+  await expect(page.getByText('아직 마친 운동이 없습니다.')).toBeVisible();
+});
+
+test('좁은 폰(320·360·390)과 큰 글꼴에서도 상단 메뉴는 한 줄이다', async ({ page }) => {
+  await page.goto('/');
+  for (const [width, font] of [[320, 16], [360, 16], [390, 16], [390, 22]] as const) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.evaluate((px) => (document.documentElement.style.fontSize = `${px}px`), font);
+    const links = page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link');
+    await expect(links).toHaveCount(5);
+    const boxes = await links.evaluateAll((all) => all.map((a) => a.getBoundingClientRect().toJSON()));
+    expect(new Set(boxes.map((b) => Math.round(b.y))).size).toBe(1);
+    expect(boxes.at(-1)!.right).toBeLessThanOrEqual(width);
+    if (width === 320) await page.screenshot({ path: 'test-results/menu-320.png', clip: { x: 0, y: 0, width, height: 180 } });
+  }
+});

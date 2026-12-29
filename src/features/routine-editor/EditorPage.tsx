@@ -109,10 +109,6 @@ export function EditorPage() {
         <p className="totals" data-testid="totals">
           운동 {sum.work}초 · 준비 {sum.rest}초 · 전체 {sum.total}초 ({formatClock(sum.total)})
         </p>
-        <button type="button" className="only-narrow primary" onClick={() => setPicking(true)}>
-          운동 추가
-        </button>
-
         <table className="steps" data-sort-group>
           <thead>
             <tr>
@@ -226,6 +222,9 @@ export function EditorPage() {
           })}
         </table>
         {routine.steps.length === 0 && <p>운동 목록에서 운동을 추가해 주세요.</p>}
+        <button type="button" className="only-narrow primary" onClick={() => setPicking(true)}>
+          운동 추가
+        </button>
 
         {errors.length > 0 && (
           <ul role="alert" className="banner warn">
