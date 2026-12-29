@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { createBrowserRouter, Link, NavLink, Outlet, RouterProvider } from 'react-router-dom';
+import { createBrowserRouter, Link, Navigate, NavLink, Outlet, RouterProvider } from 'react-router-dom';
 import { DownloadStatus } from '../components/DownloadStatus';
 import { applyOrder, EXERCISE_ORDER_KEY, loadOrder, storeOrder } from '../core/order';
 import { loadCatalog } from '../data/catalog';
@@ -11,7 +11,6 @@ import { AssetStatusPage } from '../features/exercise-library/AssetStatusPage';
 import { LibraryPage } from '../features/exercise-library/LibraryPage';
 import { RegisterPage } from '../features/exercise-library/RegisterPage';
 import { HistoryPage } from '../features/history/HistoryPage';
-import { HomePage } from '../features/home/HomePage';
 import { SettingsPage } from '../features/settings/SettingsPage';
 import { PreparePage } from '../features/workout-player/PreparePage';
 import { SessionPage } from '../features/workout-player/SessionPage';
@@ -26,9 +25,6 @@ function Shell() {
           AI 운동 타이머
         </Link>
         <nav aria-label="주 메뉴">
-          <NavLink to="/" end>
-            운동 시작
-          </NavLink>
           <NavLink to="/admin/routines">운동 프로그램 목록</NavLink>
           <NavLink to="/admin/exercises" end>
             운동 목록
@@ -48,7 +44,7 @@ const router = createBrowserRouter([
   {
     element: <Shell />,
     children: [
-      { path: '/', element: <HomePage /> },
+      { path: '/', element: <Navigate to="/admin/routines" replace /> },
       { path: '/admin/routines', element: <RoutineListPage /> },
       { path: '/admin/routines/new', element: <EditorPage /> },
       { path: '/admin/routines/:id', element: <EditorPage /> },

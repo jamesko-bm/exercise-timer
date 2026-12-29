@@ -52,8 +52,9 @@ test('seed 샘플 합계와 영상 썸네일', async ({ page }) => {
   await expect(page.getByRole('img', { name: '레그 익스텐션 대표 화면' })).toBeVisible();
   await item.click();
   await expect(page.getByText('운동 90초 · 준비 20초 · 전체 110초')).toBeHidden();
-  // 상단 메뉴와 겹치는 아래쪽 버튼은 없다
-  await expect(page.getByRole('main').getByRole('link')).toHaveCount(0);
+  // 운동 시작 화면은 없고 첫 화면이 운동 프로그램 목록이다
+  await expect(page).toHaveURL(/\/admin\/routines$/);
+  await expect(page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 시작' })).toHaveCount(0);
 });
 
 test('설계: 추가·시간·순서·저장·새로고침·복제·삭제', async ({ page }) => {
@@ -610,7 +611,7 @@ test('운동 설계: 일련번호와 등록 메모', async ({ page }) => {
   await expect(page.getByText('저장했습니다.')).toBeVisible();
   await page.goto('/admin/routines');
   await expect(page.getByRole('link', { name: '새 운동 등록' })).toBeVisible();
-  const items = page.locator('.manage-list li');
+  const items = page.locator('.program-list > li');
   await expect(items.first()).toContainText('1. ');
   await expect(items.filter({ hasText: '번호확인' })).toContainText('월요일');
 });
@@ -635,7 +636,7 @@ async function dragTo(page: Page, from: Locator, to: Locator) {
   await page.mouse.up();
 }
 
-test('운동 시작·운동 설계: 버튼과 끌기로 순서를 바꾸고 저장된다', async ({ page }) => {
+test('운동 프로그램 목록: 버튼과 끌기로 순서를 바꾸고 저장된다', async ({ page }) => {
   await createRoutine(page, '둘째', [['스쿼트', 10, 0]]);
   await page.getByRole('button', { name: '저장' }).click();
   await expect(page.getByText('저장했습니다.')).toBeVisible();
@@ -649,14 +650,6 @@ test('운동 시작·운동 설계: 버튼과 끌기로 순서를 바꾸고 저�
   const items = page.locator('.program-list > li');
   await dragTo(page, items.nth(1).locator('.drag-handle'), items.nth(0));
   await expect(titles).toHaveText(['1. 둘째', '2. 기구 운동 샘플']);
-
-  await page.getByRole('link', { name: '운동 프로그램 목록' }).click();
-  const rows = page.locator('.manage-list li');
-  await expect(rows.nth(0)).toContainText('1. 둘째');
-  await dragTo(page, rows.nth(0).locator('.drag-handle'), rows.nth(1));
-  await expect(rows.nth(0)).toContainText('1. 기구 운동 샘플');
-  await page.getByRole('button', { name: '기구 운동 샘플 아래로' }).click();
-  await expect(rows.nth(0)).toContainText('1. 둘째');
 });
 
 test('설계 화면의 운동 단계를 끌어 순서를 바꾼다', async ({ page }) => {
@@ -878,7 +871,7 @@ test('좁은 폰(320·360·390)과 큰 글꼴에서도 상단 메뉴는 한 줄�
     await page.setViewportSize({ width, height: 800 });
     await page.evaluate((px) => (document.documentElement.style.fontSize = `${px}px`), font);
     const links = page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link');
-    await expect(links).toHaveCount(5);
+    await expect(links).toHaveCount(4);
     const boxes = await links.evaluateAll((all) => all.map((a) => a.getBoundingClientRect().toJSON()));
     expect(new Set(boxes.map((b) => Math.round(b.y))).size).toBe(1);
     expect(boxes.at(-1)!.right).toBeLessThanOrEqual(width);
@@ -889,6 +882,20 @@ test('좁은 폰(320·360·390)과 큰 글꼴에서도 상단 메뉴는 한 줄�
 test('운동 프로그램 목록의 시작 버튼으로 바로 운동한다', async ({ page }) => {
   await page.goto('/admin/routines');
   await expect(page.getByRole('heading', { name: '운동 프로그램 목록' })).toBeVisible();
-  await page.getByRole('button', { name: '기구 운동 샘플 시작' }).click();
+  await page.getByRole('button', { name: '시작', exact: true }).click();
   await expect(page.getByTestId('phase')).toHaveText('남은 시간', { timeout: 20_000 });
+});
+
+test('프로그램의 버튼들은 좁은 폰에서도 한 줄이고 화면 안에 있다', async ({ page }) => {
+  for (const width of [320, 390]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const buttons = page.locator('.program-actions').first().locator('button, a');
+    await expect(buttons).toHaveCount(6);
+    const boxes = await buttons.evaluateAll((all) => all.map((b) => b.getBoundingClientRect().toJSON()));
+    expect(new Set(boxes.map((b) => Math.round(b.y + b.height / 2))).size).toBe(1);
+    expect(boxes.at(-1)!.right).toBeLessThanOrEqual(width);
+    await page.screenshot({ path: `test-results/list-${width}.png` });
+    if (width === 320) await page.screenshot({ path: 'test-results/list-small.png' });
+  }
 });
