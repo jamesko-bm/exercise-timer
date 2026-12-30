@@ -13,42 +13,46 @@
     25.029
   ],
   "kneeFlexDeg": [
-    14.033,
-    96.003
+    5.885,
+    116.499
   ],
   "handTwistDeg": [
     46.788,
     47.212
   ],
-  "loopSeamMaxJointStepM": 0.0004,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.25,
+    0.1
+  ],
   "muscles": {
     "quadriceps.L": {
       "target": true,
-      "lengthMinM": 0.4688,
-      "lengthMaxM": 0.5091,
-      "relativeChange": 0.0792,
+      "lengthMinM": 0.4624,
+      "lengthMaxM": 0.5098,
+      "relativeChange": 0.0931,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.0,
-        "31": 0.325,
+        "1": 0.008,
+        "31": 0.46,
         "61": 1.0,
-        "91": 0.325,
-        "120": 0.0
+        "91": 0.125,
+        "120": 0.008
       }
     },
     "quadriceps.R": {
       "target": true,
-      "lengthMinM": 0.4692,
-      "lengthMaxM": 0.5097,
-      "relativeChange": 0.0795,
+      "lengthMinM": 0.4628,
+      "lengthMaxM": 0.5105,
+      "relativeChange": 0.0934,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.0,
-        "31": 0.325,
+        "1": 0.008,
+        "31": 0.461,
         "61": 1.0,
-        "91": 0.325,
-        "120": 0.0
+        "91": 0.125,
+        "120": 0.008
       }
     }
   }

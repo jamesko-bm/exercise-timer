@@ -8,7 +8,7 @@ export const CACHE_NAME = 'exercise-timer-media';
 
 /** 기본 동작의 썸네일과 모든 영상. 직접 등록한 영상(Blob)은 이미 기기에 있다. */
 export function offlineUrls(exercises: ExerciseInfo[]): string[] {
-  return exercises.flatMap((e) => [e.poster, e.video, ...(e.views ?? [])].filter((u): u is string => typeof u === 'string'));
+  return exercises.flatMap((e) => [e.poster, e.video].filter((u): u is string => typeof u === 'string'));
 }
 
 export interface DownloadState {

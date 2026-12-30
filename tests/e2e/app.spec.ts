@@ -359,7 +359,7 @@ test('오프라인: 최초 캐시 후 네트워크 없이 운동 실행', async 
   // 모든 동작의 썸네일과 영상이 저장된다
   const counts = await page.evaluate(async () => {
     const manifest = await (await fetch('/assets/exercises/manifest.json')).json();
-    const expected = manifest.exercises.reduce((n: number, e: { media: { views?: unknown[] } }) => n + 2 + (e.media.views?.length ?? 0), 0);
+    const expected = manifest.exercises.length * 2; // 동작마다 그림과 영상
     return { expected, stored: (await (await caches.open('exercise-timer-media')).keys()).length };
   });
   expect(counts.stored).toBe(counts.expected);
@@ -432,46 +432,6 @@ test('운동 영상의 일시정지·전체 보기 버튼은 아래 가운데에
   await expect.poll(paused).toBe(false);
   await dialog.getByRole('button', { name: '전체 보기 끝내기' }).click();
   await expect(dialog.getByRole('button', { name: '전체 보기', exact: true })).toBeVisible();
-});
-
-test('운동 영상을 끌거나 버튼으로 회전해도 재생이 이어진다', async ({ page }) => {
-  await page.goto('/');
-  await page.getByRole('navigation', { name: '주 메뉴' }).getByRole('link', { name: '운동 목록' }).click();
-  await page.getByRole('button', { name: '스쿼트 재생', exact: true }).click();
-  const area = page.getByTestId('orbit-area');
-  const video = area.locator('video');
-  const playing = () => video.evaluate((v: HTMLVideoElement) => !v.paused && v.readyState >= 2);
-  await expect.poll(playing).toBe(true);
-  const first = await video.getAttribute('src');
-  const box = (await area.boundingBox())!;
-  const y = box.y + box.height / 3;
-  await page.mouse.move(box.x + box.width / 2, y);
-  await page.mouse.down();
-  await page.mouse.move(box.x + box.width / 2 - 105, y, { steps: 6 });
-  await page.mouse.up();
-  await expect(area).toHaveAttribute('data-view', '2');
-  await expect.poll(async () => (await video.getAttribute('src')) !== first).toBe(true);
-  await expect.poll(playing).toBe(true);
-  await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.videoWidth)).toBe(1280);
-  await page.getByRole('button', { name: '왼쪽으로 회전' }).click();
-  await page.getByRole('button', { name: '왼쪽으로 회전' }).click();
-  await expect(area).toHaveAttribute('data-view', '0');
-  await expect.poll(() => video.getAttribute('src')).toBe(first);
-});
-
-test('운동 중에도 회전할 수 있고 타이머는 계속 간다', async ({ page }) => {
-  await createRoutine(page, '회전', [['레그 익스텐션', 30, 0]]);
-  await start(page);
-  await expect.poll(async () => (await videoState(page)).time).toBeGreaterThan(0.3);
-  await page.getByRole('button', { name: '오른쪽으로 회전' }).click();
-  await expect.poll(async () => (await videoState(page)).width).toBe(1280);
-  await expect.poll(async () => (await videoState(page)).paused).toBe(false);
-  const before = await page.getByTestId('time').textContent();
-  await expect(page.getByTestId('time')).not.toHaveText(before!);
-  await page.getByRole('button', { name: '일시정지' }).click();
-  await page.getByRole('button', { name: '오른쪽으로 회전' }).click();
-  await expect(page.getByTestId('orbit-area')).toHaveAttribute('data-view', '2');
-  await expect.poll(async () => (await videoState(page)).paused).toBe(true);
 });
 
 for (const [name, width, height] of [

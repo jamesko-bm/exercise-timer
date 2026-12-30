@@ -10,18 +10,22 @@
   ],
   "elbowFlexDeg": [
     52.397,
-    58.59
+    58.593
   ],
   "kneeFlexDeg": [
     68.501,
-    92.955
+    92.958
   ],
   "handTwistDeg": [
     80.567,
-    179.739
+    178.303
   ],
-  "loopSeamMaxJointStepM": 0.0003,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.0,
+    0.0
+  ],
   "muscles": {
     "gluteus.L": {
       "target": true,
@@ -31,9 +35,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.352,
+        "31": 0.565,
         "61": 1.0,
-        "91": 0.352,
+        "91": 0.242,
         "120": 0.0
       }
     },
@@ -45,9 +49,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.352,
+        "31": 0.566,
         "61": 1.0,
-        "91": 0.352,
+        "91": 0.242,
         "120": 0.0
       }
     },
@@ -59,10 +63,10 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.553,
+        "31": 0.79,
         "61": 1.0,
-        "91": 0.553,
-        "120": 0.001
+        "91": 0.41,
+        "120": 0.0
       }
     },
     "hamstrings.R": {
@@ -73,10 +77,10 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.555,
+        "31": 0.791,
         "61": 1.0,
-        "91": 0.555,
-        "120": 0.001
+        "91": 0.412,
+        "120": 0.0
       }
     }
   }

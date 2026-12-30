@@ -95,16 +95,10 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .modal { border: 0; border-radius: 12px; padding: 1rem; width: min(720px, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); }
 .modal::backdrop { background: rgb(0 0 0 / .55); }
 .modal header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-.preview-video { width: 100%; border-radius: 8px; }
-.orbit-area { position: relative; }
-.orbit-area video { display: block; }
-.orbit-area.draggable { cursor: grab; touch-action: pan-y; user-select: none; }
-.orbit-area.draggable:active { cursor: grabbing; }
-.orbit-hold { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
-.orbit-bar { display: flex; justify-content: center; align-items: center; gap: .8rem; margin: .3rem 0; font-size: .9rem; color: var(--muted); }
-.orbit-bar button { min-width: 44px; min-height: 36px; padding: 0 .6rem; }
+.preview-video { display: block; width: 100%; border-radius: 8px; }
+.preview-frame { position: relative; }
 .legend { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .4rem 0; font-size: .85rem; }
-.legend-bar { width: 90px; height: 12px; border-radius: 6px; background: linear-gradient(90deg, #f8c5b0, #95060a); }
+.legend-bar { width: 90px; height: 12px; border-radius: 6px; background: linear-gradient(90deg, #ffaf65, #ad0000); }
 .legend small { width: 100%; color: var(--muted); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
@@ -115,10 +109,6 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .player progress { margin-left: .75rem; vertical-align: middle; }
 .stage { flex: 1; display: grid; grid-template-columns: minmax(0, 65fr) minmax(0, 35fr); gap: 1rem; padding: 0 1rem; align-items: center; }
 .screen video, .screen img { display: block; width: 100%; max-height: calc(100dvh - 230px); object-fit: contain; }
-/* 실행 화면은 세로 공간이 빠듯해 회전 버튼을 영상 위에 겹친다 */
-.screen .orbit { position: relative; }
-.screen .orbit-bar { position: absolute; right: .4rem; bottom: .4rem; margin: 0; }
-.screen .orbit-bar span { background: rgb(255 255 255 / .8); border-radius: 6px; padding: 0 .4rem; }
 .next-preview p { display: flex; justify-content: center; align-items: center; gap: 1rem; font-weight: 700; }
 .screen-message { text-align: center; font-size: 2rem; }
 .info { display: flex; flex-direction: column; align-items: center; gap: .8rem; min-width: 0; }
@@ -181,7 +171,7 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 
 /* 전체화면 보기: 좌 영상 / 우 시간·다음 안내, 조작은 [메뉴] 안에 */
 .player.focus { height: 100dvh; min-height: 0; overflow: auto; }
-.player.focus > header, .player.focus .orbit-bar, .player.focus .next-preview button { display: none; }
+.player.focus > header, .player.focus .next-preview button { display: none; }
 .player.focus .stage { grid-template-columns: minmax(0, 70fr) minmax(0, 30fr); grid-template-rows: minmax(0, 1fr); padding: 0 .75rem; align-content: stretch; }
 .player.focus .screen, .player.focus .info { min-width: 0; }
 .player.focus .screen video, .player.focus .screen img { height: calc(100dvh - var(--top-bar)); max-height: calc(100dvh - var(--top-bar)); }
@@ -230,7 +220,6 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
   .info { gap: .4rem; }
   .info-card { padding: .5rem; }
   .info-card .title { font-size: 1.3rem; }
-  .screen .orbit-bar span { display: none; }
   .controls button { min-width: 0; flex: 1 1 22%; padding: 0 .3rem; font-size: .9rem; }
   .steps thead { display: none; }
   .steps, .steps tbody, .steps tr, .steps td { display: block; }
@@ -251,9 +240,8 @@ th, td { border: 1px solid var(--line); padding: .4rem; text-align: left; vertic
 .preview-buttons { position: absolute; left: 50%; bottom: .5rem; transform: translateX(-50%); display: flex; gap: .5rem; }
 .preview-buttons button { width: 40px; min-width: 40px; height: 34px; min-height: 34px; padding: 0; border: 0; border-radius: 17px; background: rgb(0 0 0 / .45); color: #fff; font-size: .8rem; line-height: 1; }
 .preview-frame.full { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; background: #000; }
-.preview-frame.full .orbit, .preview-frame.full .orbit-area { width: 100%; height: 100%; }
+.preview-frame.full .video-box { width: 100%; height: 100%; }
 .preview-frame.full .preview-video { width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
-.preview-frame.full .orbit-bar { display: none; }
 .preview-frame.full .preview-buttons { bottom: calc(.5rem + env(safe-area-inset-bottom)); }
 @media (max-width: 500px) { .topbar nav { flex-wrap: nowrap; gap: 0; width: 100%; justify-content: space-between; font-size: min(.9rem, 3.6vw); white-space: nowrap; } .topbar nav a { padding-left: .1rem; padding-right: .1rem; } }
 .program-actions { display: flex; flex-wrap: nowrap; justify-content: flex-end; align-items: center; gap: .3rem; margin-top: .4rem; }

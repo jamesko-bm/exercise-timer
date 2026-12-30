@@ -24,69 +24,25 @@
     "height": 1080,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 632520,
-    "checksum": "eb90dee446bd9b9f0d50ade597332a1f2216d4e7f9c95cf0c16a1235f20b5e06",
-    "posterChecksum": "f352305354e653a38fac481ca8155801cc703a12e02dd971c58f722f62c839e5",
-    "assetVersion": "eb90dee446bd",
-    "views": [
-      {
-        "path": "squat/view-1.mp4",
-        "checksum": "ef08d697cc6e67ffb5f447edffd7f1fe564e7426b50ef9e131c96458e4c153c4",
-        "bytes": 197860
-      },
-      {
-        "path": "squat/view-2.mp4",
-        "checksum": "198a4bf888c4d0c90f2ab418be8dda4118ece417e6d2b13cd3f0349c48641785",
-        "bytes": 195979
-      },
-      {
-        "path": "squat/view-3.mp4",
-        "checksum": "6c22931ff1d1fea4e12662f323e91bec3390f8e97e5cebe83081f36fb150f924",
-        "bytes": 188419
-      },
-      {
-        "path": "squat/view-4.mp4",
-        "checksum": "96f40dbfad4c6bf02bd89f3b8746c80aad2f401b51fa0f6f9773f2887d85dd96",
-        "bytes": 204387
-      },
-      {
-        "path": "squat/view-5.mp4",
-        "checksum": "4375a0e0807d20b35f88acc969a304a514c1fe22daa6ac5b3e835a5f0ad1f35c",
-        "bytes": 216066
-      },
-      {
-        "path": "squat/view-6.mp4",
-        "checksum": "8df0528c0c28646632049f35ceccce379f0f898577b017b5d1af0cd528f9a791",
-        "bytes": 220559
-      },
-      {
-        "path": "squat/view-7.mp4",
-        "checksum": "906b9175cc203b0e303a79b7326a3df6e027eebdc0817f6adda3f3d89c70ba75",
-        "bytes": 209542
-      }
-    ]
+    "bytes": 554382,
+    "checksum": "86afbd5a3c7bce1abc80cbb282bbdcc38ca9488a3198c950af094f6e2884daab",
+    "posterChecksum": "8c0d8eae825ef05348743e4fd9aeb21f7c07e3e6559ab1f2a6e8ad4cbc412229",
+    "assetVersion": "86afbd5a3c7b"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -96,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/squat.blend"
   },
-  "renderedAt": "2026-12-27T19:41:23.448Z"
+  "renderedAt": "2026-12-30T21:33:21.881Z"
 }

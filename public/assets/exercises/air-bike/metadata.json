@@ -21,69 +21,25 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 125957,
-    "checksum": "b2bae2b15fe2aa8d5c854592b1043c6e22b9c79c4014a676b526a52affd15251",
-    "posterChecksum": "0afa1be46ea2ef7b9c210c57a3f1e8dbf3bd13cc2f52b742c69706a9dd070bb6",
-    "assetVersion": "b2bae2b15fe2",
-    "views": [
-      {
-        "path": "air-bike/view-1.mp4",
-        "checksum": "7524acfe8adbaa27b45366f49201989d41a74d30324f62c8f191d20a21da7206",
-        "bytes": 65155
-      },
-      {
-        "path": "air-bike/view-2.mp4",
-        "checksum": "90c2d8587c9e35c7dce06879a22ee424a29018321ee8bd6b73381e727735b76f",
-        "bytes": 53422
-      },
-      {
-        "path": "air-bike/view-3.mp4",
-        "checksum": "a16f11fecb024a40ff0b08503d1343df99a42f2eec3134a028ac344e53ec89bd",
-        "bytes": 51942
-      },
-      {
-        "path": "air-bike/view-4.mp4",
-        "checksum": "0069de4f1649c3a85af814e79a2e369eb5359c44e693a2dd30912bba0db75ac5",
-        "bytes": 66157
-      },
-      {
-        "path": "air-bike/view-5.mp4",
-        "checksum": "6dc17547d202e9a8361030067f22b69db7a7ffca2d55636907ead8c37a905367",
-        "bytes": 65741
-      },
-      {
-        "path": "air-bike/view-6.mp4",
-        "checksum": "086f017972005ad87c701cb2e700304806ab5ce31e25635155a35273e055f694",
-        "bytes": 55582
-      },
-      {
-        "path": "air-bike/view-7.mp4",
-        "checksum": "bcc55f3deb63cb985542cd96c6f1c9318ec3c49ca0a93f0c2f1f7ab0dbc2c0e9",
-        "bytes": 53326
-      }
-    ]
+    "bytes": 418503,
+    "checksum": "919861ffc0630f53be3a656f55a17a8b1f3053a6e13b33c30b8e586f39d19973",
+    "posterChecksum": "50d89de676e0cb5824f9c6943bd70b562b7ddead26a51d77a4d7cbd7e99f178e",
+    "assetVersion": "919861ffc063"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -93,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/air-bike.blend"
   },
-  "renderedAt": "2026-12-29T16:30:48.125Z"
+  "renderedAt": "2026-12-30T20:39:50.885Z"
 }

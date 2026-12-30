@@ -1,6 +1,5 @@
 import { type ReactNode, useEffect, useRef, useState } from 'react';
 import type { ExerciseInfo } from '../types';
-import { OrbitFrame, useOrbit } from './Orbit';
 
 export const MUSCLE_KO: Record<string, string> = {
   quadriceps: '대퇴사두근',
@@ -70,10 +69,10 @@ export function Modal({ title, onClose, children }: { title: string; onClose: ()
 export function MuscleLegend() {
   return (
     <p className="legend">
-      <span>길어짐(옅음)</span>
+      <span>힘이 빠짐(주황)</span>
       <span className="legend-bar" aria-hidden="true" />
-      <span>짧아짐(진함)</span>
-      <small>근육 상대 길이의 교육용 근사 표현 · 실제 활성도·힘·EMG 아님</small>
+      <span>힘이 들어감(빨강)</span>
+      <small>자세에 따른 부하의 교육용 근사 표현 · 실제 활성도·힘·EMG 아님</small>
     </p>
   );
 }
@@ -84,7 +83,6 @@ export function ExercisePreview({ exercise, onClose, autoPlay = false }: { exerc
   const [time, setTime] = useState(0);
   const [error, setError] = useState(false);
   const element = useRef<HTMLVideoElement>(null);
-  const orbit = useOrbit(element, video ?? undefined, exercise.views);
   // 브라우저 기본 컨트롤은 화면 가운데에 큰 버튼을 띄워 동작을 가리므로 아래쪽에 작은 버튼을 직접 둔다.
   const [playing, setPlaying] = useState(false);
   const [full, setFull] = useState(false);
@@ -111,11 +109,10 @@ export function ExercisePreview({ exercise, onClose, autoPlay = false }: { exerc
       {video && !error ? (
         <>
           <div ref={frame} className={full ? 'preview-frame full' : 'preview-frame'}>
-            <OrbitFrame orbit={orbit}>
               <video
                 ref={element}
                 className="preview-video"
-                src={orbit.src}
+                src={video}
                 poster={poster ?? undefined}
                 autoPlay={autoPlay}
                 loop
@@ -134,7 +131,6 @@ export function ExercisePreview({ exercise, onClose, autoPlay = false }: { exerc
                   {full ? '✕' : '⛶'}
                 </button>
               </div>
-            </OrbitFrame>
           </div>
           <p>
             진행 {time.toFixed(1)}초 / {exercise.durationSec?.toFixed(1) ?? '?'}초

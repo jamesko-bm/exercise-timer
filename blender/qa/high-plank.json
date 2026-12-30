@@ -22,6 +22,7 @@
   ],
   "loopSeamMaxJointStepM": 0.0004,
   "unintendedIntersections": {},
+  "rangeExtension": null,
   "muscles": {
     "abs.L": {
       "target": true,

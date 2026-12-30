@@ -20,34 +20,38 @@
     28.346,
     28.724
   ],
-  "loopSeamMaxJointStepM": 0.0001,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.15000000000000002,
+    0.25
+  ],
   "muscles": {
     "calves.L": {
       "target": true,
-      "lengthMinM": 0.3987,
-      "lengthMaxM": 0.4392,
-      "relativeChange": 0.0924,
+      "lengthMinM": 0.3894,
+      "lengthMaxM": 0.4429,
+      "relativeChange": 0.1207,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.451,
+        "31": 0.672,
         "61": 1.0,
-        "91": 0.451,
+        "91": 0.325,
         "120": 0.0
       }
     },
     "calves.R": {
       "target": true,
-      "lengthMinM": 0.3998,
-      "lengthMaxM": 0.4404,
-      "relativeChange": 0.0923,
+      "lengthMinM": 0.3905,
+      "lengthMaxM": 0.4441,
+      "relativeChange": 0.1206,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.45,
+        "31": 0.672,
         "61": 1.0,
-        "91": 0.45,
+        "91": 0.324,
         "120": 0.0
       }
     }

@@ -21,69 +21,25 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 74535,
-    "checksum": "6180302fae5b49bf0f1b3da0b4b7f2530b9a994b801eedad007599f6a05ed280",
-    "posterChecksum": "04f7ff366fd153fe5046ad33ad4dafd82438ce7726f61552191a3f6389ca705f",
-    "assetVersion": "6180302fae5b",
-    "views": [
-      {
-        "path": "overhead-triceps-extension/view-1.mp4",
-        "checksum": "f63f932c6fbf4b8944648513b57db0b3d0f093ef1830619b058ab0a2870fa035",
-        "bytes": 36887
-      },
-      {
-        "path": "overhead-triceps-extension/view-2.mp4",
-        "checksum": "5371a7e18aab6cc440d0a0b4d4098c1eee2372e8016a80690eed43bfbc30b922",
-        "bytes": 38253
-      },
-      {
-        "path": "overhead-triceps-extension/view-3.mp4",
-        "checksum": "3d62b0f96a31ae5ec12e44ea65d6a0345b4345bb1570def8962f9494e5b7a240",
-        "bytes": 33003
-      },
-      {
-        "path": "overhead-triceps-extension/view-4.mp4",
-        "checksum": "a6fca4a3c04c7d9efec124afdc9104dfd9cb2ec3759e31d5ed058072bc461590",
-        "bytes": 37234
-      },
-      {
-        "path": "overhead-triceps-extension/view-5.mp4",
-        "checksum": "4f7d58683fca412c78cb28692f0aba26fb7cbe1210f794d30e1dfb296ed85a15",
-        "bytes": 38222
-      },
-      {
-        "path": "overhead-triceps-extension/view-6.mp4",
-        "checksum": "cb4a08c141c7efea8f06c3bfc7e925cb15f8cc7f69681c895dec23ccb63cca1a",
-        "bytes": 37205
-      },
-      {
-        "path": "overhead-triceps-extension/view-7.mp4",
-        "checksum": "c903fd6107fd2722ce3e12fd5251a9629a0bce93cfffcd58366d9062ab8eebab",
-        "bytes": 32484
-      }
-    ]
+    "bytes": 146306,
+    "checksum": "c3fc84fbb9bb77065933871716f33b3e04b7684bc889b2375015f3a9bc39788c",
+    "posterChecksum": "44dd89fd5ac4733e50f5d76d678b58a904d063b1a67c57bdc8544b4ae922043b",
+    "assetVersion": "c3fc84fbb9bb"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -93,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/overhead-triceps-extension.blend"
   },
-  "renderedAt": "2026-12-29T04:00:06.819Z"
+  "renderedAt": "2026-12-30T17:03:11.272Z"
 }

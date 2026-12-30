@@ -9,73 +9,77 @@
     0.0
   ],
   "elbowFlexDeg": [
-    32.815,
+    32.789,
     34.521
   ],
   "kneeFlexDeg": [
-    21.779,
+    21.048,
     30.422
   ],
   "handTwistDeg": [
-    100.899,
+    100.58,
     105.9
   ],
-  "loopSeamMaxJointStepM": 0.0007,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.17500000000000002,
+    0.025
+  ],
   "muscles": {
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.2524,
+      "lengthMaxM": 0.3627,
+      "relativeChange": 0.3041,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.014,
+        "31": 0.422,
+        "61": 1.0,
+        "91": 0.099,
+        "120": 0.014
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.2524,
+      "lengthMaxM": 0.3628,
+      "relativeChange": 0.3042,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.014,
+        "31": 0.422,
+        "61": 1.0,
+        "91": 0.099,
+        "120": 0.014
+      }
+    },
     "hamstrings.L": {
       "target": true,
-      "lengthMinM": 0.4356,
-      "lengthMaxM": 0.5499,
-      "relativeChange": 0.2078,
+      "lengthMinM": 0.4323,
+      "lengthMaxM": 0.5579,
+      "relativeChange": 0.225,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.399,
+        "31": 0.577,
         "61": 1.0,
-        "91": 0.399,
+        "91": 0.244,
         "120": 0.0
       }
     },
     "hamstrings.R": {
       "target": true,
-      "lengthMinM": 0.4359,
-      "lengthMaxM": 0.5502,
-      "relativeChange": 0.2077,
+      "lengthMinM": 0.4326,
+      "lengthMaxM": 0.5581,
+      "relativeChange": 0.225,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.399,
+        "31": 0.577,
         "61": 1.0,
-        "91": 0.399,
-        "120": 0.0
-      }
-    },
-    "gluteus.L": {
-      "target": true,
-      "lengthMinM": 0.2574,
-      "lengthMaxM": 0.3625,
-      "relativeChange": 0.2901,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.273,
-        "61": 1.0,
-        "91": 0.273,
-        "120": 0.0
-      }
-    },
-    "gluteus.R": {
-      "target": true,
-      "lengthMinM": 0.2574,
-      "lengthMaxM": 0.3626,
-      "relativeChange": 0.2902,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.273,
-        "61": 1.0,
-        "91": 0.273,
+        "91": 0.243,
         "120": 0.0
       }
     }

@@ -107,10 +107,11 @@ def _standing_curl(kind):
     lean = math.radians(-1)
 
     def angle(p):
-        return 12 + 122 * p
+        return 3 + 143 * p
 
     def joints(p, side, s):
-        return arm(shoulder_of(STAND, lean, side), (0.07 * s, -0.04, -1), swing(angle(p)) + V((0.03 * s, 0, 0)))
+        grip, pole = arm(shoulder_of(STAND, lean, side), (0.07 * s, -0.04 - 0.08 * p, -1), swing(angle(p)) + V((0.03 * s, 0, 0)))
+        return grip + V((0, 0, -0.012 * max(0.0, 1 - p) ** 2)), pole  # 아래에서는 팔꿈치를 다 편다
 
     def palm_of(p, s):
         a = math.radians(angle(p))

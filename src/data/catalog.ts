@@ -24,7 +24,6 @@ const manifestSchema = z.object({
         posterPath: assetPath,
         durationSec: z.number(),
         assetVersion: z.string().regex(/^[a-f0-9]+$/),
-        views: z.array(z.object({ path: assetPath, checksum: z.string() })).length(7).optional(),
       }),
     }),
   ),
@@ -37,7 +36,6 @@ export function parseManifest(data: unknown): ExerciseInfo[] {
     durationSec: media.durationSec,
     video: `${BASE}${media.videoPath}?v=${media.assetVersion}`,
     poster: `${BASE}${media.posterPath}?v=${media.assetVersion}`,
-    ...(media.views ? { views: media.views.map((view) => `${BASE}${view.path}?v=${view.checksum.slice(0, 12)}`) } : {}),
   }));
 }
 

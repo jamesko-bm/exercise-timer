@@ -10,72 +10,76 @@
   ],
   "elbowFlexDeg": [
     7.269,
-    106.394
+    114.019
   ],
   "kneeFlexDeg": [
     7.265,
-    52.657
+    59.449
   ],
   "handTwistDeg": [
-    4.966,
-    156.341
+    4.97,
+    156.337
   ],
-  "loopSeamMaxJointStepM": 0.0002,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.25,
+    0.0
+  ],
   "muscles": {
     "triceps.L": {
       "target": true,
       "lengthMinM": 0.2726,
-      "lengthMaxM": 0.3258,
-      "relativeChange": 0.1632,
+      "lengthMaxM": 0.341,
+      "relativeChange": 0.2005,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.342,
+        "31": 0.536,
         "61": 1.0,
-        "91": 0.342,
-        "120": 0.001
+        "91": 0.358,
+        "120": 0.0
       }
     },
     "triceps.R": {
       "target": true,
       "lengthMinM": 0.2712,
-      "lengthMaxM": 0.3242,
-      "relativeChange": 0.1634,
+      "lengthMaxM": 0.3399,
+      "relativeChange": 0.202,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.352,
+        "31": 0.547,
         "61": 1.0,
-        "91": 0.352,
-        "120": 0.001
+        "91": 0.37,
+        "120": 0.0
       }
     },
     "anterior_deltoid.L": {
       "target": true,
       "lengthMinM": 0.1855,
-      "lengthMaxM": 0.217,
-      "relativeChange": 0.1451,
+      "lengthMaxM": 0.2193,
+      "relativeChange": 0.1539,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.29,
+        "31": 0.42,
         "61": 1.0,
-        "91": 0.29,
+        "91": 0.171,
         "120": 0.0
       }
     },
     "anterior_deltoid.R": {
       "target": true,
       "lengthMinM": 0.185,
-      "lengthMaxM": 0.214,
-      "relativeChange": 0.1357,
+      "lengthMaxM": 0.2158,
+      "relativeChange": 0.1427,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.281,
+        "31": 0.405,
         "61": 1.0,
-        "91": 0.281,
+        "91": 0.157,
         "120": 0.0
       }
     }

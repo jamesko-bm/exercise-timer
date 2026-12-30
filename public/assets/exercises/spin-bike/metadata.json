@@ -25,69 +25,25 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 160499,
-    "checksum": "110b7ec3a8498dac867c70a94d14e2db8c1a07901b095effb83810efb0fd13d1",
-    "posterChecksum": "9537369535973709c37b64bb19137816dffb92325f75914321f6a01b4b22eb35",
-    "assetVersion": "110b7ec3a849",
-    "views": [
-      {
-        "path": "spin-bike/view-1.mp4",
-        "checksum": "4dbe2b257507e609c3c90cdff90508a1de36b0db15253865db6fdaff9bb2eaec",
-        "bytes": 85869
-      },
-      {
-        "path": "spin-bike/view-2.mp4",
-        "checksum": "3da05cf4f0caf74a1c07409746e54e69942318e9304a805603fe99d48405a74a",
-        "bytes": 73951
-      },
-      {
-        "path": "spin-bike/view-3.mp4",
-        "checksum": "c9b228d7da9b463b55dbbb72beb36c5ff8eb22a4e26c72861db0036b02ed9b7e",
-        "bytes": 60561
-      },
-      {
-        "path": "spin-bike/view-4.mp4",
-        "checksum": "326a137fa46dab663937278876d0807bfbc88ae3d87353758d929052d4f5fa20",
-        "bytes": 82344
-      },
-      {
-        "path": "spin-bike/view-5.mp4",
-        "checksum": "856371a0cb1bf6f33b2dc320a46a0e28c1d8a5a2d233e824c4f0249fe81eee15",
-        "bytes": 85571
-      },
-      {
-        "path": "spin-bike/view-6.mp4",
-        "checksum": "c87377712d02881c41f5f9ea89d18487615ead2a8b68491b3ac3ebfe1863c6a8",
-        "bytes": 69529
-      },
-      {
-        "path": "spin-bike/view-7.mp4",
-        "checksum": "e605f9ca46d2d79c4eb988341ec65f15351083f07db5015c783a7952e7d9dd25",
-        "bytes": 55766
-      }
-    ]
+    "bytes": 317120,
+    "checksum": "ded68668888778e1d66b3b5e61cdfe17b0aee348cd78aa06b5d80a4dd4f38f33",
+    "posterChecksum": "68c28fb10cf077278d0209cb8a1c7ac93b3ef4ba8e8347c70a9859c54791572e",
+    "assetVersion": "ded686688887"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -97,5 +53,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/spin-bike.blend"
   },
-  "renderedAt": "2026-12-29T17:15:50.245Z"
+  "renderedAt": "2026-12-30T20:50:07.024Z"
 }

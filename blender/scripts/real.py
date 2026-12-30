@@ -7,6 +7,7 @@ BodyParts3D, © The Database Center for Life Science licensed under CC Attributi
 import json
 import math
 import re
+import sys
 from collections import defaultdict
 
 import bmesh
@@ -17,6 +18,8 @@ from mathutils.bvhtree import BVHTree
 from mathutils.kdtree import KDTree
 
 import common as c
+import style_timing
+import widen
 from common import (  # noqa: F401  (build 스크립트가 real 을 common 처럼 사용)
     FPS, FRAMES, ROOT, V, aim, box, collection, follow, material, mesh_object, parse_args,
     phase, rigid, steel, stretch_tube, tube, two_bone_ik, weight_stack,
@@ -986,6 +989,11 @@ def make_avatar(body):
 def build_exercise(exercise_id, targets, pose_spec, equipment, camera, clear_of, out, timing=phase):
     body = BODY
     arm, rest, skin = make_avatar(body)
+    widened = None
+    if timing is phase:  # 왕복 동작: 올리기·유지·내리기 박자에 가동 범위를 넓힌다
+        low, high = widen.limits(sys.modules[__name__], body, rest, pose_spec, exercise_id)
+        widened = [low, high]
+        timing = lambda i: -low + style_timing.progress(i) * (1 + low + high)
     params = [timing(i) for i in range(FRAMES)]
     solved = [solve_pose(body, rest, pose_spec(p)) for p in params]
     poses = [s[0] for s in solved]
@@ -1009,7 +1017,7 @@ def build_exercise(exercise_id, targets, pose_spec, equipment, camera, clear_of,
         "blenderVersion": bpy.app.version_string, "frames": FRAMES, "fps": FPS,
         "handToGripErrorM": stat("gripErrorM"), "elbowFlexDeg": stat("elbowFlexDeg"), "kneeFlexDeg": stat("kneeFlexDeg"),
         "handTwistDeg": stat("forearmTwistDeg"), "loopSeamMaxJointStepM": round(seam, 4),
-        "unintendedIntersections": c.collisions(skin, clear_of), "muscles": muscles,
+        "unintendedIntersections": c.collisions(skin, clear_of), "rangeExtension": widened, "muscles": muscles,
     }
     path = ROOT / "blender" / "qa" / f"{exercise_id}.json"
     path.write_text(json.dumps(qa, ensure_ascii=False, indent=2), encoding="utf-8")

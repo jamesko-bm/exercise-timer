@@ -9,46 +9,50 @@
     0.0
   ],
   "elbowFlexDeg": [
-    31.542,
+    31.52,
     33.095
   ],
   "kneeFlexDeg": [
-    21.779,
+    7.265,
     94.672
   ],
   "handTwistDeg": [
-    101.48,
+    101.21,
     104.096
   ],
-  "loopSeamMaxJointStepM": 0.0007,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.0,
+    0.05
+  ],
   "muscles": {
-    "gluteus.L": {
+    "hamstrings.L": {
       "target": true,
-      "lengthMinM": 0.2562,
-      "lengthMaxM": 0.3615,
-      "relativeChange": 0.2912,
+      "lengthMinM": 0.4325,
+      "lengthMaxM": 0.5003,
+      "relativeChange": 0.1355,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.035,
-        "31": 0.153,
+        "1": 0.0,
+        "31": 0.578,
         "61": 1.0,
-        "91": 0.153,
-        "120": 0.034
+        "91": 0.235,
+        "120": 0.0
       }
     },
-    "gluteus.R": {
+    "hamstrings.R": {
       "target": true,
-      "lengthMinM": 0.2562,
-      "lengthMaxM": 0.3616,
-      "relativeChange": 0.2914,
+      "lengthMinM": 0.4327,
+      "lengthMaxM": 0.5005,
+      "relativeChange": 0.1354,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.035,
-        "31": 0.153,
+        "1": 0.0,
+        "31": 0.575,
         "61": 1.0,
-        "91": 0.153,
-        "120": 0.034
+        "91": 0.231,
+        "120": 0.0
       }
     },
     "upper_back.L": {
@@ -79,32 +83,32 @@
         "120": 0.5
       }
     },
-    "hamstrings.L": {
+    "gluteus.L": {
       "target": true,
-      "lengthMinM": 0.4355,
-      "lengthMaxM": 0.5003,
-      "relativeChange": 0.1296,
+      "lengthMinM": 0.2365,
+      "lengthMaxM": 0.3615,
+      "relativeChange": 0.3457,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.0,
-        "31": 0.335,
+        "1": 0.029,
+        "31": 0.349,
         "61": 1.0,
-        "91": 0.335,
-        "120": 0.0
+        "91": 0.068,
+        "120": 0.029
       }
     },
-    "hamstrings.R": {
+    "gluteus.R": {
       "target": true,
-      "lengthMinM": 0.4357,
-      "lengthMaxM": 0.5005,
-      "relativeChange": 0.1294,
+      "lengthMinM": 0.2365,
+      "lengthMaxM": 0.3616,
+      "relativeChange": 0.3458,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.0,
-        "31": 0.332,
+        "1": 0.029,
+        "31": 0.349,
         "61": 1.0,
-        "91": 0.332,
-        "120": 0.0
+        "91": 0.068,
+        "120": 0.029
       }
     }
   }

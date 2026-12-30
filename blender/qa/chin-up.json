@@ -9,73 +9,77 @@
     0.0
   ],
   "elbowFlexDeg": [
-    68.397,
-    131.233
+    65.385,
+    131.666
   ],
   "kneeFlexDeg": [
     60.946,
     60.946
   ],
   "handTwistDeg": [
-    19.551,
+    15.287,
     31.96
   ],
-  "loopSeamMaxJointStepM": 0.0003,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.025,
+    0.25
+  ],
   "muscles": {
     "biceps.L": {
       "target": true,
       "lengthMinM": 0.2334,
-      "lengthMaxM": 0.2941,
-      "relativeChange": 0.2066,
+      "lengthMaxM": 0.2985,
+      "relativeChange": 0.2181,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.97,
-        "61": 0.674,
-        "91": 0.97,
-        "120": 0.002
+        "31": 0.868,
+        "61": 0.395,
+        "91": 0.953,
+        "120": 0.0
       }
     },
     "biceps.R": {
       "target": true,
       "lengthMinM": 0.2334,
-      "lengthMaxM": 0.2916,
-      "relativeChange": 0.1995,
+      "lengthMaxM": 0.2959,
+      "relativeChange": 0.2113,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.979,
-        "61": 0.655,
-        "91": 0.979,
-        "120": 0.002
+        "31": 0.854,
+        "61": 0.375,
+        "91": 0.963,
+        "120": 0.0
       }
     },
     "latissimus_dorsi.L": {
       "target": true,
-      "lengthMinM": 0.3113,
-      "lengthMaxM": 0.4378,
-      "relativeChange": 0.2891,
+      "lengthMinM": 0.2798,
+      "lengthMaxM": 0.4397,
+      "relativeChange": 0.3637,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.401,
+        "31": 0.651,
         "61": 1.0,
-        "91": 0.401,
+        "91": 0.305,
         "120": 0.0
       }
     },
     "latissimus_dorsi.R": {
       "target": true,
-      "lengthMinM": 0.3101,
-      "lengthMaxM": 0.4365,
-      "relativeChange": 0.2897,
+      "lengthMinM": 0.279,
+      "lengthMaxM": 0.4383,
+      "relativeChange": 0.3635,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.404,
+        "31": 0.654,
         "61": 1.0,
-        "91": 0.404,
+        "91": 0.309,
         "120": 0.0
       }
     }

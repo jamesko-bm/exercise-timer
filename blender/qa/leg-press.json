@@ -13,49 +13,81 @@
     38.774
   ],
   "kneeFlexDeg": [
-    35.009,
-    103.521
+    7.265,
+    108.328
   ],
   "handTwistDeg": [
     28.593,
     29.124
   ],
-  "loopSeamMaxJointStepM": 0.0002,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.1,
+    0.25
+  ],
   "muscles": {
+    "quadriceps.L": {
+      "target": true,
+      "lengthMinM": 0.4569,
+      "lengthMaxM": 0.5034,
+      "relativeChange": 0.0924,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.465,
+        "61": 1.0,
+        "91": 0.191,
+        "120": 0.0
+      }
+    },
+    "quadriceps.R": {
+      "target": true,
+      "lengthMinM": 0.4573,
+      "lengthMaxM": 0.5041,
+      "relativeChange": 0.0928,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.464,
+        "61": 1.0,
+        "91": 0.191,
+        "120": 0.0
+      }
+    },
     "hamstrings.L": {
       "target": true,
       "lengthMinM": 0.4983,
-      "lengthMaxM": 0.5364,
-      "relativeChange": 0.0709,
+      "lengthMaxM": 0.5496,
+      "relativeChange": 0.0933,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.873,
-        "31": 0.796,
-        "61": 0.0,
-        "91": 0.796,
-        "120": 0.874
+        "1": 0.839,
+        "31": 0.495,
+        "61": 0.001,
+        "91": 0.914,
+        "120": 0.839
       }
     },
     "hamstrings.R": {
       "target": true,
       "lengthMinM": 0.4986,
-      "lengthMaxM": 0.5367,
-      "relativeChange": 0.071,
+      "lengthMaxM": 0.5498,
+      "relativeChange": 0.0932,
       "colorAnimated": true,
       "shortening": {
-        "1": 0.881,
-        "31": 0.791,
-        "61": 0.0,
-        "91": 0.791,
-        "120": 0.882
+        "1": 0.846,
+        "31": 0.493,
+        "61": 0.001,
+        "91": 0.91,
+        "120": 0.846
       }
     },
     "gluteus.L": {
       "target": true,
-      "lengthMinM": 0.3589,
+      "lengthMinM": 0.3529,
       "lengthMaxM": 0.3615,
-      "relativeChange": 0.0072,
+      "relativeChange": 0.0239,
       "colorAnimated": false,
       "shortening": {
         "1": 0.5,
@@ -67,9 +99,9 @@
     },
     "gluteus.R": {
       "target": true,
-      "lengthMinM": 0.359,
+      "lengthMinM": 0.353,
       "lengthMaxM": 0.3616,
-      "relativeChange": 0.0072,
+      "relativeChange": 0.0239,
       "colorAnimated": false,
       "shortening": {
         "1": 0.5,
@@ -77,34 +109,6 @@
         "61": 0.5,
         "91": 0.5,
         "120": 0.5
-      }
-    },
-    "quadriceps.L": {
-      "target": true,
-      "lengthMinM": 0.4723,
-      "lengthMaxM": 0.5022,
-      "relativeChange": 0.0596,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.321,
-        "61": 1.0,
-        "91": 0.321,
-        "120": 0.0
-      }
-    },
-    "quadriceps.R": {
-      "target": true,
-      "lengthMinM": 0.4728,
-      "lengthMaxM": 0.5029,
-      "relativeChange": 0.0598,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.32,
-        "61": 1.0,
-        "91": 0.32,
-        "120": 0.0
       }
     }
   }

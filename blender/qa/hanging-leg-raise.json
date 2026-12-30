@@ -22,6 +22,10 @@
   ],
   "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.02,
+    0.1
+  ],
   "muscles": {
     "abs.L": {
       "target": true,
@@ -31,9 +35,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.495,
+        "31": 0.836,
         "61": 1.0,
-        "91": 0.495,
+        "91": 0.369,
         "120": 0.0
       }
     },
@@ -45,9 +49,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.495,
+        "31": 0.836,
         "61": 1.0,
-        "91": 0.495,
+        "91": 0.369,
         "120": 0.0
       }
     }

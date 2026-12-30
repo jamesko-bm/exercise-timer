@@ -6,22 +6,26 @@
   "fps": 30,
   "handToGripErrorM": [
     0.0,
-    0.0
+    0.004
   ],
   "elbowFlexDeg": [
-    31.647,
-    126.393
+    7.269,
+    126.389
   ],
   "kneeFlexDeg": [
     54.565,
     54.575
   ],
   "handTwistDeg": [
-    92.056,
+    91.769,
     116.964
   ],
-  "loopSeamMaxJointStepM": 0.0003,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.25,
+    0.05
+  ],
   "muscles": {
     "pectoralis_major.L": {
       "target": true,
@@ -40,8 +44,8 @@
     "pectoralis_major.R": {
       "target": true,
       "lengthMinM": 0.2465,
-      "lengthMaxM": 0.2529,
-      "relativeChange": 0.0252,
+      "lengthMaxM": 0.253,
+      "relativeChange": 0.0257,
       "colorAnimated": false,
       "shortening": {
         "1": 0.5,
@@ -54,43 +58,43 @@
     "anterior_deltoid.L": {
       "target": true,
       "lengthMinM": 0.1196,
-      "lengthMaxM": 0.1985,
-      "relativeChange": 0.3975,
+      "lengthMaxM": 0.2041,
+      "relativeChange": 0.4139,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.513,
-        "61": 0.982,
-        "91": 0.513,
+        "31": 0.707,
+        "61": 0.896,
+        "91": 0.269,
         "120": 0.0
       }
     },
     "anterior_deltoid.R": {
       "target": true,
       "lengthMinM": 0.1186,
-      "lengthMaxM": 0.1962,
-      "relativeChange": 0.3955,
+      "lengthMaxM": 0.2017,
+      "relativeChange": 0.4118,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.512,
-        "61": 0.979,
-        "91": 0.512,
+        "31": 0.708,
+        "61": 0.894,
+        "91": 0.267,
         "120": 0.0
       }
     },
     "triceps.L": {
       "target": true,
-      "lengthMinM": 0.3232,
+      "lengthMinM": 0.3233,
       "lengthMaxM": 0.3753,
-      "relativeChange": 0.1388,
+      "relativeChange": 0.1387,
       "colorAnimated": true,
       "shortening": {
-        "1": 1.0,
-        "31": 0.367,
-        "61": 0.076,
-        "91": 0.367,
-        "120": 1.0
+        "1": 0.828,
+        "31": 0.169,
+        "61": 0.25,
+        "91": 0.788,
+        "120": 0.828
       }
     },
     "triceps.R": {
@@ -100,11 +104,11 @@
       "relativeChange": 0.1425,
       "colorAnimated": true,
       "shortening": {
-        "1": 1.0,
-        "31": 0.357,
-        "61": 0.079,
-        "91": 0.357,
-        "120": 1.0
+        "1": 0.839,
+        "31": 0.163,
+        "61": 0.246,
+        "91": 0.776,
+        "120": 0.839
       }
     }
   }

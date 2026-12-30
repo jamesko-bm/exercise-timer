@@ -9,45 +9,49 @@
     0.0
   ],
   "elbowFlexDeg": [
-    22.31,
-    128.643
+    7.269,
+    135.943
   ],
   "kneeFlexDeg": [
     21.555,
     21.586
   ],
   "handTwistDeg": [
-    5.804,
-    15.667
+    5.78,
+    67.833
   ],
-  "loopSeamMaxJointStepM": 0.0004,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.0,
+    0.0
+  ],
   "muscles": {
     "biceps.L": {
       "target": true,
-      "lengthMinM": 0.26,
-      "lengthMaxM": 0.3286,
-      "relativeChange": 0.2087,
+      "lengthMinM": 0.2574,
+      "lengthMaxM": 0.3376,
+      "relativeChange": 0.2374,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.532,
+        "31": 0.798,
         "61": 1.0,
-        "91": 0.532,
+        "91": 0.424,
         "120": 0.0
       }
     },
     "biceps.R": {
       "target": true,
-      "lengthMinM": 0.2604,
-      "lengthMaxM": 0.3288,
-      "relativeChange": 0.2081,
+      "lengthMinM": 0.2579,
+      "lengthMaxM": 0.3375,
+      "relativeChange": 0.2359,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.528,
+        "31": 0.794,
         "61": 1.0,
-        "91": 0.528,
+        "91": 0.419,
         "120": 0.0
       }
     }

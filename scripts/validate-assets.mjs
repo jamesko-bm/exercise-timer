@@ -26,19 +26,6 @@ for (const { id, media } of exercises) {
   } catch {
     errors.push(`${id}: 디코딩 실패`);
   }
-  if (media.views?.length !== 7) errors.push(`${id}: 회전 시점 7개 필요`);
-  for (const view of media.views ?? []) {
-    const path = join(assets, view.path);
-    if (!safe.test(view.path) || !existsSync(path)) errors.push(`${id}: 시점 파일 없음 ${view.path}`);
-    else if (sha256(path) !== view.checksum) errors.push(`${id}: 해시 불일치 ${view.path}`);
-    else {
-      try {
-        execFileSync('ffmpeg', ['-v', 'error', '-xerror', '-i', path, '-f', 'null', '-']);
-      } catch {
-        errors.push(`${id}: 디코딩 실패 ${view.path}`);
-      }
-    }
-  }
   for (const file of [`blender/scenes/${id}.blend`, `blender/qa/${id}.json`]) {
     if (!existsSync(join(root, file))) errors.push(`${id}: 원본/검수 파일 없음 ${file}`);
   }

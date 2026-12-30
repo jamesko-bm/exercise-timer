@@ -17,11 +17,15 @@
     85.571
   ],
   "handTwistDeg": [
-    1.591,
-    179.992
+    6.371,
+    179.99
   ],
   "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.25,
+    0.25
+  ],
   "muscles": {
     "hamstrings.L": {
       "target": true,

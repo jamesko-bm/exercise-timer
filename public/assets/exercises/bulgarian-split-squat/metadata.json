@@ -24,69 +24,25 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 89611,
-    "checksum": "422b6940eae65228ff1113219c17f91d37df1a7c7ace5057cda3f8e2681eafbf",
-    "posterChecksum": "484d16d8825d8d08cc02f1a0d043b8c916d2e7a3baeca7e46e8be4fe3b3265d7",
-    "assetVersion": "422b6940eae6",
-    "views": [
-      {
-        "path": "bulgarian-split-squat/view-1.mp4",
-        "checksum": "7ebde1a6eba2d6f198a959a53d2743e0d589f83ce9b9acb4a4c2a0f99818bc89",
-        "bytes": 45399
-      },
-      {
-        "path": "bulgarian-split-squat/view-2.mp4",
-        "checksum": "d6454c6a43b04a507fa91756cf166974d5d6529d0c566cd4e5c23f69d6d2871b",
-        "bytes": 45695
-      },
-      {
-        "path": "bulgarian-split-squat/view-3.mp4",
-        "checksum": "993bcbb57436e234f9124b6e4bdd407db286ea58d43b566788c4619cb20075c0",
-        "bytes": 42265
-      },
-      {
-        "path": "bulgarian-split-squat/view-4.mp4",
-        "checksum": "3392d782fbfa051ff1f40d5de7515ff16a8629ad323a88deb192c11a21411cc2",
-        "bytes": 42730
-      },
-      {
-        "path": "bulgarian-split-squat/view-5.mp4",
-        "checksum": "9c914304aeb64e331304ed48d8ffa6c999df9cbbafebc3da1d924f377b25d634",
-        "bytes": 48182
-      },
-      {
-        "path": "bulgarian-split-squat/view-6.mp4",
-        "checksum": "343d9250ab26364c897e701e74845329f53656f6d7b87f6ad2580fdcf328096c",
-        "bytes": 53222
-      },
-      {
-        "path": "bulgarian-split-squat/view-7.mp4",
-        "checksum": "7d4e779d46c9a757dac67c8b2f8bd3c2d3f9a1151d2e09a54ef97de7168b2dcb",
-        "bytes": 46632
-      }
-    ]
+    "bytes": 187303,
+    "checksum": "a9082c41b6c08edab078443ab6cb3b2d601ca291979a49cbff47881b0afbe0ad",
+    "posterChecksum": "24bcad233b12e9e03af7feb3e8618aaf85e7c2761518e91c6da5fdd233956fad",
+    "assetVersion": "a9082c41b6c0"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -96,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bulgarian-split-squat.blend"
   },
-  "renderedAt": "2026-12-28T20:13:35.132Z"
+  "renderedAt": "2026-12-30T18:56:23.244Z"
 }

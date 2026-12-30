@@ -24,69 +24,25 @@
     "height": 1080,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 667991,
-    "checksum": "00273491885fb2ea795617d560dc67b05e8d20162ababf3b289a190038069d24",
-    "posterChecksum": "1d53c66876ab6c7e638dd95bff30b76b398cd223012abbc13cb483aa4856ba1f",
-    "assetVersion": "00273491885f",
-    "views": [
-      {
-        "path": "bench-press/view-1.mp4",
-        "checksum": "baf5f784601a4c973cd1b060fceed3fdfba0ac9ceceeac4a5f3fd46318dbabe0",
-        "bytes": 190878
-      },
-      {
-        "path": "bench-press/view-2.mp4",
-        "checksum": "c2cd24c46d6e9523d39b6d626afd58f25e08e6c8a05b91e4964c44e7b1207ee4",
-        "bytes": 265558
-      },
-      {
-        "path": "bench-press/view-3.mp4",
-        "checksum": "bb15ed3d2bcae66a13e29a623e0a9e17e1d16056023a21a469fee90c4ec3f78b",
-        "bytes": 252509
-      },
-      {
-        "path": "bench-press/view-4.mp4",
-        "checksum": "65cc802a0dbbf8cfd1d2581ca2d9364d4f6b2df55fc45340828cd29edfa3ad43",
-        "bytes": 250179
-      },
-      {
-        "path": "bench-press/view-5.mp4",
-        "checksum": "d401ecba16cab38224148c2dc4bcf2d1c5d63b52d18e8f2f4de12de16f73e245",
-        "bytes": 191862
-      },
-      {
-        "path": "bench-press/view-6.mp4",
-        "checksum": "2adc402189525f9b513e7de9d4b9b63083fabb2e5982b5ab0671a31cfcf56053",
-        "bytes": 261960
-      },
-      {
-        "path": "bench-press/view-7.mp4",
-        "checksum": "93d913b1960edab845618161414227a9815e95620a5089da0156672d7b836801",
-        "bytes": 230997
-      }
-    ]
+    "bytes": 323487,
+    "checksum": "7ccbf1b376e0e8d98d2a443eacbdaaacd19af43308082679a8d59c9ab5e7ad40",
+    "posterChecksum": "bf869225474654fc994d5647914136f7e0edcbd85555973c3ba7137128f577f1",
+    "assetVersion": "7ccbf1b376e0"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -96,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bench-press.blend"
   },
-  "renderedAt": "2026-12-27T19:47:05.006Z"
+  "renderedAt": "2026-12-30T21:39:24.187Z"
 }

@@ -15,8 +15,6 @@ export interface ExerciseInfo {
   /** builtin: 상대 URL, upload: IndexedDB Blob. null 이면 영상 누락. */
   video: string | Blob | null;
   poster: string | Blob | null;
-  /** builtin: 45도 간격 회전 시점 영상(기본 시점 제외 7개) */
-  views?: string[];
 }
 
 export interface CustomExercise {

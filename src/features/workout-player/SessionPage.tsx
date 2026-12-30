@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useApp } from '../../app/context';
-import { OrbitFrame, useOrbit } from '../../components/Orbit';
 import { Modal } from '../../components/ui';
 import { formatClock, totals } from '../../core/routine';
 import { isFinished, type TimerState } from '../../core/timer/machine';
@@ -51,7 +50,6 @@ function Session({ sessionId }: { sessionId: string }) {
       wakeLock={settings.wakeLock}
       timeFormat={settings.timeFormat}
       timerStyle={settings.timerStyle}
-      viewsOf={(id) => byId.get(id)?.views}
     />
   );
 }
@@ -78,10 +76,9 @@ interface PlayerProps {
   wakeLock: boolean;
   timeFormat: 'seconds' | 'mmss';
   timerStyle: TimerStyle;
-  viewsOf: (exerciseId: string) => string[] | undefined;
 }
 
-function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, toggleSound, wakeLock, timeFormat, timerStyle, viewsOf }: PlayerProps) {
+function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, toggleSound, wakeLock, timeFormat, timerStyle }: PlayerProps) {
   const video = useRef<HTMLVideoElement>(null);
   const stall = useRef<ReturnType<typeof setTimeout>>(undefined);
   const [confirming, setConfirming] = useState(false);
@@ -108,7 +105,6 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
   const src = media.get(step.exerciseId)?.videoUrl;
   // 운동 중에는 지금 동작의 메모, 준비 중에는 준비 메모(없으면 곧 할 동작의 메모)
   const memo = rest ? step.restMemo?.trim() || next?.memo?.trim() : step.memo?.trim();
-  const orbit = useOrbit(video, src, viewsOf(step.exerciseId));
   const seconds = Math.ceil(state.remainingMs / 1000);
   const timeText = timeFormat === 'mmss' || seconds >= 60 ? formatClock(seconds) : String(seconds);
   const stateLabel = state.status === 'paused' ? '일시정지' : state.status === 'preparing' ? '불러오는 중' : state.status === 'media-error' ? '영상 오류' : rest ? '준비' : '남은 시간';
@@ -138,7 +134,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
         if (error.name === 'NotAllowedError') dispatch({ type: 'PAUSE', reason: 'autoplay', now: clock() });
       });
     } else if (state.pauseReason !== 'buffering') element.pause();
-  }, [playing, src, orbit.src, state.token, state.pauseReason, dispatch]);
+  }, [playing, src, state.token, state.pauseReason, dispatch]);
 
   useEffect(() => () => clearTimeout(stall.current), [state.token]);
 
@@ -204,11 +200,11 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
 
       <div className="stage">
         <section className="screen" aria-label="운동 영상" hidden={timeOnly}>
-          <OrbitFrame orbit={orbit} hidden={rest}>
+          <div className="video-box" hidden={rest}>
             <video
               ref={video}
               data-testid="work-video"
-              src={orbit.src}
+              src={src}
               poster={media.get(step.exerciseId)?.posterUrl ?? undefined}
               loop
               muted
@@ -226,7 +222,7 @@ function Player({ plan, state, media, dispatch, loadOne, saveFailed, sound, togg
                 if (state.pauseReason === 'buffering') dispatch({ type: 'RESUME', now: clock() });
               }}
             />
-          </OrbitFrame>
+          </div>
           {rest &&
             (next ? (
               <div className="next-preview">

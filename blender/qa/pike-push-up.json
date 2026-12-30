@@ -9,74 +9,78 @@
     0.0
   ],
   "elbowFlexDeg": [
-    60.54,
+    41.995,
     115.414
   ],
   "kneeFlexDeg": [
-    16.174,
+    7.265,
     51.082
   ],
   "handTwistDeg": [
-    132.596,
+    124.084,
     142.822
   ],
-  "loopSeamMaxJointStepM": 0.0001,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.0,
+    0.2
+  ],
   "muscles": {
-    "anterior_deltoid.L": {
-      "target": true,
-      "lengthMinM": 0.1453,
-      "lengthMaxM": 0.1647,
-      "relativeChange": 0.1179,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.564,
-        "61": 1.0,
-        "91": 0.564,
-        "120": 0.001
-      }
-    },
-    "anterior_deltoid.R": {
-      "target": true,
-      "lengthMinM": 0.1426,
-      "lengthMaxM": 0.1623,
-      "relativeChange": 0.121,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.0,
-        "31": 0.564,
-        "61": 1.0,
-        "91": 0.564,
-        "120": 0.001
-      }
-    },
     "triceps.L": {
       "target": true,
       "lengthMinM": 0.3504,
-      "lengthMaxM": 0.3721,
-      "relativeChange": 0.0584,
+      "lengthMaxM": 0.3728,
+      "relativeChange": 0.0601,
       "colorAnimated": true,
       "shortening": {
         "1": 1.0,
-        "31": 0.386,
-        "61": 0.0,
-        "91": 0.386,
-        "120": 0.999
+        "31": 0.13,
+        "61": 0.011,
+        "91": 0.439,
+        "120": 1.0
       }
     },
     "triceps.R": {
       "target": true,
       "lengthMinM": 0.3511,
-      "lengthMaxM": 0.3721,
-      "relativeChange": 0.0564,
+      "lengthMaxM": 0.3726,
+      "relativeChange": 0.0576,
       "colorAnimated": true,
       "shortening": {
         "1": 1.0,
-        "31": 0.379,
-        "61": 0.0,
-        "91": 0.379,
-        "120": 0.999
+        "31": 0.119,
+        "61": 0.018,
+        "91": 0.428,
+        "120": 1.0
+      }
+    },
+    "anterior_deltoid.L": {
+      "target": true,
+      "lengthMinM": 0.1435,
+      "lengthMaxM": 0.1647,
+      "relativeChange": 0.1286,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.793,
+        "61": 1.0,
+        "91": 0.485,
+        "120": 0.0
+      }
+    },
+    "anterior_deltoid.R": {
+      "target": true,
+      "lengthMinM": 0.1409,
+      "lengthMaxM": 0.1623,
+      "relativeChange": 0.1319,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.794,
+        "61": 1.0,
+        "91": 0.485,
+        "120": 0.0
       }
     }
   }

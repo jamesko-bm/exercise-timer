@@ -14,7 +14,7 @@
   ],
   "kneeFlexDeg": [
     21.827,
-    91.706
+    91.704
   ],
   "handTwistDeg": [
     33.267,
@@ -22,35 +22,11 @@
   ],
   "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.25,
+    0.25
+  ],
   "muscles": {
-    "hamstrings.L": {
-      "target": true,
-      "lengthMinM": 0.4363,
-      "lengthMaxM": 0.4802,
-      "relativeChange": 0.0912,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 0.997,
-        "31": 0.602,
-        "61": 0.0,
-        "91": 0.602,
-        "120": 0.997
-      }
-    },
-    "hamstrings.R": {
-      "target": true,
-      "lengthMinM": 0.4369,
-      "lengthMaxM": 0.484,
-      "relativeChange": 0.0973,
-      "colorAnimated": true,
-      "shortening": {
-        "1": 1.0,
-        "31": 0.497,
-        "61": 0.0,
-        "91": 0.497,
-        "120": 1.0
-      }
-    },
     "quadriceps.L": {
       "target": true,
       "lengthMinM": 0.5028,
@@ -59,9 +35,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.029,
-        "31": 0.598,
+        "31": 0.935,
         "61": 1.0,
-        "91": 0.598,
+        "91": 0.235,
         "120": 0.029
       }
     },
@@ -73,9 +49,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.003,
-        "31": 0.494,
+        "31": 0.904,
         "61": 1.0,
-        "91": 0.494,
+        "91": 0.191,
         "120": 0.003
       }
     },
@@ -87,9 +63,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 1.0,
-        "31": 0.165,
+        "31": 0.018,
         "61": 0.0,
-        "91": 0.165,
+        "91": 0.413,
         "120": 1.0
       }
     },
@@ -101,9 +77,37 @@
       "colorAnimated": true,
       "shortening": {
         "1": 1.0,
-        "31": 0.257,
+        "31": 0.032,
         "61": 0.0,
-        "91": 0.257,
+        "91": 0.524,
+        "120": 1.0
+      }
+    },
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4363,
+      "lengthMaxM": 0.4802,
+      "relativeChange": 0.0912,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.997,
+        "31": 0.124,
+        "61": 0.0,
+        "91": 0.888,
+        "120": 0.997
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.4369,
+      "lengthMaxM": 0.484,
+      "relativeChange": 0.0973,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 1.0,
+        "31": 0.117,
+        "61": 0.0,
+        "91": 0.758,
         "120": 1.0
       }
     }

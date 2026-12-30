@@ -20,8 +20,12 @@
     71.089,
     79.295
   ],
-  "loopSeamMaxJointStepM": 0.0003,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.0,
+    0.0
+  ],
   "muscles": {
     "anterior_deltoid.L": {
       "target": true,
@@ -45,9 +49,9 @@
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.444,
+        "31": 0.643,
         "61": 1.0,
-        "91": 0.444,
+        "91": 0.318,
         "120": 0.0
       }
     }

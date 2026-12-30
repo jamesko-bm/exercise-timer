@@ -13,42 +13,46 @@
     36.943
   ],
   "kneeFlexDeg": [
-    9.217,
-    105.143
+    6.842,
+    129.136
   ],
   "handTwistDeg": [
     48.116,
     48.54
   ],
-  "loopSeamMaxJointStepM": 0.0004,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.025,
+    0.25
+  ],
   "muscles": {
     "hamstrings.L": {
       "target": true,
       "lengthMinM": 0.4618,
-      "lengthMaxM": 0.5367,
-      "relativeChange": 0.1396,
+      "lengthMaxM": 0.5385,
+      "relativeChange": 0.1425,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.597,
-        "61": 0.939,
-        "91": 0.597,
-        "120": 0.001
+        "31": 0.993,
+        "61": 0.691,
+        "91": 0.568,
+        "120": 0.0
       }
     },
     "hamstrings.R": {
       "target": true,
       "lengthMinM": 0.462,
-      "lengthMaxM": 0.5369,
-      "relativeChange": 0.1396,
+      "lengthMaxM": 0.5387,
+      "relativeChange": 0.1425,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.595,
-        "61": 0.942,
-        "91": 0.595,
-        "120": 0.001
+        "31": 0.991,
+        "61": 0.697,
+        "91": 0.566,
+        "120": 0.0
       }
     }
   }

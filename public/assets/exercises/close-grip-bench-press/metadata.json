@@ -23,69 +23,25 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 152978,
-    "checksum": "2821f23fe19638865086bf81b8e15ef2b3fc463e3ec8354022f888c69130cdb6",
-    "posterChecksum": "a2a33a913fb0117d697606774426f8ee6ebfa55ef6db172c23b49351b1aed7ae",
-    "assetVersion": "2821f23fe196",
-    "views": [
-      {
-        "path": "close-grip-bench-press/view-1.mp4",
-        "checksum": "6aa2a27fa17a75a1457d607a14ad0f8c35f9abd7d7f357ebbd173dabb6b61d6e",
-        "bytes": 62329
-      },
-      {
-        "path": "close-grip-bench-press/view-2.mp4",
-        "checksum": "46c6fd1b94a4e9fe2aac7b5e1dca0228aa2616d9d7ac4a76f513b91aab9cbb8b",
-        "bytes": 80538
-      },
-      {
-        "path": "close-grip-bench-press/view-3.mp4",
-        "checksum": "168c321ffbe396bef38a6e642a2d0d2d3ac70326103355fce482871d8e46c85a",
-        "bytes": 72051
-      },
-      {
-        "path": "close-grip-bench-press/view-4.mp4",
-        "checksum": "dbe688193aacd8edb74fc37697183b9ec9a5e64596888a813f8d09751e853550",
-        "bytes": 75160
-      },
-      {
-        "path": "close-grip-bench-press/view-5.mp4",
-        "checksum": "ccf53f448f993c2425e71ca291fbf121fc49e51ffa5b49befd5d3c65d2fccbb1",
-        "bytes": 62855
-      },
-      {
-        "path": "close-grip-bench-press/view-6.mp4",
-        "checksum": "a3b15bd18758d7ca6a25a528484dd246a0c497e6f2ad5b94da1ea01e607859da",
-        "bytes": 82639
-      },
-      {
-        "path": "close-grip-bench-press/view-7.mp4",
-        "checksum": "1a5ab3a52e2187dfcae00473bfc227eed9c0eb8318017b69d3841bc422476571",
-        "bytes": 69723
-      }
-    ]
+    "bytes": 167274,
+    "checksum": "380072207e44410c3b484d4b5af6a79b4bbd82ec1b293613d6b50197485e5299",
+    "posterChecksum": "227946b17ed30d0a6c3c7fd015feda67bc2c6d180f051f37e0d88995a673abb8",
+    "assetVersion": "380072207e44"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -95,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/close-grip-bench-press.blend"
   },
-  "renderedAt": "2026-12-28T13:54:57.507Z"
+  "renderedAt": "2026-12-30T17:23:45.021Z"
 }

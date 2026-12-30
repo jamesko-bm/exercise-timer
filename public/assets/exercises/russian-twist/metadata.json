@@ -21,69 +21,25 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 134561,
-    "checksum": "a9621317973cdb904c5bfd39487e66a78e3453fbf744925f5dfc84c656acf5c6",
-    "posterChecksum": "c757449d655bc8ed793877def03978506cbad6e692ec37548acc7abcdd5fcf6c",
-    "assetVersion": "a9621317973c",
-    "views": [
-      {
-        "path": "russian-twist/view-1.mp4",
-        "checksum": "1fe52d546aaaf3bca2bd3f5c5861aaee6ef12fb7f4a7a919e3b0ef6f03a21cd2",
-        "bytes": 70492
-      },
-      {
-        "path": "russian-twist/view-2.mp4",
-        "checksum": "857e1c768b6739095ed633bbfad9d93b1b74318aec237084292fc1e9683456ed",
-        "bytes": 70270
-      },
-      {
-        "path": "russian-twist/view-3.mp4",
-        "checksum": "5ef6edeeeda5ebb2697e2ef80ed291534b7cd4dd1a05f107a6e7de55eca1d047",
-        "bytes": 63922
-      },
-      {
-        "path": "russian-twist/view-4.mp4",
-        "checksum": "0d1e5202c7528e1057e405ad2552581edd2777571535c4fa4963136e2fd15ec9",
-        "bytes": 67303
-      },
-      {
-        "path": "russian-twist/view-5.mp4",
-        "checksum": "ce7cb5858a0eac3513eeedd0dfadfe50c4e9dfc81770274579505b9935c959fe",
-        "bytes": 69704
-      },
-      {
-        "path": "russian-twist/view-6.mp4",
-        "checksum": "2c45ada928594dc48f3dcf923ca59a24206d87e54d7dc13d5ab9384f0c32b685",
-        "bytes": 69386
-      },
-      {
-        "path": "russian-twist/view-7.mp4",
-        "checksum": "3f48533c6b468eaf5c0f11be066f55e3fe10c16bb982740efff1d790b186fc75",
-        "bytes": 66985
-      }
-    ]
+    "bytes": 339558,
+    "checksum": "d754845979020cda930f2166acd5e7999ad8ddce8d53899a13c844762c37b5ee",
+    "posterChecksum": "e27d8db11049bd15fb30c76727ecc5f5373bfc8a9b697054cdd385bf2c899fe5",
+    "assetVersion": "d75484597902"
   },
   "animation": {
     "loopDurationSec": 4,
     "phaseDefinitions": [
       {
-        "name": "shorten",
+        "name": "loop",
         "frames": [
           1,
-          61
-        ]
-      },
-      {
-        "name": "return",
-        "frames": [
-          61,
           120
         ]
       }
     ],
-    "muscleVisualizationVersion": 1,
-    "visualization": "relative-muscle-shortening-illustration",
-    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+    "muscleVisualizationVersion": 2,
+    "visualization": "posture-load-illustration",
+    "accuracyNoteKo": "자세에 따라 힘이 많이 들어가는 정도를 색으로 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
   },
   "source": {
     "type": "licensed",
@@ -93,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/russian-twist.blend"
   },
-  "renderedAt": "2026-12-29T02:04:48.459Z"
+  "renderedAt": "2026-12-30T20:18:51.223Z"
 }

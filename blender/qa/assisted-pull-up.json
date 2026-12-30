@@ -9,74 +9,78 @@
     0.0
   ],
   "elbowFlexDeg": [
-    58.717,
-    118.517
+    55.498,
+    119.418
   ],
   "kneeFlexDeg": [
     93.408,
     93.408
   ],
   "handTwistDeg": [
-    96.833,
-    111.424
+    96.815,
+    116.112
   ],
-  "loopSeamMaxJointStepM": 0.0003,
+  "loopSeamMaxJointStepM": 0.0,
   "unintendedIntersections": {},
+  "rangeExtension": [
+    0.025,
+    0.25
+  ],
   "muscles": {
     "biceps.L": {
       "target": true,
       "lengthMinM": 0.2735,
-      "lengthMaxM": 0.318,
-      "relativeChange": 0.1401,
+      "lengthMaxM": 0.3214,
+      "relativeChange": 0.1493,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.958,
-        "61": 0.807,
-        "91": 0.958,
-        "120": 0.002
+        "31": 0.934,
+        "61": 0.58,
+        "91": 0.942,
+        "120": 0.0
       }
     },
     "biceps.R": {
       "target": true,
       "lengthMinM": 0.2729,
-      "lengthMaxM": 0.3162,
-      "relativeChange": 0.1368,
+      "lengthMaxM": 0.3196,
+      "relativeChange": 0.1461,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.964,
-        "61": 0.796,
-        "91": 0.964,
-        "120": 0.002
+        "31": 0.927,
+        "61": 0.564,
+        "91": 0.949,
+        "120": 0.0
       }
     },
     "latissimus_dorsi.L": {
       "target": true,
-      "lengthMinM": 0.3124,
-      "lengthMaxM": 0.4231,
-      "relativeChange": 0.2617,
+      "lengthMinM": 0.2906,
+      "lengthMaxM": 0.4255,
+      "relativeChange": 0.3169,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.474,
+        "31": 0.711,
         "61": 1.0,
-        "91": 0.474,
-        "120": 0.001
+        "91": 0.381,
+        "120": 0.0
       }
     },
     "latissimus_dorsi.R": {
       "target": true,
-      "lengthMinM": 0.3102,
-      "lengthMaxM": 0.421,
-      "relativeChange": 0.2632,
+      "lengthMinM": 0.2887,
+      "lengthMaxM": 0.4234,
+      "relativeChange": 0.3182,
       "colorAnimated": true,
       "shortening": {
         "1": 0.0,
-        "31": 0.476,
+        "31": 0.713,
         "61": 1.0,
-        "91": 0.476,
-        "120": 0.001
+        "91": 0.383,
+        "120": 0.0
       }
     }
   }
