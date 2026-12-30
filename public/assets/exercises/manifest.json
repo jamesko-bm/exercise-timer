@@ -6103,6 +6103,600 @@
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/world-greatest-stretch.blend"
       },
       "renderedAt": "2026-12-29T02:50:02.549Z"
+    },
+    {
+      "id": "bicycle-crunch",
+      "nameKo": "바이시클 크런치",
+      "nameEn": "Bicycle Crunch",
+      "category": "core",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "누워서 손을 머리 뒤에 두고 상체를 비틀어 팔꿈치와 반대쪽 무릎을 번갈아 가까이 합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "bicycle-crunch/loop.mp4",
+        "posterPath": "bicycle-crunch/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 169738,
+        "checksum": "cd0bfe19de552db3841b3eec68c403aebd2b39bcdd31c8b555fe7449cc2664e0",
+        "posterChecksum": "ea519477055b71b968a73830958c4df1da815ca8cc739025b66f1b9f5557faaf",
+        "assetVersion": "cd0bfe19de55",
+        "views": [
+          {
+            "path": "bicycle-crunch/view-1.mp4",
+            "checksum": "6990465797974daa3ce2c9dcec65c82d5d99bd463c8fec9835d81e8741d7f0c1",
+            "bytes": 86105
+          },
+          {
+            "path": "bicycle-crunch/view-2.mp4",
+            "checksum": "90f7394900ba2d0f57f8b4cbd97b27c9e2b7963baa78649910c741b3fb464bac",
+            "bytes": 77522
+          },
+          {
+            "path": "bicycle-crunch/view-3.mp4",
+            "checksum": "bbb17583734631aaccec22670ed629857b5ae8e2f3eea42f65966108303cf0d7",
+            "bytes": 67869
+          },
+          {
+            "path": "bicycle-crunch/view-4.mp4",
+            "checksum": "a2374201a4ae27d6c42bd6ed5829f1abf96ffd9e34b85d7358d6bd419e41286b",
+            "bytes": 80586
+          },
+          {
+            "path": "bicycle-crunch/view-5.mp4",
+            "checksum": "af051ff02bb4df6a7c83cf3e9be89585969926b1484467b17c57aa0702a9af5c",
+            "bytes": 88431
+          },
+          {
+            "path": "bicycle-crunch/view-6.mp4",
+            "checksum": "2bf5959c3d12042144ff65662bdc86679300654cf3652e561eb0915086c085a2",
+            "bytes": 78015
+          },
+          {
+            "path": "bicycle-crunch/view-7.mp4",
+            "checksum": "56f638e25fb182afd88fd1619efc667e6979adb3ba87d5891d7e8853b32a244f",
+            "bytes": 65091
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bicycle-crunch.blend"
+      },
+      "renderedAt": "2026-12-29T16:07:16.346Z"
+    },
+    {
+      "id": "air-bike",
+      "nameKo": "에어 바이크",
+      "nameEn": "Air Bike",
+      "category": "core",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "누워서 상체는 바닥에 둔 채 다리를 들어 공중에서 자전거를 타듯 번갈아 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "air-bike/loop.mp4",
+        "posterPath": "air-bike/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 125957,
+        "checksum": "b2bae2b15fe2aa8d5c854592b1043c6e22b9c79c4014a676b526a52affd15251",
+        "posterChecksum": "0afa1be46ea2ef7b9c210c57a3f1e8dbf3bd13cc2f52b742c69706a9dd070bb6",
+        "assetVersion": "b2bae2b15fe2",
+        "views": [
+          {
+            "path": "air-bike/view-1.mp4",
+            "checksum": "7524acfe8adbaa27b45366f49201989d41a74d30324f62c8f191d20a21da7206",
+            "bytes": 65155
+          },
+          {
+            "path": "air-bike/view-2.mp4",
+            "checksum": "90c2d8587c9e35c7dce06879a22ee424a29018321ee8bd6b73381e727735b76f",
+            "bytes": 53422
+          },
+          {
+            "path": "air-bike/view-3.mp4",
+            "checksum": "a16f11fecb024a40ff0b08503d1343df99a42f2eec3134a028ac344e53ec89bd",
+            "bytes": 51942
+          },
+          {
+            "path": "air-bike/view-4.mp4",
+            "checksum": "0069de4f1649c3a85af814e79a2e369eb5359c44e693a2dd30912bba0db75ac5",
+            "bytes": 66157
+          },
+          {
+            "path": "air-bike/view-5.mp4",
+            "checksum": "6dc17547d202e9a8361030067f22b69db7a7ffca2d55636907ead8c37a905367",
+            "bytes": 65741
+          },
+          {
+            "path": "air-bike/view-6.mp4",
+            "checksum": "086f017972005ad87c701cb2e700304806ab5ce31e25635155a35273e055f694",
+            "bytes": 55582
+          },
+          {
+            "path": "air-bike/view-7.mp4",
+            "checksum": "bcc55f3deb63cb985542cd96c6f1c9318ec3c49ca0a93f0c2f1f7ab0dbc2c0e9",
+            "bytes": 53326
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/air-bike.blend"
+      },
+      "renderedAt": "2026-12-29T16:30:48.125Z"
+    },
+    {
+      "id": "reverse-crunch-cycling",
+      "nameKo": "리버스 크런치 사이클링",
+      "nameEn": "Reverse Crunch Cycling",
+      "category": "core",
+      "equipmentId": "bodyweight",
+      "equipmentNameKo": "맨몸",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "descriptionKo": "골반을 살짝 말아 올린 상태를 유지하며 다리를 자전거 타듯 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "reverse-crunch-cycling/loop.mp4",
+        "posterPath": "reverse-crunch-cycling/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 146597,
+        "checksum": "1ab4ccecda1ba3f47e5a16647772dc783feb1e5db3a96f5f0657824e5d9087a7",
+        "posterChecksum": "1d9eab23cadeb4963b2a7457d85d4bd70072935b2ad0310db159917cc6a5703b",
+        "assetVersion": "1ab4ccecda1b",
+        "views": [
+          {
+            "path": "reverse-crunch-cycling/view-1.mp4",
+            "checksum": "f7d99fb835d9760c89b4c81d7fcfcdb2432fe75bbcc4cae26e894178378d6b7c",
+            "bytes": 76152
+          },
+          {
+            "path": "reverse-crunch-cycling/view-2.mp4",
+            "checksum": "e3e97bddcdb5a559db1d8632cabe90984baf70118d0a7fff1b88737dc410fd5d",
+            "bytes": 63746
+          },
+          {
+            "path": "reverse-crunch-cycling/view-3.mp4",
+            "checksum": "5392f07bd48881f6b05aa05ef82fae18065a3d9e13d7f69017b87aa4f72e1ce8",
+            "bytes": 61161
+          },
+          {
+            "path": "reverse-crunch-cycling/view-4.mp4",
+            "checksum": "d3c04caea37bd5488a5dd08fa66c2bde165913e5d6a551474423488c2094081d",
+            "bytes": 75410
+          },
+          {
+            "path": "reverse-crunch-cycling/view-5.mp4",
+            "checksum": "a397a40ccceebac19605aa7dc408e365730a561f4ed495f5c4876c6af81aa2bc",
+            "bytes": 74063
+          },
+          {
+            "path": "reverse-crunch-cycling/view-6.mp4",
+            "checksum": "c83da5e7a5c99d1b72a4d3a083a0ec17896c99d3dcd0d2250d47f53591e9c530",
+            "bytes": 64038
+          },
+          {
+            "path": "reverse-crunch-cycling/view-7.mp4",
+            "checksum": "dee2b84700105877be3676947ae629972c8343a3c8caf2ee71ddbccb0f2afa52",
+            "bytes": 61449
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-crunch-cycling.blend"
+      },
+      "renderedAt": "2026-12-29T16:52:40.958Z"
+    },
+    {
+      "id": "spin-bike",
+      "nameKo": "스핀 바이크",
+      "nameEn": "Spin Bike",
+      "category": "cardio",
+      "equipmentId": "spin-bike",
+      "equipmentNameKo": "스핀 바이크",
+      "primaryMuscles": [
+        "quadriceps",
+        "gluteus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "descriptionKo": "상체를 앞으로 숙여 핸들을 잡고 페달을 일정하게 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "spin-bike/loop.mp4",
+        "posterPath": "spin-bike/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 160499,
+        "checksum": "110b7ec3a8498dac867c70a94d14e2db8c1a07901b095effb83810efb0fd13d1",
+        "posterChecksum": "9537369535973709c37b64bb19137816dffb92325f75914321f6a01b4b22eb35",
+        "assetVersion": "110b7ec3a849",
+        "views": [
+          {
+            "path": "spin-bike/view-1.mp4",
+            "checksum": "4dbe2b257507e609c3c90cdff90508a1de36b0db15253865db6fdaff9bb2eaec",
+            "bytes": 85869
+          },
+          {
+            "path": "spin-bike/view-2.mp4",
+            "checksum": "3da05cf4f0caf74a1c07409746e54e69942318e9304a805603fe99d48405a74a",
+            "bytes": 73951
+          },
+          {
+            "path": "spin-bike/view-3.mp4",
+            "checksum": "c9b228d7da9b463b55dbbb72beb36c5ff8eb22a4e26c72861db0036b02ed9b7e",
+            "bytes": 60561
+          },
+          {
+            "path": "spin-bike/view-4.mp4",
+            "checksum": "326a137fa46dab663937278876d0807bfbc88ae3d87353758d929052d4f5fa20",
+            "bytes": 82344
+          },
+          {
+            "path": "spin-bike/view-5.mp4",
+            "checksum": "856371a0cb1bf6f33b2dc320a46a0e28c1d8a5a2d233e824c4f0249fe81eee15",
+            "bytes": 85571
+          },
+          {
+            "path": "spin-bike/view-6.mp4",
+            "checksum": "c87377712d02881c41f5f9ea89d18487615ead2a8b68491b3ac3ebfe1863c6a8",
+            "bytes": 69529
+          },
+          {
+            "path": "spin-bike/view-7.mp4",
+            "checksum": "e605f9ca46d2d79c4eb988341ec65f15351083f07db5015c783a7952e7d9dd25",
+            "bytes": 55766
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/spin-bike.blend"
+      },
+      "renderedAt": "2026-12-29T17:15:50.245Z"
+    },
+    {
+      "id": "upright-bike",
+      "nameKo": "입식 사이클",
+      "nameEn": "Upright Bike",
+      "category": "cardio",
+      "equipmentId": "upright-bike",
+      "equipmentNameKo": "입식 사이클",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus",
+        "hamstrings",
+        "calves"
+      ],
+      "descriptionKo": "안장에 앉아 상체를 거의 세우고 핸들을 가볍게 잡은 채 페달을 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "upright-bike/loop.mp4",
+        "posterPath": "upright-bike/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 149496,
+        "checksum": "6b34387355ec0fdc4dba5ebb36b8d5459ce655a580a394e9d1d133a6e4dc8c32",
+        "posterChecksum": "f0b1ee85317309879712bbb44fd19f4d0fd3d245ab25367aa8d55e01c41e52c5",
+        "assetVersion": "6b34387355ec",
+        "views": [
+          {
+            "path": "upright-bike/view-1.mp4",
+            "checksum": "99b1d78d4130a2975ef7d2230323be4ac66f76e2b9da0f09a84cc44b85dfc4b5",
+            "bytes": 81638
+          },
+          {
+            "path": "upright-bike/view-2.mp4",
+            "checksum": "9b7b3c889a73933c1d6f49ee662b1d3b93bda5507779835c51e650211e76fb70",
+            "bytes": 70685
+          },
+          {
+            "path": "upright-bike/view-3.mp4",
+            "checksum": "bfb587626f534f581a5a606aed89f1fcdca7e23056687e6807c64eb832f84462",
+            "bytes": 58140
+          },
+          {
+            "path": "upright-bike/view-4.mp4",
+            "checksum": "c7d448bba4004cdbfd08664e3c326839999f994dff1c12abda8d25c6ec5b07cf",
+            "bytes": 78243
+          },
+          {
+            "path": "upright-bike/view-5.mp4",
+            "checksum": "6e6b8194dd587c0352bf1fc4d23827d89d4f127888b28993bb3f3b5d54f39805",
+            "bytes": 78751
+          },
+          {
+            "path": "upright-bike/view-6.mp4",
+            "checksum": "6eced233781e7a5cadf5e527533133ca73b8c730116dab0821ed46387e2d6a9f",
+            "bytes": 67769
+          },
+          {
+            "path": "upright-bike/view-7.mp4",
+            "checksum": "22c5fb3ffbcb69f9f74f5a52705b09930d4a853b07d09e1fdf532b83b7914239",
+            "bytes": 54884
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/upright-bike.blend"
+      },
+      "renderedAt": "2026-12-29T17:38:16.961Z"
+    },
+    {
+      "id": "recumbent-bike",
+      "nameKo": "좌식 사이클",
+      "nameEn": "Recumbent Bike",
+      "category": "cardio",
+      "equipmentId": "recumbent-bike",
+      "equipmentNameKo": "좌식 사이클",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus",
+        "hamstrings",
+        "calves"
+      ],
+      "descriptionKo": "등받이에 기대어 앉아 앞에 있는 페달을 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+      "status": "ready",
+      "media": {
+        "videoPath": "recumbent-bike/loop.mp4",
+        "posterPath": "recumbent-bike/poster.webp",
+        "durationSec": 4,
+        "fps": 30,
+        "frameCount": 120,
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "bytes": 184334,
+        "checksum": "5eb9ed02c545d22db013f89ed0a5c966428ed03261268e45e2597073b937c469",
+        "posterChecksum": "9884ad98bcbf10bfb05b13e65d6c0f7bf257447234716d72920e1704efdca24d",
+        "assetVersion": "5eb9ed02c545",
+        "views": [
+          {
+            "path": "recumbent-bike/view-1.mp4",
+            "checksum": "125b19a4a70aa9f8a23636e0a52995077df935658e20ddf47d8bb0ea2a139fcb",
+            "bytes": 92824
+          },
+          {
+            "path": "recumbent-bike/view-2.mp4",
+            "checksum": "14431c1d818e31b093d5d07559ddb85fc287e90e5f854ebfc95ab66e35ae29f7",
+            "bytes": 50133
+          },
+          {
+            "path": "recumbent-bike/view-3.mp4",
+            "checksum": "4617957f060f43b0fe823924fd5988cd82da73401f41f09832220bcb75fb5513",
+            "bytes": 41950
+          },
+          {
+            "path": "recumbent-bike/view-4.mp4",
+            "checksum": "c99a9a4fa3d9246637670dba9565a43367cd58525cf2248737b25a792e2baad9",
+            "bytes": 85573
+          },
+          {
+            "path": "recumbent-bike/view-5.mp4",
+            "checksum": "e483e534e2ed92fdc9fcc617dd30c258da765e5159d0189a0a5037a87acd2f8e",
+            "bytes": 95931
+          },
+          {
+            "path": "recumbent-bike/view-6.mp4",
+            "checksum": "41868c6e6275d23d25edde84029bb2759587936f3f861b484109046e7427d25b",
+            "bytes": 79747
+          },
+          {
+            "path": "recumbent-bike/view-7.mp4",
+            "checksum": "95a2ea4f9413d75ee3887e284c215a790e57955d58870633a993dbe2209302be",
+            "bytes": 77411
+          }
+        ]
+      },
+      "animation": {
+        "loopDurationSec": 4,
+        "phaseDefinitions": [
+          {
+            "name": "shorten",
+            "frames": [
+              1,
+              61
+            ]
+          },
+          {
+            "name": "return",
+            "frames": [
+              61,
+              120
+            ]
+          }
+        ],
+        "muscleVisualizationVersion": 1,
+        "visualization": "relative-muscle-shortening-illustration",
+        "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+      },
+      "source": {
+        "type": "licensed",
+        "creator": "BodyParts3D, © The Database Center for Life Science",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/recumbent-bike.blend"
+      },
+      "renderedAt": "2026-12-29T18:00:51.916Z"
     }
   ]
 }

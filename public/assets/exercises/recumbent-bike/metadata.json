@@ -1,0 +1,101 @@
+{
+  "id": "recumbent-bike",
+  "nameKo": "좌식 사이클",
+  "nameEn": "Recumbent Bike",
+  "category": "cardio",
+  "equipmentId": "recumbent-bike",
+  "equipmentNameKo": "좌식 사이클",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "gluteus",
+    "hamstrings",
+    "calves"
+  ],
+  "descriptionKo": "등받이에 기대어 앉아 앞에 있는 페달을 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+  "status": "ready",
+  "media": {
+    "videoPath": "recumbent-bike/loop.mp4",
+    "posterPath": "recumbent-bike/poster.webp",
+    "durationSec": 4,
+    "fps": 30,
+    "frameCount": 120,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "bytes": 184334,
+    "checksum": "5eb9ed02c545d22db013f89ed0a5c966428ed03261268e45e2597073b937c469",
+    "posterChecksum": "9884ad98bcbf10bfb05b13e65d6c0f7bf257447234716d72920e1704efdca24d",
+    "assetVersion": "5eb9ed02c545",
+    "views": [
+      {
+        "path": "recumbent-bike/view-1.mp4",
+        "checksum": "125b19a4a70aa9f8a23636e0a52995077df935658e20ddf47d8bb0ea2a139fcb",
+        "bytes": 92824
+      },
+      {
+        "path": "recumbent-bike/view-2.mp4",
+        "checksum": "14431c1d818e31b093d5d07559ddb85fc287e90e5f854ebfc95ab66e35ae29f7",
+        "bytes": 50133
+      },
+      {
+        "path": "recumbent-bike/view-3.mp4",
+        "checksum": "4617957f060f43b0fe823924fd5988cd82da73401f41f09832220bcb75fb5513",
+        "bytes": 41950
+      },
+      {
+        "path": "recumbent-bike/view-4.mp4",
+        "checksum": "c99a9a4fa3d9246637670dba9565a43367cd58525cf2248737b25a792e2baad9",
+        "bytes": 85573
+      },
+      {
+        "path": "recumbent-bike/view-5.mp4",
+        "checksum": "e483e534e2ed92fdc9fcc617dd30c258da765e5159d0189a0a5037a87acd2f8e",
+        "bytes": 95931
+      },
+      {
+        "path": "recumbent-bike/view-6.mp4",
+        "checksum": "41868c6e6275d23d25edde84029bb2759587936f3f861b484109046e7427d25b",
+        "bytes": 79747
+      },
+      {
+        "path": "recumbent-bike/view-7.mp4",
+        "checksum": "95a2ea4f9413d75ee3887e284c215a790e57955d58870633a993dbe2209302be",
+        "bytes": 77411
+      }
+    ]
+  },
+  "animation": {
+    "loopDurationSec": 4,
+    "phaseDefinitions": [
+      {
+        "name": "shorten",
+        "frames": [
+          1,
+          61
+        ]
+      },
+      {
+        "name": "return",
+        "frames": [
+          61,
+          120
+        ]
+      }
+    ],
+    "muscleVisualizationVersion": 1,
+    "visualization": "relative-muscle-shortening-illustration",
+    "accuracyNoteKo": "관절과 목표 근육의 상대 길이 변화를 표현한 교육용 근사 모델입니다. 실제 근활성·힘·EMG 측정이 아닙니다."
+  },
+  "source": {
+    "type": "licensed",
+    "creator": "BodyParts3D, © The Database Center for Life Science",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/recumbent-bike.blend"
+  },
+  "renderedAt": "2026-12-29T18:00:51.916Z"
+}

@@ -1,0 +1,55 @@
+{
+  "exercise": "bicycle-crunch",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    143.306,
+    144.518
+  ],
+  "kneeFlexDeg": [
+    3.145,
+    113.542
+  ],
+  "handTwistDeg": [
+    50.8,
+    61.837
+  ],
+  "loopSeamMaxJointStepM": 0.0228,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.3051,
+      "lengthMaxM": 0.3277,
+      "relativeChange": 0.069,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.993,
+        "31": 0.0,
+        "61": 0.993,
+        "91": 0.314,
+        "120": 0.999
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.3051,
+      "lengthMaxM": 0.3277,
+      "relativeChange": 0.069,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.992,
+        "31": 0.324,
+        "61": 0.992,
+        "91": 0.0,
+        "120": 0.981
+      }
+    }
+  }
+}

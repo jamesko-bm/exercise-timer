@@ -14,6 +14,7 @@ import bpy  # noqa: E402
 import real as c  # noqa: E402
 import motions_arms  # noqa: E402
 import motions_core  # noqa: E402
+import motions_cycle  # noqa: E402
 import motions_legs  # noqa: E402
 import motions_upper  # noqa: E402
 from common import V  # noqa: E402
@@ -190,6 +191,7 @@ MOTIONS = {
     **motions_upper.MOTIONS,
     **motions_legs.MOTIONS,
     **motions_core.MOTIONS,
+    **motions_cycle.MOTIONS,
 }
 
 

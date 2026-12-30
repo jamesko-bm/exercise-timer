@@ -1,0 +1,139 @@
+{
+  "exercise": "upright-bike",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    63.922,
+    67.365
+  ],
+  "kneeFlexDeg": [
+    60.126,
+    124.298
+  ],
+  "handTwistDeg": [
+    56.177,
+    56.904
+  ],
+  "loopSeamMaxJointStepM": 0.0167,
+  "unintendedIntersections": {},
+  "muscles": {
+    "calves.L": {
+      "target": true,
+      "lengthMinM": 0.3581,
+      "lengthMaxM": 0.3805,
+      "relativeChange": 0.0589,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.555,
+        "31": 0.018,
+        "61": 0.555,
+        "91": 0.018,
+        "120": 0.525
+      }
+    },
+    "calves.R": {
+      "target": true,
+      "lengthMinM": 0.3582,
+      "lengthMaxM": 0.3807,
+      "relativeChange": 0.0591,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.018,
+        "31": 0.564,
+        "61": 0.018,
+        "91": 0.564,
+        "120": 0.001
+      }
+    },
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.434,
+      "lengthMaxM": 0.4931,
+      "relativeChange": 0.1199,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.006,
+        "31": 0.57,
+        "61": 0.006,
+        "91": 0.57,
+        "120": 0.023
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.4343,
+      "lengthMaxM": 0.4929,
+      "relativeChange": 0.1189,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.565,
+        "31": 0.006,
+        "61": 0.565,
+        "91": 0.006,
+        "120": 0.531
+      }
+    },
+    "quadriceps.L": {
+      "target": true,
+      "lengthMinM": 0.5,
+      "lengthMaxM": 0.5322,
+      "relativeChange": 0.0606,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.952,
+        "31": 0.302,
+        "61": 0.952,
+        "91": 0.302,
+        "120": 0.921
+      }
+    },
+    "quadriceps.R": {
+      "target": true,
+      "lengthMinM": 0.5006,
+      "lengthMaxM": 0.5328,
+      "relativeChange": 0.0604,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.304,
+        "31": 0.952,
+        "61": 0.304,
+        "91": 0.952,
+        "120": 0.35
+      }
+    },
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.3168,
+      "lengthMaxM": 0.3559,
+      "relativeChange": 0.1099,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.071,
+        "31": 0.894,
+        "61": 0.071,
+        "91": 0.894,
+        "120": 0.103
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.3169,
+      "lengthMaxM": 0.356,
+      "relativeChange": 0.1099,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.894,
+        "31": 0.071,
+        "61": 0.894,
+        "91": 0.071,
+        "120": 0.856
+      }
+    }
+  }
+}

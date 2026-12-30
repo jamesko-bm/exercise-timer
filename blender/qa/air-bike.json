@@ -1,0 +1,55 @@
+{
+  "exercise": "air-bike",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    26.413,
+    26.565
+  ],
+  "kneeFlexDeg": [
+    44.031,
+    119.438
+  ],
+  "handTwistDeg": [
+    66.518,
+    66.93
+  ],
+  "loopSeamMaxJointStepM": 0.0178,
+  "unintendedIntersections": {},
+  "muscles": {
+    "abs.L": {
+      "target": true,
+      "lengthMinM": 0.3945,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    },
+    "abs.R": {
+      "target": true,
+      "lengthMinM": 0.3945,
+      "lengthMaxM": 0.3945,
+      "relativeChange": 0.0,
+      "colorAnimated": false,
+      "shortening": {
+        "1": 0.5,
+        "31": 0.5,
+        "61": 0.5,
+        "91": 0.5,
+        "120": 0.5
+      }
+    }
+  }
+}

@@ -948,5 +948,101 @@
     "secondaryMuscles": [],
     "descriptionKo": "런지 자세에서 손을 바닥에 짚고 가슴을 열며 한 팔을 천장으로 뻗습니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
     "lite": true
+  },
+  {
+    "id": "bicycle-crunch",
+    "nameKo": "바이시클 크런치",
+    "nameEn": "Bicycle Crunch",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "누워서 손을 머리 뒤에 두고 상체를 비틀어 팔꿈치와 반대쪽 무릎을 번갈아 가까이 합니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "air-bike",
+    "nameKo": "에어 바이크",
+    "nameEn": "Air Bike",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "누워서 상체는 바닥에 둔 채 다리를 들어 공중에서 자전거를 타듯 번갈아 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "reverse-crunch-cycling",
+    "nameKo": "리버스 크런치 사이클링",
+    "nameEn": "Reverse Crunch Cycling",
+    "category": "core",
+    "equipmentId": "bodyweight",
+    "equipmentNameKo": "맨몸",
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": [],
+    "descriptionKo": "골반을 살짝 말아 올린 상태를 유지하며 다리를 자전거 타듯 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "spin-bike",
+    "nameKo": "스핀 바이크",
+    "nameEn": "Spin Bike",
+    "category": "cardio",
+    "equipmentId": "spin-bike",
+    "equipmentNameKo": "스핀 바이크",
+    "primaryMuscles": [
+      "quadriceps",
+      "gluteus"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "calves"
+    ],
+    "descriptionKo": "상체를 앞으로 숙여 핸들을 잡고 페달을 일정하게 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "upright-bike",
+    "nameKo": "입식 사이클",
+    "nameEn": "Upright Bike",
+    "category": "cardio",
+    "equipmentId": "upright-bike",
+    "equipmentNameKo": "입식 사이클",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "gluteus",
+      "hamstrings",
+      "calves"
+    ],
+    "descriptionKo": "안장에 앉아 상체를 거의 세우고 핸들을 가볍게 잡은 채 페달을 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
+  },
+  {
+    "id": "recumbent-bike",
+    "nameKo": "좌식 사이클",
+    "nameEn": "Recumbent Bike",
+    "category": "cardio",
+    "equipmentId": "recumbent-bike",
+    "equipmentNameKo": "좌식 사이클",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "gluteus",
+      "hamstrings",
+      "calves"
+    ],
+    "descriptionKo": "등받이에 기대어 앉아 앞에 있는 페달을 돌립니다. 화면은 동작 설명용이며 운동 처방이 아닙니다.",
+    "lite": true
   }
 ]

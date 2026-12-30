@@ -1,0 +1,139 @@
+{
+  "exercise": "spin-bike",
+  "model": "BodyParts3D 4.0 (CC BY 4.0) + project rig",
+  "blenderVersion": "5.3.1",
+  "frames": 120,
+  "fps": 30,
+  "handToGripErrorM": [
+    0.0,
+    0.0
+  ],
+  "elbowFlexDeg": [
+    94.633,
+    97.709
+  ],
+  "kneeFlexDeg": [
+    51.216,
+    119.519
+  ],
+  "handTwistDeg": [
+    59.436,
+    60.267
+  ],
+  "loopSeamMaxJointStepM": 0.0167,
+  "unintendedIntersections": {},
+  "muscles": {
+    "gluteus.L": {
+      "target": true,
+      "lengthMinM": 0.3429,
+      "lengthMaxM": 0.3617,
+      "relativeChange": 0.052,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.029,
+        "31": 0.883,
+        "61": 0.029,
+        "91": 0.883,
+        "120": 0.04
+      }
+    },
+    "gluteus.R": {
+      "target": true,
+      "lengthMinM": 0.3429,
+      "lengthMaxM": 0.3618,
+      "relativeChange": 0.052,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.883,
+        "31": 0.029,
+        "61": 0.883,
+        "91": 0.029,
+        "120": 0.833
+      }
+    },
+    "calves.L": {
+      "target": true,
+      "lengthMinM": 0.3581,
+      "lengthMaxM": 0.3895,
+      "relativeChange": 0.0806,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.781,
+        "31": 0.013,
+        "61": 0.781,
+        "91": 0.013,
+        "120": 0.764
+      }
+    },
+    "calves.R": {
+      "target": true,
+      "lengthMinM": 0.3583,
+      "lengthMaxM": 0.3897,
+      "relativeChange": 0.0807,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.013,
+        "31": 0.786,
+        "61": 0.013,
+        "91": 0.786,
+        "120": 0.0
+      }
+    },
+    "quadriceps.L": {
+      "target": true,
+      "lengthMinM": 0.4898,
+      "lengthMaxM": 0.5066,
+      "relativeChange": 0.0333,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.633,
+        "31": 0.661,
+        "61": 0.633,
+        "91": 0.661,
+        "120": 0.644
+      }
+    },
+    "quadriceps.R": {
+      "target": true,
+      "lengthMinM": 0.4904,
+      "lengthMaxM": 0.5072,
+      "relativeChange": 0.0333,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.664,
+        "31": 0.629,
+        "61": 0.664,
+        "91": 0.629,
+        "120": 0.731
+      }
+    },
+    "hamstrings.L": {
+      "target": true,
+      "lengthMinM": 0.4674,
+      "lengthMaxM": 0.5069,
+      "relativeChange": 0.078,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.0,
+        "31": 0.232,
+        "61": 0.0,
+        "91": 0.232,
+        "120": 0.005
+      }
+    },
+    "hamstrings.R": {
+      "target": true,
+      "lengthMinM": 0.4677,
+      "lengthMaxM": 0.5068,
+      "relativeChange": 0.077,
+      "colorAnimated": true,
+      "shortening": {
+        "1": 0.222,
+        "31": 0.0,
+        "61": 0.222,
+        "91": 0.0,
+        "120": 0.179
+      }
+    }
+  }
+}
