@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 187303,
-    "checksum": "a9082c41b6c08edab078443ab6cb3b2d601ca291979a49cbff47881b0afbe0ad",
-    "posterChecksum": "24bcad233b12e9e03af7feb3e8618aaf85e7c2761518e91c6da5fdd233956fad",
-    "assetVersion": "a9082c41b6c0"
+    "bytes": 145772,
+    "checksum": "5ab6a31df1c5e828f89d06ba0e59709433c8997e4dfd8eab0f36fbd16e38a7b9",
+    "posterChecksum": "034b21a03a9627a050d39dfa9464398ab45161da895d5689a6f76fa7c9e5c1b4",
+    "assetVersion": "5ab6a31df1c5"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bulgarian-split-squat.blend"
   },
-  "renderedAt": "2026-12-30T18:56:23.244Z"
+  "renderedAt": "2026-12-31T05:06:05.109Z"
 }

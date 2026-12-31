@@ -25,10 +25,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 317120,
-    "checksum": "ded68668888778e1d66b3b5e61cdfe17b0aee348cd78aa06b5d80a4dd4f38f33",
-    "posterChecksum": "68c28fb10cf077278d0209cb8a1c7ac93b3ef4ba8e8347c70a9859c54791572e",
-    "assetVersion": "ded686688887"
+    "bytes": 282283,
+    "checksum": "a29721a14aca8a7f26784a87b54cde98dfbf12e0b0fada8fd012c2fff8df3c63",
+    "posterChecksum": "f91038913b819b096f940d29202342c4fb36310235f4dcc49b600cb4fa99e95d",
+    "assetVersion": "a29721a14aca"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -53,5 +53,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/spin-bike.blend"
   },
-  "renderedAt": "2026-12-30T20:50:07.024Z"
+  "renderedAt": "2026-12-31T06:41:06.036Z"
 }

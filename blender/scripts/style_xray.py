@@ -181,6 +181,16 @@ world.use_nodes = True
 background = world.node_tree.nodes.get("Background")
 background.inputs[0].default_value = (0.0045, 0.0048, 0.0052, 1)
 background.inputs[1].default_value = 1.0
+# 화면에 보이는 배경만 청회색 #34404F(선형값). 조명은 위의 어두운 값을 그대로 써서 인체·기구 색은 바뀌지 않는다
+tree = world.node_tree
+backdrop = tree.nodes.new("ShaderNodeBackground")
+backdrop.inputs[0].default_value = (0.0343, 0.0513, 0.0782, 1)
+ray, mix = tree.nodes.new("ShaderNodeLightPath"), tree.nodes.new("ShaderNodeMixShader")
+tree.links.new(ray.outputs["Is Camera Ray"], mix.inputs[0])
+tree.links.new(background.outputs[0], mix.inputs[1])
+tree.links.new(backdrop.outputs[0], mix.inputs[2])
+output = next(n for n in tree.nodes if n.type == "OUTPUT_WORLD")
+tree.links.new(mix.outputs[0], output.inputs["Surface"])
 scene.view_settings.view_transform = "Standard"
 scene.view_settings.look = "None"
 scene.view_settings.exposure = 0

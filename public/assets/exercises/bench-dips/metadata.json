@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 236763,
-    "checksum": "0bb5bb63d747eb6c6f15a298b82ceced3272f6365a5dbf1c94bde9eca90c9a46",
-    "posterChecksum": "26bd90f6ba9a12a301d68c9ec3290997cf4a6da784fbae990375befc37582cd3",
-    "assetVersion": "0bb5bb63d747"
+    "bytes": 189686,
+    "checksum": "9cc191e4e9c118d415cee21bc892621819300a01400f1aa6fb00035707f22a20",
+    "posterChecksum": "ceb4853bc4a6de92147aa345b4e4ef4fb76635431120e703603fd6538ebd6606",
+    "assetVersion": "9cc191e4e9c1"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bench-dips.blend"
   },
-  "renderedAt": "2026-12-30T17:13:41.709Z"
+  "renderedAt": "2026-12-31T03:42:15.355Z"
 }

@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 153513,
-    "checksum": "0307408b388c7a58daf307d65922da3cd6c6e9c5577df00e654524865adc5d2c",
-    "posterChecksum": "accced4a652bed48f6a99167281acbcbe482717c632bb464085c94ba0c6f1d0a",
-    "assetVersion": "0307408b388c"
+    "bytes": 119176,
+    "checksum": "95c3f0ec32b8237b8476a7aab6373ed5983ac22998819a2d67c777939990ee82",
+    "posterChecksum": "a0ef1e548f3e56fc54fb80db90ee0b199e5152b4858ccd28de7273a1f9457312",
+    "assetVersion": "95c3f0ec32b8"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-shoulder-press.blend"
   },
-  "renderedAt": "2026-12-30T18:00:05.187Z"
+  "renderedAt": "2026-12-31T04:24:30.129Z"
 }

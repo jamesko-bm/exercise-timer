@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 314799,
-    "checksum": "8f7e72d792c7b67ff931892527cf150aa9bdc5e6659bc999331507438f55e11a",
-    "posterChecksum": "785afc6e7076cd230ba954f8115f10bc639aa9159e5b91b0339449938b4556e1",
-    "assetVersion": "8f7e72d792c7"
+    "bytes": 268345,
+    "checksum": "7245294d37b60c5fbf7e3f26b532725e76da293f0bc138a37d6c5c88a34bfc30",
+    "posterChecksum": "58964f9b6a786effef74284a497b1066f7782821425e1c5643579f6765b60f8a",
+    "assetVersion": "7245294d37b6"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cat-cow.blend"
   },
-  "renderedAt": "2026-12-30T20:24:03.539Z"
+  "renderedAt": "2026-12-31T06:22:03.185Z"
 }

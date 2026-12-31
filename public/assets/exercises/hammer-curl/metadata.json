@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 167263,
-    "checksum": "fd2ee7db09cf85a26245d1fa5e9f9140a42508ca481ceb16472666ecf75cce76",
-    "posterChecksum": "73215c0cc8b79d52d38e854c69700577b88b6af1bc59b94d7cb00903cd20d29d",
-    "assetVersion": "fd2ee7db09cf"
+    "bytes": 129577,
+    "checksum": "5f271d75b85304cb85b6dab8d97de7fad3372ad714485df50243038b9a9e6e09",
+    "posterChecksum": "f8a3cdb5afc4e0b4ca550b454776e4626fc2b08559e0b1f47b8c7affd072b083",
+    "assetVersion": "5f271d75b853"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hammer-curl.blend"
   },
-  "renderedAt": "2026-12-30T16:28:25.400Z"
+  "renderedAt": "2026-12-31T03:09:52.818Z"
 }

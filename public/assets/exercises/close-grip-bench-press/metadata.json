@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 167274,
-    "checksum": "380072207e44410c3b484d4b5af6a79b4bbd82ec1b293613d6b50197485e5299",
-    "posterChecksum": "227946b17ed30d0a6c3c7fd015feda67bc2c6d180f051f37e0d88995a673abb8",
-    "assetVersion": "380072207e44"
+    "bytes": 135661,
+    "checksum": "d39a37d8092d1dd2fbb20d7d52e0868cb8c6436402c52c6c67953f07dbe114b6",
+    "posterChecksum": "82b754e5db994bd571d7855e7ba2d9cb41c935a2b486e9570427e2600372e6e1",
+    "assetVersion": "d39a37d8092d"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/close-grip-bench-press.blend"
   },
-  "renderedAt": "2026-12-30T17:23:45.021Z"
+  "renderedAt": "2026-12-31T03:50:20.793Z"
 }

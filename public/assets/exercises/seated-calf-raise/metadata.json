@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 202089,
-    "checksum": "e42b3065424c8fbd6b6df1466f159a2631346aadc5e2016017ed9e4bc8f0c843",
-    "posterChecksum": "423ccac3dda64071cf10be06f92c41989bde7b9af76086fdf5b572c9b9cb79a9",
-    "assetVersion": "e42b3065424c"
+    "bytes": 160633,
+    "checksum": "6eb9e3b74e83956554650a44ad98bdb9fe78ca6c13303528b8259c861c14f3de",
+    "posterChecksum": "4611a97be1d287c7bad52f3622d9abff72c49c9f68559f03c30c7865e508b9d1",
+    "assetVersion": "6eb9e3b74e83"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/seated-calf-raise.blend"
   },
-  "renderedAt": "2026-12-30T18:40:38.126Z"
+  "renderedAt": "2026-12-31T04:57:53.373Z"
 }

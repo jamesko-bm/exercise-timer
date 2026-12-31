@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 339558,
-    "checksum": "d754845979020cda930f2166acd5e7999ad8ddce8d53899a13c844762c37b5ee",
-    "posterChecksum": "e27d8db11049bd15fb30c76727ecc5f5373bfc8a9b697054cdd385bf2c899fe5",
-    "assetVersion": "d75484597902"
+    "bytes": 286580,
+    "checksum": "bc8d03772676a58befe7e97ddaea61ad4625eeafcdc4615d36a69eead4c4df9b",
+    "posterChecksum": "09bae11071cbfaea2bbabb8fa8b61ceecbf0f0355d1769ad866d0ed13c66937e",
+    "assetVersion": "bc8d03772676"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/russian-twist.blend"
   },
-  "renderedAt": "2026-12-30T20:18:51.223Z"
+  "renderedAt": "2026-12-31T06:13:55.323Z"
 }

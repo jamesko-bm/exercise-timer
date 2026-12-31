@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 418503,
-    "checksum": "919861ffc0630f53be3a656f55a17a8b1f3053a6e13b33c30b8e586f39d19973",
-    "posterChecksum": "50d89de676e0cb5824f9c6943bd70b562b7ddead26a51d77a4d7cbd7e99f178e",
-    "assetVersion": "919861ffc063"
+    "bytes": 355545,
+    "checksum": "7648f5a7a6439414a4772826e09f5ea26d9293c672c48ac6fe4d404a7602b6b1",
+    "posterChecksum": "d88372a0238939d191468f33bebe778aff87790eef1b1a4349c0d513a45d1652",
+    "assetVersion": "7648f5a7a643"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/air-bike.blend"
   },
-  "renderedAt": "2026-12-30T20:39:50.885Z"
+  "renderedAt": "2026-12-31T06:32:08.919Z"
 }

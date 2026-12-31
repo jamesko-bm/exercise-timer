@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 207696,
-    "checksum": "f369fb5b20699b5509df8cb605d0ac49f8deccf50a664c04f74a1dee585eefb5",
-    "posterChecksum": "0a533ae0512f37056e6cf328addaf40ece83a419af08c8fc0099b3a30d4be6ae",
-    "assetVersion": "f369fb5b2069"
+    "bytes": 165557,
+    "checksum": "84a72d1e273ee12c050f48abcd0714e5b2af363bed157b751d24af38f494142b",
+    "posterChecksum": "e063afeba8adf8a95c45f5001246921d96d452353ac7a7236364b07316fc344f",
+    "assetVersion": "84a72d1e273e"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/side-lunge.blend"
   },
-  "renderedAt": "2026-12-30T19:32:48.442Z"
+  "renderedAt": "2026-12-31T05:39:35.182Z"
 }

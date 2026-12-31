@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 170312,
-    "checksum": "03da861354e5e49fee955275a43dbd6c52f282080efbdc4b7c406c242c63a40b",
-    "posterChecksum": "f913d0fbd3b56d2d5a8ac9f7f17eb3fe40c280db351a3233ec50d902c03ee600",
-    "assetVersion": "03da861354e5"
+    "bytes": 134368,
+    "checksum": "7a090d0fe5dd7d49188eee8241d56883132275ef27cc410c40ada24afe6fcc1b",
+    "posterChecksum": "92235e53c874b0d56458206394716f36fb04aa64e7752f85393fed85bfdd7103",
+    "assetVersion": "7a090d0fe5dd"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-curl.blend"
   },
-  "renderedAt": "2026-12-30T16:18:41.766Z"
+  "renderedAt": "2026-12-31T03:01:55.723Z"
 }

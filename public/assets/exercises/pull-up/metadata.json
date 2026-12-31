@@ -24,10 +24,10 @@
     "height": 1080,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 313021,
-    "checksum": "8f3a6a1ee4edf4705f82013b97fe050d96b9f12143dab6df276464bd3a716c65",
-    "posterChecksum": "3179722cc547b6fee99eb75a90df5d80baa34bcf4b61bb49cfb5091bc27e2788",
-    "assetVersion": "8f3a6a1ee4ed"
+    "bytes": 221191,
+    "checksum": "dbf9fefc0ae98a0d43febf2e90e07b633035d3dc258dafd146c8c0fc8c7a9690",
+    "posterChecksum": "3c92d2692457cdf80d13f558cb27b751166b6c3df92a979263efaace95a45535",
+    "assetVersion": "dbf9fefc0ae9"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pull-up.blend"
   },
-  "renderedAt": "2026-12-30T21:44:42.932Z"
+  "renderedAt": "2026-12-31T02:27:58.195Z"
 }

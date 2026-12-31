@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 172374,
-    "checksum": "c666e1dee9cca838177708549a267024cd5d7398791def9bcabb7e0b3552e645",
-    "posterChecksum": "b601765030cecb7c0a725a5a4e11d3445274aafc1973dd8ba4990cd30841daa7",
-    "assetVersion": "c666e1dee9cc"
+    "bytes": 143421,
+    "checksum": "67d9c9848cd6142797f65e7c50823eb94ca93944656888e8ac256b488322d84b",
+    "posterChecksum": "cae21e17bb6c8a4831399295a02ad54c5f377b5330dbd5461cdb122ccc536169",
+    "assetVersion": "67d9c9848cd6"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-barbell-press.blend"
   },
-  "renderedAt": "2026-12-30T18:15:15.852Z"
+  "renderedAt": "2026-12-31T04:33:24.410Z"
 }

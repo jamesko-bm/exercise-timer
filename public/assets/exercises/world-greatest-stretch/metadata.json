@@ -22,10 +22,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 171678,
-    "checksum": "c181ba0849213ee0f7f7726c2c1fdae19994947e1911a9ce036d4b240db5b959",
-    "posterChecksum": "e486797b2bfed7fc680543f2eb13d968670f8393b4b3c2610834589cfb7084c3",
-    "assetVersion": "c181ba084921"
+    "bytes": 134221,
+    "checksum": "ba184a8e1ef8df103f302670856f50d4b5fd35288982d5ed353b9288f30d4928",
+    "posterChecksum": "b6f93d66e3c7dfebd5bb767b01116cd43434fae5e4a7b35d738b5e6ab3256edf",
+    "assetVersion": "ba184a8e1ef8"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -50,5 +50,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/world-greatest-stretch.blend"
   },
-  "renderedAt": "2026-12-30T20:29:23.203Z"
+  "renderedAt": "2026-12-31T06:23:18.956Z"
 }

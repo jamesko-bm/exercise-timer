@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 137681,
-    "checksum": "0bdbbd07abecf6f71f549f8c2e590fcb8e957448fea5731ea1417e8110e43f92",
-    "posterChecksum": "4cac11718462194a0a70d31191fa2e96f66fa8751818a8d0a7e34a9a7c9abcb0",
-    "assetVersion": "0bdbbd07abec"
+    "bytes": 101736,
+    "checksum": "342b09bf6a821eb7980f6c785f912b5f87ca6feac5be988e22f7d4aa4b9b87a5",
+    "posterChecksum": "9663dfe9f4b68eebb9341d771951383eda30c3b7a412daa08684b643ef3b0b91",
+    "assetVersion": "342b09bf6a82"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lateral-raise.blend"
   },
-  "renderedAt": "2026-12-30T17:55:03.136Z"
+  "renderedAt": "2026-12-31T04:16:58.119Z"
 }

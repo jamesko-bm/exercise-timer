@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 151461,
-    "checksum": "dedcbf45ee25751743feb573ef968e29bb136169062bca24e1a2e02696f37ce5",
-    "posterChecksum": "6c2d0a5df997534cf7445a79417e3f6c32b6758d900d1bd88026b2795ea65eef",
-    "assetVersion": "dedcbf45ee25"
+    "bytes": 115445,
+    "checksum": "7ba823cb425af092684114e3bec69dcff58355ab2d0171d1288c631e6197468b",
+    "posterChecksum": "39375a9cf3c28c7ffb3072aaa98b450308329345a7a3b059c53df09f22f4d2fd",
+    "assetVersion": "7ba823cb425a"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lying-triceps-extension.blend"
   },
-  "renderedAt": "2026-12-30T16:58:45.150Z"
+  "renderedAt": "2026-12-31T03:34:32.152Z"
 }

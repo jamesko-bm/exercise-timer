@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 173602,
-    "checksum": "8383e49dcf4eb8b446b29ac9ac208864f7604e991e536823221ce52f9315603e",
-    "posterChecksum": "68a2285fc0160cf049366ef0adcacb39ed001e2a2f8bdfbd4065f5054ad28372",
-    "assetVersion": "8383e49dcf4e"
+    "bytes": 138668,
+    "checksum": "e7f7d10a16415b6f0fd15ec487004bed396e5136e9c8d1fd007667e17ee01b57",
+    "posterChecksum": "19973d7e804051091a63115ce75ad008c8c692d35c32c9d85bf89d3244c41a25",
+    "assetVersion": "e7f7d10a1641"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/preacher-curl.blend"
   },
-  "renderedAt": "2026-12-30T16:38:53.317Z"
+  "renderedAt": "2026-12-31T03:18:28.369Z"
 }

@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 338981,
-    "checksum": "3213f55d0797bc172188a59b5302ece686142aa4587181c262721bb54d658eaf",
-    "posterChecksum": "f4d704949cecfedb92a36d774662d6fdc59acdd50555589304a7ed6e98c4fe9e",
-    "assetVersion": "3213f55d0797"
+    "bytes": 291853,
+    "checksum": "d79d716bc51b87d23bbcf9af78efde78f24ff84e3c1615980415eb9c36480e35",
+    "posterChecksum": "c7ecdf2c8cbe2012d1c98b31e4e5db7e4487eacfa6f1d4ef3a10a7aa777d41ea",
+    "assetVersion": "d79d716bc51b"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pike-push-up.blend"
   },
-  "renderedAt": "2026-12-30T17:49:56.239Z"
+  "renderedAt": "2026-12-31T04:16:22.846Z"
 }

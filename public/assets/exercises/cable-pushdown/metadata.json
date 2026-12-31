@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 143135,
-    "checksum": "c1ce358f5c8f4166fb158c432d07aa38fb07c4e968286029f197eeee90b423eb",
-    "posterChecksum": "320c37ce7dec2d1f528a2fc1285edd09c634fe23266c50203b551a340f35038c",
-    "assetVersion": "c1ce358f5c8f"
+    "bytes": 99965,
+    "checksum": "3dad473ed741f9fc6ec3ef0d161e39d9474b7c95f64380755357513d2ff952e5",
+    "posterChecksum": "bd297d551e118804d0800125c55679cb017c2d5a37ed04a1a9209eb86bfbf52e",
+    "assetVersion": "3dad473ed741"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-pushdown.blend"
   },
-  "renderedAt": "2026-12-30T16:53:33.436Z"
+  "renderedAt": "2026-12-31T03:25:34.030Z"
 }

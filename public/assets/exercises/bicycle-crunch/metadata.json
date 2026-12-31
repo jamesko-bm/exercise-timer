@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 635351,
-    "checksum": "5c81ac5a46b901dee6f107dd9e4a866ff4a21d98718def498c7edc800dc0eb7e",
-    "posterChecksum": "862ee4b5446288007bb0bb45e8319a9d517e23cbe6dcae2f48a9fd325470880b",
-    "assetVersion": "5c81ac5a46b9"
+    "bytes": 568995,
+    "checksum": "5dd7774913e86434172cf3a964132aabe0415600320ea781554a102f8ed7d3c6",
+    "posterChecksum": "ddf48030781ddbac5846c4d76efd5cc94a6b88c965d4fad9cf3a2121bd53685b",
+    "assetVersion": "5dd7774913e8"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bicycle-crunch.blend"
   },
-  "renderedAt": "2026-12-30T20:34:47.504Z"
+  "renderedAt": "2026-12-31T06:31:01.200Z"
 }

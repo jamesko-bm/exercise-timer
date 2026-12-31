@@ -21,10 +21,10 @@
     "height": 1080,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 359629,
-    "checksum": "aa4ee205d1125fd24015b190f76042f170c7f709ad180490f313cedee7d18953",
-    "posterChecksum": "fec47cec937eda4143d6a2a9183352fdc356e211dd4c8255d50a3b532e838310",
-    "assetVersion": "aa4ee205d112"
+    "bytes": 280788,
+    "checksum": "991a4f95b45012e45157f750a687fb8edd2e8c2ee06d71ee0cae952fe71d5666",
+    "posterChecksum": "7c006fe4ea13e017ced8ea731d226024798fe6c06a856ec2609516998d948966",
+    "assetVersion": "991a4f95b450"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-extension.blend"
   },
-  "renderedAt": "2026-12-30T21:15:10.933Z"
+  "renderedAt": "2026-12-31T02:07:41.955Z"
 }

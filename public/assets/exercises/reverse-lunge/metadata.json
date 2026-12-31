@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 205434,
-    "checksum": "f21574194db80c4b2f00880ef732506e4f10bfa08013df51a3d8efb366b0f932",
-    "posterChecksum": "fc95f4b4435a18650c5e23e6c6b0f95a356c8808bb788c8465737fe62023c047",
-    "assetVersion": "f21574194db8"
+    "bytes": 158005,
+    "checksum": "d88f38961ba2296b27668c699cdc29404d33cf625d486cd3e82eec0a8a78356c",
+    "posterChecksum": "e335804a64515c309ea4956ef1c00dda12eb9aaf1c49b23644289b8dede15916",
+    "assetVersion": "d88f38961ba2"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-lunge.blend"
   },
-  "renderedAt": "2026-12-30T16:08:30.401Z"
+  "renderedAt": "2026-12-31T02:53:42.065Z"
 }

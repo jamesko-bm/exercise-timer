@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 183410,
-    "checksum": "494c3a28db21602aca8af179bd96533b50ee47393a7734a539f15bdf20d5b2bf",
-    "posterChecksum": "57fbc7761caa8ffbc477af8b596d62a2b6d0e23959cc9896d1eeb85ef59e1171",
-    "assetVersion": "494c3a28db21"
+    "bytes": 138404,
+    "checksum": "916bc48dc429f702b8719a80941793711574a5f759380cc4df07effcdfef8479",
+    "posterChecksum": "82140c08c493ab31d7fca32a9af5edae549c84d7158691a9d1112c8560a7e632",
+    "assetVersion": "916bc48dc429"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/split-squat.blend"
   },
-  "renderedAt": "2026-12-30T15:58:57.835Z"
+  "renderedAt": "2026-12-31T02:45:50.384Z"
 }

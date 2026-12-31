@@ -24,10 +24,10 @@
     "height": 1080,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 419183,
-    "checksum": "4bd251803d478d3b870255b9c0127892664f0735f4e39d2d24ca8718b1867d14",
-    "posterChecksum": "1271ce536a665370e53d7549240c1ababee4dd92e9cb877a4026be7c93613310",
-    "assetVersion": "4bd251803d47"
+    "bytes": 344835,
+    "checksum": "9fc9a486781e0a66b852cd470c18928e56f452519c140e71cc98c9c28d2c4855",
+    "posterChecksum": "1ec8fd5b94e0c55f48f3e1fcf33981f6c184e9dd49a090da7240fa28f4d03883",
+    "assetVersion": "9fc9a486781e"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chest-press.blend"
   },
-  "renderedAt": "2026-12-30T21:21:36.131Z"
+  "renderedAt": "2026-12-31T02:08:10.982Z"
 }

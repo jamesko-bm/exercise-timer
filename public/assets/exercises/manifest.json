@@ -24,10 +24,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 359629,
-        "checksum": "aa4ee205d1125fd24015b190f76042f170c7f709ad180490f313cedee7d18953",
-        "posterChecksum": "fec47cec937eda4143d6a2a9183352fdc356e211dd4c8255d50a3b532e838310",
-        "assetVersion": "aa4ee205d112"
+        "bytes": 280788,
+        "checksum": "991a4f95b45012e45157f750a687fb8edd2e8c2ee06d71ee0cae952fe71d5666",
+        "posterChecksum": "7c006fe4ea13e017ced8ea731d226024798fe6c06a856ec2609516998d948966",
+        "assetVersion": "991a4f95b450"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -52,7 +52,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-extension.blend"
       },
-      "renderedAt": "2026-12-30T21:15:10.933Z"
+      "renderedAt": "2026-12-31T02:07:41.955Z"
     },
     {
       "id": "chest-press",
@@ -80,10 +80,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 419183,
-        "checksum": "4bd251803d478d3b870255b9c0127892664f0735f4e39d2d24ca8718b1867d14",
-        "posterChecksum": "1271ce536a665370e53d7549240c1ababee4dd92e9cb877a4026be7c93613310",
-        "assetVersion": "4bd251803d47"
+        "bytes": 344835,
+        "checksum": "9fc9a486781e0a66b852cd470c18928e56f452519c140e71cc98c9c28d2c4855",
+        "posterChecksum": "1ec8fd5b94e0c55f48f3e1fcf33981f6c184e9dd49a090da7240fa28f4d03883",
+        "assetVersion": "9fc9a486781e"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -108,7 +108,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chest-press.blend"
       },
-      "renderedAt": "2026-12-30T21:21:36.131Z"
+      "renderedAt": "2026-12-31T02:08:10.982Z"
     },
     {
       "id": "lat-pulldown",
@@ -136,10 +136,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 356374,
-        "checksum": "9d2a4497776502c1209fac406862d67c295144a9c0fb4950e54697302376b63e",
-        "posterChecksum": "1e8b47243f0d067a88c9b18a70379b3b86507e0619dbef1d7b7b311b75755585",
-        "assetVersion": "9d2a44977765"
+        "bytes": 263356,
+        "checksum": "e427a58a65c5aabc92f11224960cbe20f716423bf1f765c5f13c8fcb8edb29d8",
+        "posterChecksum": "5071a5565b7438c89c4b0cd0ef882122615e6dd2c6a8f64c57bab753741be470",
+        "assetVersion": "e427a58a65c5"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -164,7 +164,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lat-pulldown.blend"
       },
-      "renderedAt": "2026-12-30T21:27:42.382Z"
+      "renderedAt": "2026-12-31T02:18:07.429Z"
     },
     {
       "id": "squat",
@@ -192,10 +192,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 554382,
-        "checksum": "86afbd5a3c7bce1abc80cbb282bbdcc38ca9488a3198c950af094f6e2884daab",
-        "posterChecksum": "8c0d8eae825ef05348743e4fd9aeb21f7c07e3e6559ab1f2a6e8ad4cbc412229",
-        "assetVersion": "86afbd5a3c7b"
+        "bytes": 442015,
+        "checksum": "9dc92db948361452b774b1b275445b95b80c18e5b04be0b77561dc7196d3480d",
+        "posterChecksum": "8ba54cc02558d058477d28fae1e86f18430ebfe6a379c4656790e53b651187fd",
+        "assetVersion": "9dc92db94836"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -220,7 +220,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/squat.blend"
       },
-      "renderedAt": "2026-12-30T21:33:21.881Z"
+      "renderedAt": "2026-12-31T02:18:38.467Z"
     },
     {
       "id": "bench-press",
@@ -248,10 +248,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 323487,
-        "checksum": "7ccbf1b376e0e8d98d2a443eacbdaaacd19af43308082679a8d59c9ab5e7ad40",
-        "posterChecksum": "bf869225474654fc994d5647914136f7e0edcbd85555973c3ba7137128f577f1",
-        "assetVersion": "7ccbf1b376e0"
+        "bytes": 253568,
+        "checksum": "eff7cba03f77d30b9208ab00756ab843ad9948063af637aea37d2d4884ab542a",
+        "posterChecksum": "ad58d87f217ec27bee32093723413afe03fd26be9ad00dca30efae7e6f8b5ea6",
+        "assetVersion": "eff7cba03f77"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -276,7 +276,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bench-press.blend"
       },
-      "renderedAt": "2026-12-30T21:39:24.187Z"
+      "renderedAt": "2026-12-31T02:28:00.802Z"
     },
     {
       "id": "pull-up",
@@ -304,10 +304,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 313021,
-        "checksum": "8f3a6a1ee4edf4705f82013b97fe050d96b9f12143dab6df276464bd3a716c65",
-        "posterChecksum": "3179722cc547b6fee99eb75a90df5d80baa34bcf4b61bb49cfb5091bc27e2788",
-        "assetVersion": "8f3a6a1ee4ed"
+        "bytes": 221191,
+        "checksum": "dbf9fefc0ae98a0d43febf2e90e07b633035d3dc258dafd146c8c0fc8c7a9690",
+        "posterChecksum": "3c92d2692457cdf80d13f558cb27b751166b6c3df92a979263efaace95a45535",
+        "assetVersion": "dbf9fefc0ae9"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -332,7 +332,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pull-up.blend"
       },
-      "renderedAt": "2026-12-30T21:44:42.932Z"
+      "renderedAt": "2026-12-31T02:27:58.195Z"
     },
     {
       "id": "running",
@@ -361,10 +361,10 @@
         "height": 1080,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 810064,
-        "checksum": "2c1fa306c18a50ed9e9ea1689d5b726edcb7ee7c81e2dd65026380411fb09471",
-        "posterChecksum": "42dec27a159d8e2700de67965003dc38a4856f69b77eb84bc606c81ee8a2ca4c",
-        "assetVersion": "2c1fa306c18a"
+        "bytes": 701213,
+        "checksum": "ad803a4c235a879ed495f3252cc8e748cb0fa5b71ba3d6d1e6baad6e8d738b9b",
+        "posterChecksum": "c5d05ff1f857a76d55c03ed96c4c4f1de88c1b166f85c2c3a1738308bc5a4c8f",
+        "assetVersion": "ad803a4c235a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -389,7 +389,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/running.blend"
       },
-      "renderedAt": "2026-12-30T21:50:37.559Z"
+      "renderedAt": "2026-12-31T02:37:26.251Z"
     },
     {
       "id": "chin-up",
@@ -415,10 +415,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 146090,
-        "checksum": "22c8b9f09bd35a6890d8fba0f692f0c1ee46cb1ca8db25e04ca94d3be4e19575",
-        "posterChecksum": "3c4579f66abae9e3d2717d959fdebd309dc741ff1af0b9390b6d3185263724bd",
-        "assetVersion": "22c8b9f09bd3"
+        "bytes": 106327,
+        "checksum": "62350a470bc4e62c163eae5fa3f098f0f481e69e4a9e22b3c73007e45ece7c57",
+        "posterChecksum": "c069cc0f4cb0cb50d124246d5e190a4e4f3e2b55e8262a7ade672038d1ea0ad6",
+        "assetVersion": "62350a470bc4"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -443,7 +443,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chin-up.blend"
       },
-      "renderedAt": "2026-12-30T15:53:52.746Z"
+      "renderedAt": "2026-12-31T02:36:53.533Z"
     },
     {
       "id": "split-squat",
@@ -471,10 +471,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 183410,
-        "checksum": "494c3a28db21602aca8af179bd96533b50ee47393a7734a539f15bdf20d5b2bf",
-        "posterChecksum": "57fbc7761caa8ffbc477af8b596d62a2b6d0e23959cc9896d1eeb85ef59e1171",
-        "assetVersion": "494c3a28db21"
+        "bytes": 138404,
+        "checksum": "916bc48dc429f702b8719a80941793711574a5f759380cc4df07effcdfef8479",
+        "posterChecksum": "82140c08c493ab31d7fca32a9af5edae549c84d7158691a9d1112c8560a7e632",
+        "assetVersion": "916bc48dc429"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -499,7 +499,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/split-squat.blend"
       },
-      "renderedAt": "2026-12-30T15:58:57.835Z"
+      "renderedAt": "2026-12-31T02:45:50.384Z"
     },
     {
       "id": "front-lunge",
@@ -527,10 +527,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 207077,
-        "checksum": "1dd16ead88cbfc875ec1580cac6a1a76b073a77f20e13d2dbb9794d7fb32803a",
-        "posterChecksum": "6868458302faf1ce77e01f6a9fac857a1c97668e9bfe0a7dc9d5f6b60ef725a7",
-        "assetVersion": "1dd16ead88cb"
+        "bytes": 163280,
+        "checksum": "4efc792ea8709d07a36acda5a5ec871bd7d6e17025ee720513c92019366632e1",
+        "posterChecksum": "1397b440e4a9070d7f88ad787ff77abc25e591abb30a71f0a3482306c039cee4",
+        "assetVersion": "4efc792ea870"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -555,7 +555,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/front-lunge.blend"
       },
-      "renderedAt": "2026-12-30T16:03:44.531Z"
+      "renderedAt": "2026-12-31T02:44:33.791Z"
     },
     {
       "id": "reverse-lunge",
@@ -583,10 +583,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 205434,
-        "checksum": "f21574194db80c4b2f00880ef732506e4f10bfa08013df51a3d8efb366b0f932",
-        "posterChecksum": "fc95f4b4435a18650c5e23e6c6b0f95a356c8808bb788c8465737fe62023c047",
-        "assetVersion": "f21574194db8"
+        "bytes": 158005,
+        "checksum": "d88f38961ba2296b27668c699cdc29404d33cf625d486cd3e82eec0a8a78356c",
+        "posterChecksum": "e335804a64515c309ea4956ef1c00dda12eb9aaf1c49b23644289b8dede15916",
+        "assetVersion": "d88f38961ba2"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -611,7 +611,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-lunge.blend"
       },
-      "renderedAt": "2026-12-30T16:08:30.401Z"
+      "renderedAt": "2026-12-31T02:53:42.065Z"
     },
     {
       "id": "deadlift",
@@ -639,10 +639,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 224218,
-        "checksum": "df7b906e40a2dfaea44a7c1f7a00096bf3da56caf069334024ee13a009e75ae8",
-        "posterChecksum": "04137cbedb817b25df81b9a1fd515f976dc057332140dfa1d6984e465c4f4f70",
-        "assetVersion": "df7b906e40a2"
+        "bytes": 183512,
+        "checksum": "18b4e2736f267298e685aee8909e8d685da0e18e888d32a12877ae794338b8b6",
+        "posterChecksum": "d215a91f086893ea0d31d341e5c094ae400e9500c917e34a7d06f09cba4e7267",
+        "assetVersion": "18b4e2736f26"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -667,7 +667,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/deadlift.blend"
       },
-      "renderedAt": "2026-12-30T16:13:37.354Z"
+      "renderedAt": "2026-12-31T02:53:01.278Z"
     },
     {
       "id": "barbell-curl",
@@ -692,10 +692,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 170312,
-        "checksum": "03da861354e5e49fee955275a43dbd6c52f282080efbdc4b7c406c242c63a40b",
-        "posterChecksum": "f913d0fbd3b56d2d5a8ac9f7f17eb3fe40c280db351a3233ec50d902c03ee600",
-        "assetVersion": "03da861354e5"
+        "bytes": 134368,
+        "checksum": "7a090d0fe5dd7d49188eee8241d56883132275ef27cc410c40ada24afe6fcc1b",
+        "posterChecksum": "92235e53c874b0d56458206394716f36fb04aa64e7752f85393fed85bfdd7103",
+        "assetVersion": "7a090d0fe5dd"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -720,7 +720,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:18:41.766Z"
+      "renderedAt": "2026-12-31T03:01:55.723Z"
     },
     {
       "id": "dumbbell-curl",
@@ -745,10 +745,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 151614,
-        "checksum": "e68052a48cf1c4b65179c4b11401fe0a9c2361bcfcbc4c7793fda28d4a986edb",
-        "posterChecksum": "697a1a4f4a1038b40b1b2aa9a8202f4dbc41b0088a42f64cbc124fc7f87a6f7f",
-        "assetVersion": "e68052a48cf1"
+        "bytes": 114327,
+        "checksum": "c4619773337a99212649b28af14954507fc5114fc4e1a11925ced24b79e88210",
+        "posterChecksum": "36c80a9f11e0b7258252ae79f8effc56a2c4066f8b633ef4ff1c76f3f556693d",
+        "assetVersion": "c4619773337a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -773,7 +773,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:23:32.213Z"
+      "renderedAt": "2026-12-31T03:00:50.043Z"
     },
     {
       "id": "hammer-curl",
@@ -798,10 +798,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 167263,
-        "checksum": "fd2ee7db09cf85a26245d1fa5e9f9140a42508ca481ceb16472666ecf75cce76",
-        "posterChecksum": "73215c0cc8b79d52d38e854c69700577b88b6af1bc59b94d7cb00903cd20d29d",
-        "assetVersion": "fd2ee7db09cf"
+        "bytes": 129577,
+        "checksum": "5f271d75b85304cb85b6dab8d97de7fad3372ad714485df50243038b9a9e6e09",
+        "posterChecksum": "f8a3cdb5afc4e0b4ca550b454776e4626fc2b08559e0b1f47b8c7affd072b083",
+        "assetVersion": "5f271d75b853"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -826,7 +826,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hammer-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:28:25.400Z"
+      "renderedAt": "2026-12-31T03:09:52.818Z"
     },
     {
       "id": "incline-dumbbell-curl",
@@ -851,10 +851,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 151410,
-        "checksum": "b5d57f7d16f57b8c7dec1dd48b6787b87277ba68b53f8f4fe492348869901641",
-        "posterChecksum": "73b061836932e3ab3e2e5a81ec5260be935e5924a35bbe4e306879ea9967bfb8",
-        "assetVersion": "b5d57f7d16f5"
+        "bytes": 120815,
+        "checksum": "9e40bba81da41a9095e18d24492f58f0cd1940ccc6c5cd4593f86cc35d5cdbce",
+        "posterChecksum": "45fdc604abd81bfe937047ee91e486e2c0fbce27753429f8f5eb7a2f5ccb3670",
+        "assetVersion": "9e40bba81da4"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -879,7 +879,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-dumbbell-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:33:40.092Z"
+      "renderedAt": "2026-12-31T03:09:20.383Z"
     },
     {
       "id": "preacher-curl",
@@ -904,10 +904,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 173602,
-        "checksum": "8383e49dcf4eb8b446b29ac9ac208864f7604e991e536823221ce52f9315603e",
-        "posterChecksum": "68a2285fc0160cf049366ef0adcacb39ed001e2a2f8bdfbd4065f5054ad28372",
-        "assetVersion": "8383e49dcf4e"
+        "bytes": 138668,
+        "checksum": "e7f7d10a16415b6f0fd15ec487004bed396e5136e9c8d1fd007667e17ee01b57",
+        "posterChecksum": "19973d7e804051091a63115ce75ad008c8c692d35c32c9d85bf89d3244c41a25",
+        "assetVersion": "e7f7d10a1641"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -932,7 +932,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/preacher-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:38:53.317Z"
+      "renderedAt": "2026-12-31T03:18:28.369Z"
     },
     {
       "id": "concentration-curl",
@@ -957,10 +957,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 138653,
-        "checksum": "6dcf8ad3520aabbc7a993e4c58aa14c4af0a0ce717162c4e7ea73d100afdb1c0",
-        "posterChecksum": "940d2d649e2846439f93b3bb3a7acd49071dc677c022245d6c3662a18879709f",
-        "assetVersion": "6dcf8ad3520a"
+        "bytes": 106639,
+        "checksum": "79c121408f99207755a4cd44e45e1c02fdec5639790a0586815528a1e27a0366",
+        "posterChecksum": "65680a96186eadf3a1176e0f722b077a609291c8715b569c8b332ac703ade53a",
+        "assetVersion": "79c121408f99"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -985,7 +985,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/concentration-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:44:16.568Z"
+      "renderedAt": "2026-12-31T03:18:07.535Z"
     },
     {
       "id": "cable-curl",
@@ -1010,10 +1010,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 162928,
-        "checksum": "20cd50a891735817b95de2f134e6e475e802c325e6389f5c9aa85433b587bc23",
-        "posterChecksum": "06d4d7bd7f598da4030457b9cce9c6457c6f178123fa5881deb6cedc8cffe070",
-        "assetVersion": "20cd50a89173"
+        "bytes": 123851,
+        "checksum": "0be3ea6ef41acd7b42166c4d73508b601f2bd941735c4fc62621294ef80e1128",
+        "posterChecksum": "845a7f4a0589c3da9f6c1a25d60a71b1720fa1a0e5201e7a526bcb238ff4994f",
+        "assetVersion": "0be3ea6ef41a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1038,7 +1038,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-curl.blend"
       },
-      "renderedAt": "2026-12-30T16:49:12.964Z"
+      "renderedAt": "2026-12-31T03:26:08.670Z"
     },
     {
       "id": "cable-pushdown",
@@ -1063,10 +1063,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 143135,
-        "checksum": "c1ce358f5c8f4166fb158c432d07aa38fb07c4e968286029f197eeee90b423eb",
-        "posterChecksum": "320c37ce7dec2d1f528a2fc1285edd09c634fe23266c50203b551a340f35038c",
-        "assetVersion": "c1ce358f5c8f"
+        "bytes": 99965,
+        "checksum": "3dad473ed741f9fc6ec3ef0d161e39d9474b7c95f64380755357513d2ff952e5",
+        "posterChecksum": "bd297d551e118804d0800125c55679cb017c2d5a37ed04a1a9209eb86bfbf52e",
+        "assetVersion": "3dad473ed741"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1091,7 +1091,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-pushdown.blend"
       },
-      "renderedAt": "2026-12-30T16:53:33.436Z"
+      "renderedAt": "2026-12-31T03:25:34.030Z"
     },
     {
       "id": "lying-triceps-extension",
@@ -1116,10 +1116,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 151461,
-        "checksum": "dedcbf45ee25751743feb573ef968e29bb136169062bca24e1a2e02696f37ce5",
-        "posterChecksum": "6c2d0a5df997534cf7445a79417e3f6c32b6758d900d1bd88026b2795ea65eef",
-        "assetVersion": "dedcbf45ee25"
+        "bytes": 115445,
+        "checksum": "7ba823cb425af092684114e3bec69dcff58355ab2d0171d1288c631e6197468b",
+        "posterChecksum": "39375a9cf3c28c7ffb3072aaa98b450308329345a7a3b059c53df09f22f4d2fd",
+        "assetVersion": "7ba823cb425a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1144,7 +1144,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lying-triceps-extension.blend"
       },
-      "renderedAt": "2026-12-30T16:58:45.150Z"
+      "renderedAt": "2026-12-31T03:34:32.152Z"
     },
     {
       "id": "overhead-triceps-extension",
@@ -1169,10 +1169,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 146306,
-        "checksum": "c3fc84fbb9bb77065933871716f33b3e04b7684bc889b2375015f3a9bc39788c",
-        "posterChecksum": "44dd89fd5ac4733e50f5d76d678b58a904d063b1a67c57bdc8544b4ae922043b",
-        "assetVersion": "c3fc84fbb9bb"
+        "bytes": 103224,
+        "checksum": "4cd47a1602bcde884933c1845105cd443aac299bf752303d73355aaeafa45788",
+        "posterChecksum": "bcc8855ea2f4531ff78a583fc506a8d122c6ab21c49163eb1d356121e7ae3447",
+        "assetVersion": "4cd47a1602bc"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1197,7 +1197,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/overhead-triceps-extension.blend"
       },
-      "renderedAt": "2026-12-30T17:03:11.272Z"
+      "renderedAt": "2026-12-31T03:33:08.864Z"
     },
     {
       "id": "dumbbell-kickback",
@@ -1222,10 +1222,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 168153,
-        "checksum": "b5a3b8995e7811ebb2a48171bdd88fc37e412c180d631c82b4ce44aa09acc987",
-        "posterChecksum": "75f6392390bdfc4f66825b2dbe9151f74e0c7fac40393d6f161db65601c306bc",
-        "assetVersion": "b5a3b8995e78"
+        "bytes": 135830,
+        "checksum": "6afb8d0a8d29e2d6357aa7c4d401f198cc4f8f8cd76f225e0c2b0d9e1f04ffee",
+        "posterChecksum": "4a6722b770a831bdf023659bec0ab168a24c3197e9c7be6ad8e96bca84bb7bd4",
+        "assetVersion": "6afb8d0a8d29"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1250,7 +1250,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-kickback.blend"
       },
-      "renderedAt": "2026-12-30T17:08:20.777Z"
+      "renderedAt": "2026-12-31T03:42:59.468Z"
     },
     {
       "id": "bench-dips",
@@ -1277,10 +1277,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 236763,
-        "checksum": "0bb5bb63d747eb6c6f15a298b82ceced3272f6365a5dbf1c94bde9eca90c9a46",
-        "posterChecksum": "26bd90f6ba9a12a301d68c9ec3290997cf4a6da784fbae990375befc37582cd3",
-        "assetVersion": "0bb5bb63d747"
+        "bytes": 189686,
+        "checksum": "9cc191e4e9c118d415cee21bc892621819300a01400f1aa6fb00035707f22a20",
+        "posterChecksum": "ceb4853bc4a6de92147aa345b4e4ef4fb76635431120e703603fd6538ebd6606",
+        "assetVersion": "9cc191e4e9c1"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1305,7 +1305,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bench-dips.blend"
       },
-      "renderedAt": "2026-12-30T17:13:41.709Z"
+      "renderedAt": "2026-12-31T03:42:15.355Z"
     },
     {
       "id": "parallel-bar-dips",
@@ -1333,10 +1333,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 160568,
-        "checksum": "b6132b57960a9b45f34cf3ffc703165a7bbf4e969eaf9f7c16c23b6485b28cf9",
-        "posterChecksum": "38ba9359163209ab7b325145cbc60f887833940e8d28cf9e904c188833e6fdbe",
-        "assetVersion": "b6132b57960a"
+        "bytes": 117549,
+        "checksum": "d2e8ed35b76f2f4e85aab6de55b522c3e761106ee6a0f9b3065bbd8337fb3684",
+        "posterChecksum": "8a5494c12bc458a6066561eafe9253789d9e922c374a547d0e064747398c24ee",
+        "assetVersion": "d2e8ed35b76f"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1361,7 +1361,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/parallel-bar-dips.blend"
       },
-      "renderedAt": "2026-12-30T17:18:39.976Z"
+      "renderedAt": "2026-12-31T03:51:09.277Z"
     },
     {
       "id": "close-grip-bench-press",
@@ -1388,10 +1388,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 167274,
-        "checksum": "380072207e44410c3b484d4b5af6a79b4bbd82ec1b293613d6b50197485e5299",
-        "posterChecksum": "227946b17ed30d0a6c3c7fd015feda67bc2c6d180f051f37e0d88995a673abb8",
-        "assetVersion": "380072207e44"
+        "bytes": 135661,
+        "checksum": "d39a37d8092d1dd2fbb20d7d52e0868cb8c6436402c52c6c67953f07dbe114b6",
+        "posterChecksum": "82b754e5db994bd571d7855e7ba2d9cb41c935a2b486e9570427e2600372e6e1",
+        "assetVersion": "d39a37d8092d"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1416,7 +1416,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/close-grip-bench-press.blend"
       },
-      "renderedAt": "2026-12-30T17:23:45.021Z"
+      "renderedAt": "2026-12-31T03:50:20.793Z"
     },
     {
       "id": "pec-deck-fly",
@@ -1441,10 +1441,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 155596,
-        "checksum": "c027eb2c2bc461f75163c78f16f7b0b87b0abd527d48cda94a1c7ee49bd469f6",
-        "posterChecksum": "7fb47fa06964e974956a6cf61928d15133eecdad85b67058d8a66a8c562b7a3e",
-        "assetVersion": "c027eb2c2bc4"
+        "bytes": 122578,
+        "checksum": "de4a9cc9a5b8b6743c50139c80f94ee68aaccd86159db057b19b7ee991087faf",
+        "posterChecksum": "4361b6b83e7914ee992eeb5cbbc980fa477a3f950fc6f105153d13a9a2e50a47",
+        "assetVersion": "de4a9cc9a5b8"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1469,7 +1469,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pec-deck-fly.blend"
       },
-      "renderedAt": "2026-12-30T17:28:32.865Z"
+      "renderedAt": "2026-12-31T03:59:18.704Z"
     },
     {
       "id": "cable-fly",
@@ -1494,10 +1494,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 170406,
-        "checksum": "72632135d08d823a6f18dc504e05288fbb806f95500a05e67ff9b4e0db41f4d8",
-        "posterChecksum": "f7271a6a3eb769664279980cf8fc82d486079c9458a67d19654b3268b5de0474",
-        "assetVersion": "72632135d08d"
+        "bytes": 139087,
+        "checksum": "0bc0d5380c756e9aff7d1eaec3a1ab1f9eb7f46b45a6666337ad0c711b7b1f74",
+        "posterChecksum": "1265f5d873bcb57e8465dc9b04ef61fdeae00f37d223b19a02b7e845d5d8e21f",
+        "assetVersion": "0bc0d5380c75"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1522,7 +1522,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-fly.blend"
       },
-      "renderedAt": "2026-12-30T17:34:06.366Z"
+      "renderedAt": "2026-12-31T03:59:17.179Z"
     },
     {
       "id": "push-up",
@@ -1550,10 +1550,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 453513,
-        "checksum": "7af3e9e07cab0574e21c59a9c085d548ad43951a7b03fd8932840cf3c71c2523",
-        "posterChecksum": "bceaae67ae7e623124a2564b18783b95fc336bf2677161caede9940b52bfe864",
-        "assetVersion": "7af3e9e07cab"
+        "bytes": 404339,
+        "checksum": "68410708eb1f621423a02b099b72f6117786f36b8a36236027cb36634306aeb5",
+        "posterChecksum": "56691e96aa3c5e257c29c42aba2387c37419b6e201db2433719557de95fdebd9",
+        "assetVersion": "68410708eb1f"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1578,7 +1578,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/push-up.blend"
       },
-      "renderedAt": "2026-12-30T17:39:06.626Z"
+      "renderedAt": "2026-12-31T04:07:45.304Z"
     },
     {
       "id": "incline-push-up",
@@ -1606,10 +1606,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 279291,
-        "checksum": "2bc54cdb80903f001f97d5f493e1ab0abcd4c1826ba613b40bd86aed692b77ee",
-        "posterChecksum": "78f9585aebbf3926601e5625fcd395858e61ae2c353276d7ce8c2c2d3366714a",
-        "assetVersion": "2bc54cdb8090"
+        "bytes": 231971,
+        "checksum": "bfb1858fbc4a6d7d5dbabe3bc2344b560df55a3d1ea290e862bf26aaf3bb7b91",
+        "posterChecksum": "030852285045dccda3dfde7efce1a429ebf7e7af4b240441ae5493f977a810f0",
+        "assetVersion": "bfb1858fbc4a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1634,7 +1634,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-push-up.blend"
       },
-      "renderedAt": "2026-12-30T17:44:34.893Z"
+      "renderedAt": "2026-12-31T04:08:21.096Z"
     },
     {
       "id": "pike-push-up",
@@ -1661,10 +1661,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 338981,
-        "checksum": "3213f55d0797bc172188a59b5302ece686142aa4587181c262721bb54d658eaf",
-        "posterChecksum": "f4d704949cecfedb92a36d774662d6fdc59acdd50555589304a7ed6e98c4fe9e",
-        "assetVersion": "3213f55d0797"
+        "bytes": 291853,
+        "checksum": "d79d716bc51b87d23bbcf9af78efde78f24ff84e3c1615980415eb9c36480e35",
+        "posterChecksum": "c7ecdf2c8cbe2012d1c98b31e4e5db7e4487eacfa6f1d4ef3a10a7aa777d41ea",
+        "assetVersion": "d79d716bc51b"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1689,7 +1689,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/pike-push-up.blend"
       },
-      "renderedAt": "2026-12-30T17:49:56.239Z"
+      "renderedAt": "2026-12-31T04:16:22.846Z"
     },
     {
       "id": "lateral-raise",
@@ -1714,10 +1714,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 137681,
-        "checksum": "0bdbbd07abecf6f71f549f8c2e590fcb8e957448fea5731ea1417e8110e43f92",
-        "posterChecksum": "4cac11718462194a0a70d31191fa2e96f66fa8751818a8d0a7e34a9a7c9abcb0",
-        "assetVersion": "0bdbbd07abec"
+        "bytes": 101736,
+        "checksum": "342b09bf6a821eb7980f6c785f912b5f87ca6feac5be988e22f7d4aa4b9b87a5",
+        "posterChecksum": "9663dfe9f4b68eebb9341d771951383eda30c3b7a412daa08684b643ef3b0b91",
+        "assetVersion": "342b09bf6a82"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1742,7 +1742,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lateral-raise.blend"
       },
-      "renderedAt": "2026-12-30T17:55:03.136Z"
+      "renderedAt": "2026-12-31T04:16:58.119Z"
     },
     {
       "id": "barbell-shoulder-press",
@@ -1769,10 +1769,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 153513,
-        "checksum": "0307408b388c7a58daf307d65922da3cd6c6e9c5577df00e654524865adc5d2c",
-        "posterChecksum": "accced4a652bed48f6a99167281acbcbe482717c632bb464085c94ba0c6f1d0a",
-        "assetVersion": "0307408b388c"
+        "bytes": 119176,
+        "checksum": "95c3f0ec32b8237b8476a7aab6373ed5983ac22998819a2d67c777939990ee82",
+        "posterChecksum": "a0ef1e548f3e56fc54fb80db90ee0b199e5152b4858ccd28de7273a1f9457312",
+        "assetVersion": "95c3f0ec32b8"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1797,7 +1797,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/barbell-shoulder-press.blend"
       },
-      "renderedAt": "2026-12-30T18:00:05.187Z"
+      "renderedAt": "2026-12-31T04:24:30.129Z"
     },
     {
       "id": "dumbbell-shoulder-press",
@@ -1824,10 +1824,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 143144,
-        "checksum": "811fb08efe6729ae35583436ebda8c4f59f4fff5e0a28ff72c2a27d0c1d93b39",
-        "posterChecksum": "a9957992814fbe937b17203cfcd1679d3b36873934bff45362d0e533224b5154",
-        "assetVersion": "811fb08efe67"
+        "bytes": 105301,
+        "checksum": "962879c872f32bd5f14991582b7f3c7b3781df5cc0d28c0c17195ebca6ab9648",
+        "posterChecksum": "5a875be048854bd3b7a92b7fd5f21a1e5eacc39ea669519af7fd36478869b8e3",
+        "assetVersion": "962879c872f3"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1852,7 +1852,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-shoulder-press.blend"
       },
-      "renderedAt": "2026-12-30T18:05:02.784Z"
+      "renderedAt": "2026-12-31T04:24:53.748Z"
     },
     {
       "id": "machine-shoulder-press",
@@ -1879,10 +1879,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 154016,
-        "checksum": "5abe1e7db53a194236717276c416d4b44da963571930b8491b6f465c733c39b2",
-        "posterChecksum": "3aebcda6101853798a96d650e4a356ef533e53b9628c87397796f4d1c78b7611",
-        "assetVersion": "5abe1e7db53a"
+        "bytes": 119606,
+        "checksum": "bdea090d88fcfefe941c195b16ff22cc440eb1080480d95912c876d65ccc6dd0",
+        "posterChecksum": "28fe6472b8fb63763e3d24c831448fc6d9af2f0ce1f3f3967a9b52ee497e02e4",
+        "assetVersion": "bdea090d88fc"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1907,7 +1907,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/machine-shoulder-press.blend"
       },
-      "renderedAt": "2026-12-30T18:10:09.289Z"
+      "renderedAt": "2026-12-31T04:32:49.948Z"
     },
     {
       "id": "incline-barbell-press",
@@ -1935,10 +1935,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 172374,
-        "checksum": "c666e1dee9cca838177708549a267024cd5d7398791def9bcabb7e0b3552e645",
-        "posterChecksum": "b601765030cecb7c0a725a5a4e11d3445274aafc1973dd8ba4990cd30841daa7",
-        "assetVersion": "c666e1dee9cc"
+        "bytes": 143421,
+        "checksum": "67d9c9848cd6142797f65e7c50823eb94ca93944656888e8ac256b488322d84b",
+        "posterChecksum": "cae21e17bb6c8a4831399295a02ad54c5f377b5330dbd5461cdb122ccc536169",
+        "assetVersion": "67d9c9848cd6"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -1963,7 +1963,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-barbell-press.blend"
       },
-      "renderedAt": "2026-12-30T18:15:15.852Z"
+      "renderedAt": "2026-12-31T04:33:24.410Z"
     },
     {
       "id": "incline-dumbbell-press",
@@ -1991,10 +1991,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 152063,
-        "checksum": "c2fc6bae9a237d73d6225be0e0b668b16845ba4b424de24a211e9b69f69e3e85",
-        "posterChecksum": "cada5caa4e10e0449c62218b89888c787669d56e29bd89bf5bce00a84f4f1dfd",
-        "assetVersion": "c2fc6bae9a23"
+        "bytes": 116328,
+        "checksum": "4a3e5611cc245e41a552d1ecadfe26bc9c3f2d040a6688a062a5804875f4eb7e",
+        "posterChecksum": "2c3bbc6d3f7bb920a95761241e775a8d0bddda00651f179e96279efe50d26064",
+        "assetVersion": "4a3e5611cc24"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2019,7 +2019,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-dumbbell-press.blend"
       },
-      "renderedAt": "2026-12-30T18:20:07.364Z"
+      "renderedAt": "2026-12-31T04:40:51.654Z"
     },
     {
       "id": "incline-machine-press",
@@ -2047,10 +2047,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 179667,
-        "checksum": "3f1c94be4538a763daa74da4097f448c909df91b4588e0ce99bd74b488534010",
-        "posterChecksum": "4230aad6c4eec8937b087f772ea59765524864e516e764a0820ed2f77189e398",
-        "assetVersion": "3f1c94be4538"
+        "bytes": 146967,
+        "checksum": "2d19e24192ac0ee40e7b739773ef24c679af60c6af6cbef76f64bda6d0c2782b",
+        "posterChecksum": "32089710ddb9364f070e7a8b420a366ad139353da0b81968de829d5d62e8f8e7",
+        "assetVersion": "2d19e24192ac"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2075,7 +2075,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-machine-press.blend"
       },
-      "renderedAt": "2026-12-30T18:25:15.814Z"
+      "renderedAt": "2026-12-31T04:41:32.890Z"
     },
     {
       "id": "reverse-pec-deck",
@@ -2100,10 +2100,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 228003,
-        "checksum": "1da3b1c8ab5ff4c26fbf2a74434a1ff01facad173ca7103721ebaa43482e7ec7",
-        "posterChecksum": "bc22201849ea1cd30529ff9f44428b15317ab700019011f2edef7412b8dd062a",
-        "assetVersion": "1da3b1c8ab5f"
+        "bytes": 187186,
+        "checksum": "03d1409910a850d2f06246370d237d7b392f8c6436d85fa794183fb59424ea85",
+        "posterChecksum": "d1e8cb11a0fbaa97bd59e139fc466c35c9c93d7cf40632605090ccb7dee3494d",
+        "assetVersion": "03d1409910a8"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2128,7 +2128,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-pec-deck.blend"
       },
-      "renderedAt": "2026-12-30T18:30:45.428Z"
+      "renderedAt": "2026-12-31T04:49:12.067Z"
     },
     {
       "id": "standing-calf-raise",
@@ -2153,10 +2153,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 146339,
-        "checksum": "b1699888d42460ce634123835fa5cd8e5c97ea57b328317351d86d57e211dcc0",
-        "posterChecksum": "7c15c7f08cd38b9c65b96b45b9e2bc72e164d0477f0a8cb228b554ed077ad8d0",
-        "assetVersion": "b1699888d424"
+        "bytes": 103043,
+        "checksum": "5e3fed9d4e103861091db46a43d42d5f1c108441d62b6f00c1cb179c4cebc4f8",
+        "posterChecksum": "8bca9446a30c6c7792421c38a3f2635f6c3d7b331496b42357c3e71f73030a5d",
+        "assetVersion": "5e3fed9d4e10"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2181,7 +2181,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/standing-calf-raise.blend"
       },
-      "renderedAt": "2026-12-30T18:35:13.976Z"
+      "renderedAt": "2026-12-31T04:49:00.247Z"
     },
     {
       "id": "seated-calf-raise",
@@ -2206,10 +2206,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 202089,
-        "checksum": "e42b3065424c8fbd6b6df1466f159a2631346aadc5e2016017ed9e4bc8f0c843",
-        "posterChecksum": "423ccac3dda64071cf10be06f92c41989bde7b9af76086fdf5b572c9b9cb79a9",
-        "assetVersion": "e42b3065424c"
+        "bytes": 160633,
+        "checksum": "6eb9e3b74e83956554650a44ad98bdb9fe78ca6c13303528b8259c861c14f3de",
+        "posterChecksum": "4611a97be1d287c7bad52f3622d9abff72c49c9f68559f03c30c7865e508b9d1",
+        "assetVersion": "6eb9e3b74e83"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2234,7 +2234,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/seated-calf-raise.blend"
       },
-      "renderedAt": "2026-12-30T18:40:38.126Z"
+      "renderedAt": "2026-12-31T04:57:53.373Z"
     },
     {
       "id": "seated-leg-curl",
@@ -2259,10 +2259,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 180129,
-        "checksum": "8f101b63b31b9f5c0ef744afa27e5c8f29883fc2d7bcae629d0984961ed14a11",
-        "posterChecksum": "17e53c81e5dad86bda43b4c8413b800f9e254bcbd17a1aa348f369428a3ba050",
-        "assetVersion": "8f101b63b31b"
+        "bytes": 144115,
+        "checksum": "5859e043f99b31d8ff2453a55290dddec23af9b1e5fd58598390b728f90c0b47",
+        "posterChecksum": "ae2a71a179b222ea61afd93647e8d736e6bcde56f6aa529cc884a1198937aaa1",
+        "assetVersion": "5859e043f99b"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2287,7 +2287,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/seated-leg-curl.blend"
       },
-      "renderedAt": "2026-12-30T18:45:58.468Z"
+      "renderedAt": "2026-12-31T04:57:35.793Z"
     },
     {
       "id": "leg-press",
@@ -2315,10 +2315,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 270861,
-        "checksum": "53c33bb5734b05b43b406c058807dd9596246636acc1859d421cc092279efe7b",
-        "posterChecksum": "513efb285156c3917a3c829e28889baa32b30ef4f4dee07c8109886c11b1c80b",
-        "assetVersion": "53c33bb5734b"
+        "bytes": 236314,
+        "checksum": "8c772330804b2152a89fe5ea3dcc6b87a3a19720f49214518b3df5483d415d7e",
+        "posterChecksum": "9f3cc21b5b4f83c060fd677c379f7f444b2970736476490d92d5214d4829e864",
+        "assetVersion": "8c772330804b"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2343,7 +2343,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-press.blend"
       },
-      "renderedAt": "2026-12-30T18:51:12.725Z"
+      "renderedAt": "2026-12-31T05:05:51.770Z"
     },
     {
       "id": "bulgarian-split-squat",
@@ -2371,10 +2371,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 187303,
-        "checksum": "a9082c41b6c08edab078443ab6cb3b2d601ca291979a49cbff47881b0afbe0ad",
-        "posterChecksum": "24bcad233b12e9e03af7feb3e8618aaf85e7c2761518e91c6da5fdd233956fad",
-        "assetVersion": "a9082c41b6c0"
+        "bytes": 145772,
+        "checksum": "5ab6a31df1c5e828f89d06ba0e59709433c8997e4dfd8eab0f36fbd16e38a7b9",
+        "posterChecksum": "034b21a03a9627a050d39dfa9464398ab45161da895d5689a6f76fa7c9e5c1b4",
+        "assetVersion": "5ab6a31df1c5"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2399,7 +2399,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bulgarian-split-squat.blend"
       },
-      "renderedAt": "2026-12-30T18:56:23.244Z"
+      "renderedAt": "2026-12-31T05:06:05.109Z"
     },
     {
       "id": "stiff-leg-deadlift",
@@ -2425,10 +2425,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 222726,
-        "checksum": "5e3f5dfcdac2411fa6215f659fdd823bc5c70bde41cd95c8207f9fb4ed847c99",
-        "posterChecksum": "342c650b1ddb31bb5c40dc8eef1606d5f0c33d80fe900f740b77ae29370268da",
-        "assetVersion": "5e3f5dfcdac2"
+        "bytes": 179566,
+        "checksum": "b331525cbda31b09d1112dfc32e7efb5ca751204a2c49981c16d1d0bd62ba778",
+        "posterChecksum": "053265909c9e758c35a8fe1eb1bb8ff3b41e19365f978251e1fa47e96ffcb040",
+        "assetVersion": "b331525cbda3"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2453,7 +2453,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/stiff-leg-deadlift.blend"
       },
-      "renderedAt": "2026-12-30T19:01:34.104Z"
+      "renderedAt": "2026-12-31T05:14:31.829Z"
     },
     {
       "id": "hip-thrust",
@@ -2480,10 +2480,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 400235,
-        "checksum": "22d6174ec17ccba222990df60f38e16d546cc6cd5f99fdd52368a99e5911db70",
-        "posterChecksum": "1e55d754a8ef072af7022651ae7751656899f18b5f753f62909e3b5fb6ed5370",
-        "assetVersion": "22d6174ec17c"
+        "bytes": 367487,
+        "checksum": "8d11d24347f964f03f2a20424ef21416da512de3ff0c5f2d45270ec8b5b4c864",
+        "posterChecksum": "cb609cc58d2f8e12219f306d668e76f49074d02ed7aca1560d45a0c2e0566919",
+        "assetVersion": "8d11d24347f9"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2508,7 +2508,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hip-thrust.blend"
       },
-      "renderedAt": "2026-12-30T19:06:51.157Z"
+      "renderedAt": "2026-12-31T05:14:33.922Z"
     },
     {
       "id": "glute-bridge",
@@ -2535,10 +2535,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 521877,
-        "checksum": "5bfd7101080a654171da081b1e7cc5dd9e43f9d2b7f9466c4ec5cab88226321a",
-        "posterChecksum": "3555f7aace43a9c54aaa572cec105afa7fd3deee26b6f7095085fc8c800a321f",
-        "assetVersion": "5bfd7101080a"
+        "bytes": 479619,
+        "checksum": "aeb96d2efcc71b4e68d1cb3e0ee7242430ad5edef8e4232fbf511174d27c2e3e",
+        "posterChecksum": "fd5a35ea0316895e8e92ac9a10e42408b4242a9818876439a8b7b7de80411326",
+        "assetVersion": "aeb96d2efcc7"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2563,7 +2563,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/glute-bridge.blend"
       },
-      "renderedAt": "2026-12-30T19:12:20.744Z"
+      "renderedAt": "2026-12-31T05:23:04.079Z"
     },
     {
       "id": "assisted-pull-up",
@@ -2590,10 +2590,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 158077,
-        "checksum": "d344754895c56a76bfc88a72b86553526b7937f4a4af5bcefa23ea842368e4db",
-        "posterChecksum": "886d42f097f3bac5e2321e1f7de21e5b066c5637fc19642cd04ae645b0a574f0",
-        "assetVersion": "d344754895c5"
+        "bytes": 116655,
+        "checksum": "4421b211cf65526ef57ca1f7da36438a1dc6f28318711fc8e4fe8aa1e490f498",
+        "posterChecksum": "97270beab66afb5c0b4af36fb4b4b4dce2b84a28504aa44d55ac38f3ce447cab",
+        "assetVersion": "4421b211cf65"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2618,7 +2618,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/assisted-pull-up.blend"
       },
-      "renderedAt": "2026-12-30T19:17:34.435Z"
+      "renderedAt": "2026-12-31T05:23:52.678Z"
     },
     {
       "id": "back-extension",
@@ -2644,10 +2644,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 294048,
-        "checksum": "5a49b2ef318edc12ea96384277f774f24a2b7f7f96c23a20061d8d9f536a33d2",
-        "posterChecksum": "53152751510d30a7a919f8832de5424c1a07c361bcaa03c52904ea956f56d41d",
-        "assetVersion": "5a49b2ef318e"
+        "bytes": 247666,
+        "checksum": "c77eb848fe5b271d2b4d24497697e4d4641a75dabbb48a7e77d5674012b79d75",
+        "posterChecksum": "03c55fc9db5a9b8b1cb15cf100b9aee2b35938b850f2b0c6ab2d1366745a15ca",
+        "assetVersion": "c77eb848fe5b"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2672,7 +2672,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/back-extension.blend"
       },
-      "renderedAt": "2026-12-30T19:22:52.218Z"
+      "renderedAt": "2026-12-31T05:31:26.228Z"
     },
     {
       "id": "walking-lunge",
@@ -2700,10 +2700,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 255137,
-        "checksum": "b42a22ffa725de1e8cd2821eeeadf277542eb434a648fd92165bde9bccc2b9d9",
-        "posterChecksum": "7148b241b96bf5598ca1309e1e210f2322737549b107b33c62025ea99b763988",
-        "assetVersion": "b42a22ffa725"
+        "bytes": 204091,
+        "checksum": "3e21646c5bfe8e2d307daf098a5690ef6b7e96016d8df0a4364e25e7d0158e2c",
+        "posterChecksum": "eee6f294f2ef27a3cea5c7f2535cd06049cd75b7096541d2e9c6065531f75de7",
+        "assetVersion": "3e21646c5bfe"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2728,7 +2728,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/walking-lunge.blend"
       },
-      "renderedAt": "2026-12-30T19:27:50.273Z"
+      "renderedAt": "2026-12-31T05:32:17.596Z"
     },
     {
       "id": "side-lunge",
@@ -2756,10 +2756,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 207696,
-        "checksum": "f369fb5b20699b5509df8cb605d0ac49f8deccf50a664c04f74a1dee585eefb5",
-        "posterChecksum": "0a533ae0512f37056e6cf328addaf40ece83a419af08c8fc0099b3a30d4be6ae",
-        "assetVersion": "f369fb5b2069"
+        "bytes": 165557,
+        "checksum": "84a72d1e273ee12c050f48abcd0714e5b2af363bed157b751d24af38f494142b",
+        "posterChecksum": "e063afeba8adf8a95c45f5001246921d96d452353ac7a7236364b07316fc344f",
+        "assetVersion": "84a72d1e273e"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2784,7 +2784,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/side-lunge.blend"
       },
-      "renderedAt": "2026-12-30T19:32:48.442Z"
+      "renderedAt": "2026-12-31T05:39:35.182Z"
     },
     {
       "id": "lunge-knee-kick",
@@ -2812,10 +2812,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 187143,
-        "checksum": "33fe271bba062767b040526edb6675dab518c92b3422711f87f9a952f2b91951",
-        "posterChecksum": "caffbb9b408688cb42f58eb8233846e7b15c8a9083bdc217189b81f7273d17e9",
-        "assetVersion": "33fe271bba06"
+        "bytes": 145218,
+        "checksum": "d420e2f19145606dff50d8c7e6e26ebe934088771c465771379656340f4f8f02",
+        "posterChecksum": "2801c29554275be144a496597c75538d0ee69216ec480ded5aeca6b6ff628ce4",
+        "assetVersion": "d420e2f19145"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2840,7 +2840,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lunge-knee-kick.blend"
       },
-      "renderedAt": "2026-12-30T19:37:45.319Z"
+      "renderedAt": "2026-12-31T05:40:19.325Z"
     },
     {
       "id": "jumping-lunge",
@@ -2868,10 +2868,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 245901,
-        "checksum": "e729d75502e7c536185c3dcf706971afb0c119b93cc4ef886fad04dfa0d6a982",
-        "posterChecksum": "f0cb3f9a7a54a336f7e32ad9db3f26ed0bd2f7f07a4397d0d3a937eeaf031dc6",
-        "assetVersion": "e729d75502e7"
+        "bytes": 198822,
+        "checksum": "38791fb17b1ac5801394524d014b790f240a4a3dc4e8a858f3c034c4fb429c47",
+        "posterChecksum": "fbcdaadf4838d829dd8efabc49b5e4b2b9418f968daf2eb90c6ce80b7389864c",
+        "assetVersion": "38791fb17b1a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2896,7 +2896,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/jumping-lunge.blend"
       },
-      "renderedAt": "2026-12-30T19:42:29.281Z"
+      "renderedAt": "2026-12-31T05:47:51.633Z"
     },
     {
       "id": "plank",
@@ -2921,10 +2921,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 184247,
-        "checksum": "99a4adc463e1dfab534fb6e2906f266706a3eb5f86899adeffb4609faa0fbdcd",
-        "posterChecksum": "6e39f0fa1140bf70834bd979406477f3380a6e06e425f920120132ec483b7b41",
-        "assetVersion": "99a4adc463e1"
+        "bytes": 158928,
+        "checksum": "7b17cca77b1c68f900921b12d62113bb77f753b29d72e1fb190713af8bf89064",
+        "posterChecksum": "35003cd024de4810ccb713968fae7c8407fba9afa39b11f189a6a0b463dd546b",
+        "assetVersion": "7b17cca77b1c"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -2949,7 +2949,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/plank.blend"
       },
-      "renderedAt": "2026-12-30T19:47:49.254Z"
+      "renderedAt": "2026-12-31T05:48:46.630Z"
     },
     {
       "id": "high-plank",
@@ -2974,10 +2974,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 181767,
-        "checksum": "02240ab5cf991a1ea56b103ec5bbaeaecc1fd3d61c7a568545df40e8456e2c30",
-        "posterChecksum": "0c136d52e6569613c8e8c947ec392c620c8d736aa98cb53a2c388d2b15b7ff2f",
-        "assetVersion": "02240ab5cf99"
+        "bytes": 153186,
+        "checksum": "8898f3a16cec0cde6036739907ebb031a5c5d13e56f84d3dc83e81292efbb284",
+        "posterChecksum": "c77df62138210704599d67ece98992fc4b0906795d58b06ee6fc9eaec3146142",
+        "assetVersion": "8898f3a16cec"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3002,7 +3002,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/high-plank.blend"
       },
-      "renderedAt": "2026-12-30T19:53:09.037Z"
+      "renderedAt": "2026-12-31T05:56:38.476Z"
     },
     {
       "id": "crunch",
@@ -3027,10 +3027,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 285822,
-        "checksum": "8828be0a7f33efc552180942cb0b29387bf1d842884641f08995c0d087ecaf3d",
-        "posterChecksum": "e7f9cf13ae6683b01e15f3ff0a3224f82498573ba5f429add6d638a0a5c949b2",
-        "assetVersion": "8828be0a7f33"
+        "bytes": 251863,
+        "checksum": "af653eeb532a8ddaf7e907fb4a6ea0b73bd46fac6afbd385b84dbdf41ac3ac08",
+        "posterChecksum": "8a51084a68f1bea36de17a875bdc885be1691cd80d5c0d382a203d7379a971c1",
+        "assetVersion": "af653eeb532a"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3055,7 +3055,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/crunch.blend"
       },
-      "renderedAt": "2026-12-30T19:58:34.112Z"
+      "renderedAt": "2026-12-31T05:57:36.916Z"
     },
     {
       "id": "reverse-crunch",
@@ -3080,10 +3080,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 251822,
-        "checksum": "c441ea1815e2e0c953a6cd78a6ce473f84e87f59935dfd3ed646e02bf96bac5f",
-        "posterChecksum": "5cb90798cb47003c271e600801cb2ca0a8aa330595d869c8c7c46604a861d296",
-        "assetVersion": "c441ea1815e2"
+        "bytes": 203808,
+        "checksum": "d93823668fb030c66e076496f18e432e6fd1c749aec2235d729d7dd00d7180ad",
+        "posterChecksum": "653cd80e3cbe3cde000f0436ab39c4ca135a22f70c41286f9898198d18ae2c79",
+        "assetVersion": "d93823668fb0"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3108,7 +3108,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-crunch.blend"
       },
-      "renderedAt": "2026-12-30T20:03:47.644Z"
+      "renderedAt": "2026-12-31T06:05:07.407Z"
     },
     {
       "id": "leg-raise",
@@ -3133,10 +3133,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 260543,
-        "checksum": "194d2db34f620e3ef26badbaa00b9ac0ddb0eaa9d79401700a2130a0be3f9c5b",
-        "posterChecksum": "379f4fd1c9e0ce6940f373d9626f20ce870cc84acbd0d2ee65134b4e02b19842",
-        "assetVersion": "194d2db34f62"
+        "bytes": 213984,
+        "checksum": "1e769fcbc4785810e2291d3565908383ccec2e64fd4489cfc370d8c308422e6d",
+        "posterChecksum": "ecb641bd7358823020674344161abc9faced8d6debbe8c3670de44dacc21a7ea",
+        "assetVersion": "1e769fcbc478"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3161,7 +3161,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-raise.blend"
       },
-      "renderedAt": "2026-12-30T20:08:47.292Z"
+      "renderedAt": "2026-12-31T06:05:57.041Z"
     },
     {
       "id": "hanging-leg-raise",
@@ -3186,10 +3186,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 154756,
-        "checksum": "fc712f59210266c9749320745054f92a59fba3141fe1e7a9726b96d095cab07d",
-        "posterChecksum": "302b83c71858a076198d149644a5bf1b0d4d64d0ee8c129803b50636857bd56f",
-        "assetVersion": "fc712f592102"
+        "bytes": 116204,
+        "checksum": "f28334e36a596e0dd6965af092d3785258296db8f890badd531988c22ac9495c",
+        "posterChecksum": "9e3614644779315ab0f06ad449efac9b5f753329f85d033863412bca3b976ddd",
+        "assetVersion": "f28334e36a59"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3214,7 +3214,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hanging-leg-raise.blend"
       },
-      "renderedAt": "2026-12-30T20:13:52.101Z"
+      "renderedAt": "2026-12-31T06:13:43.262Z"
     },
     {
       "id": "russian-twist",
@@ -3239,10 +3239,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 339558,
-        "checksum": "d754845979020cda930f2166acd5e7999ad8ddce8d53899a13c844762c37b5ee",
-        "posterChecksum": "e27d8db11049bd15fb30c76727ecc5f5373bfc8a9b697054cdd385bf2c899fe5",
-        "assetVersion": "d75484597902"
+        "bytes": 286580,
+        "checksum": "bc8d03772676a58befe7e97ddaea61ad4625eeafcdc4615d36a69eead4c4df9b",
+        "posterChecksum": "09bae11071cbfaea2bbabb8fa8b61ceecbf0f0355d1769ad866d0ed13c66937e",
+        "assetVersion": "bc8d03772676"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3267,7 +3267,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/russian-twist.blend"
       },
-      "renderedAt": "2026-12-30T20:18:51.223Z"
+      "renderedAt": "2026-12-31T06:13:55.323Z"
     },
     {
       "id": "cat-cow",
@@ -3292,10 +3292,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 314799,
-        "checksum": "8f7e72d792c7b67ff931892527cf150aa9bdc5e6659bc999331507438f55e11a",
-        "posterChecksum": "785afc6e7076cd230ba954f8115f10bc639aa9159e5b91b0339449938b4556e1",
-        "assetVersion": "8f7e72d792c7"
+        "bytes": 268345,
+        "checksum": "7245294d37b60c5fbf7e3f26b532725e76da293f0bc138a37d6c5c88a34bfc30",
+        "posterChecksum": "58964f9b6a786effef74284a497b1066f7782821425e1c5643579f6765b60f8a",
+        "assetVersion": "7245294d37b6"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3320,7 +3320,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cat-cow.blend"
       },
-      "renderedAt": "2026-12-30T20:24:03.539Z"
+      "renderedAt": "2026-12-31T06:22:03.185Z"
     },
     {
       "id": "world-greatest-stretch",
@@ -3346,10 +3346,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 171678,
-        "checksum": "c181ba0849213ee0f7f7726c2c1fdae19994947e1911a9ce036d4b240db5b959",
-        "posterChecksum": "e486797b2bfed7fc680543f2eb13d968670f8393b4b3c2610834589cfb7084c3",
-        "assetVersion": "c181ba084921"
+        "bytes": 134221,
+        "checksum": "ba184a8e1ef8df103f302670856f50d4b5fd35288982d5ed353b9288f30d4928",
+        "posterChecksum": "b6f93d66e3c7dfebd5bb767b01116cd43434fae5e4a7b35d738b5e6ab3256edf",
+        "assetVersion": "ba184a8e1ef8"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3374,7 +3374,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/world-greatest-stretch.blend"
       },
-      "renderedAt": "2026-12-30T20:29:23.203Z"
+      "renderedAt": "2026-12-31T06:23:18.956Z"
     },
     {
       "id": "bicycle-crunch",
@@ -3399,10 +3399,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 635351,
-        "checksum": "5c81ac5a46b901dee6f107dd9e4a866ff4a21d98718def498c7edc800dc0eb7e",
-        "posterChecksum": "862ee4b5446288007bb0bb45e8319a9d517e23cbe6dcae2f48a9fd325470880b",
-        "assetVersion": "5c81ac5a46b9"
+        "bytes": 568995,
+        "checksum": "5dd7774913e86434172cf3a964132aabe0415600320ea781554a102f8ed7d3c6",
+        "posterChecksum": "ddf48030781ddbac5846c4d76efd5cc94a6b88c965d4fad9cf3a2121bd53685b",
+        "assetVersion": "5dd7774913e8"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3427,7 +3427,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/bicycle-crunch.blend"
       },
-      "renderedAt": "2026-12-30T20:34:47.504Z"
+      "renderedAt": "2026-12-31T06:31:01.200Z"
     },
     {
       "id": "air-bike",
@@ -3452,10 +3452,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 418503,
-        "checksum": "919861ffc0630f53be3a656f55a17a8b1f3053a6e13b33c30b8e586f39d19973",
-        "posterChecksum": "50d89de676e0cb5824f9c6943bd70b562b7ddead26a51d77a4d7cbd7e99f178e",
-        "assetVersion": "919861ffc063"
+        "bytes": 355545,
+        "checksum": "7648f5a7a6439414a4772826e09f5ea26d9293c672c48ac6fe4d404a7602b6b1",
+        "posterChecksum": "d88372a0238939d191468f33bebe778aff87790eef1b1a4349c0d513a45d1652",
+        "assetVersion": "7648f5a7a643"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3480,7 +3480,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/air-bike.blend"
       },
-      "renderedAt": "2026-12-30T20:39:50.885Z"
+      "renderedAt": "2026-12-31T06:32:08.919Z"
     },
     {
       "id": "reverse-crunch-cycling",
@@ -3505,10 +3505,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 418136,
-        "checksum": "a29bde2d5c9cd1afba6ad7c2efb04063e947cc34b9d832c295e2fdb0446d5e39",
-        "posterChecksum": "c449337578aa1900807b1eb20d1bef997720746ee5c06e500b339b9c55580466",
-        "assetVersion": "a29bde2d5c9c"
+        "bytes": 350932,
+        "checksum": "577a92e2146ebff88be88c3f1f22f6c27b53259a19b0fab22516fac368c732be",
+        "posterChecksum": "e6663897a25d4c05e5139867a27e456175e2de04925e87f543ed20e9d81974b5",
+        "assetVersion": "577a92e2146e"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3533,7 +3533,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-crunch-cycling.blend"
       },
-      "renderedAt": "2026-12-30T20:44:52.370Z"
+      "renderedAt": "2026-12-31T06:38:57.979Z"
     },
     {
       "id": "spin-bike",
@@ -3562,10 +3562,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 317120,
-        "checksum": "ded68668888778e1d66b3b5e61cdfe17b0aee348cd78aa06b5d80a4dd4f38f33",
-        "posterChecksum": "68c28fb10cf077278d0209cb8a1c7ac93b3ef4ba8e8347c70a9859c54791572e",
-        "assetVersion": "ded686688887"
+        "bytes": 282283,
+        "checksum": "a29721a14aca8a7f26784a87b54cde98dfbf12e0b0fada8fd012c2fff8df3c63",
+        "posterChecksum": "f91038913b819b096f940d29202342c4fb36310235f4dcc49b600cb4fa99e95d",
+        "assetVersion": "a29721a14aca"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3590,7 +3590,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/spin-bike.blend"
       },
-      "renderedAt": "2026-12-30T20:50:07.024Z"
+      "renderedAt": "2026-12-31T06:41:06.036Z"
     },
     {
       "id": "upright-bike",
@@ -3619,10 +3619,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 253832,
-        "checksum": "97da91d934a5cdb6ebfdccb8f3d1418ad848b25a04b547aebd85b536b03a3064",
-        "posterChecksum": "2dcd1674a6849b6617d0e614e81d96ae8272bd9dce4eb828112cc0cc8d33e49f",
-        "assetVersion": "97da91d934a5"
+        "bytes": 217379,
+        "checksum": "830f17ebc7bce3e9b8aea31a08e2236ae16f2f2f86465b4af1e86cc80c657b9a",
+        "posterChecksum": "91af52ac95ca7c3e5863f6dc325138d53b191e9c0e379cf40b80d82ad27e8b1b",
+        "assetVersion": "830f17ebc7bc"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3647,7 +3647,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/upright-bike.blend"
       },
-      "renderedAt": "2026-12-30T20:54:55.590Z"
+      "renderedAt": "2026-12-31T06:46:44.705Z"
     },
     {
       "id": "recumbent-bike",
@@ -3676,10 +3676,10 @@
         "height": 720,
         "codec": "h264",
         "pixelFormat": "yuv420p",
-        "bytes": 323861,
-        "checksum": "9b243ec51a2f228d3315b0aff0d843e74552f2ad7ba010d761a30471f31441cd",
-        "posterChecksum": "28232c77c76370e17897be18971efcc31cf9eec02584c63c53b46a8b8a4fc97e",
-        "assetVersion": "9b243ec51a2f"
+        "bytes": 294040,
+        "checksum": "44e0e30df17387cdedeb5117bac341c675521afd7f56b6c3d54220c7fc5e5686",
+        "posterChecksum": "00d27c720c3f545a11f51a08a98606f69c94e60885345fadf9549a37441f1208",
+        "assetVersion": "44e0e30df173"
       },
       "animation": {
         "loopDurationSec": 4,
@@ -3704,7 +3704,7 @@
         "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
         "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/recumbent-bike.blend"
       },
-      "renderedAt": "2026-12-30T21:00:23.861Z"
+      "renderedAt": "2026-12-31T06:48:46.664Z"
     }
   ]
 }

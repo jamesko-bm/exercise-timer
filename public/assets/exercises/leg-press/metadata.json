@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 270861,
-    "checksum": "53c33bb5734b05b43b406c058807dd9596246636acc1859d421cc092279efe7b",
-    "posterChecksum": "513efb285156c3917a3c829e28889baa32b30ef4f4dee07c8109886c11b1c80b",
-    "assetVersion": "53c33bb5734b"
+    "bytes": 236314,
+    "checksum": "8c772330804b2152a89fe5ea3dcc6b87a3a19720f49214518b3df5483d415d7e",
+    "posterChecksum": "9f3cc21b5b4f83c060fd677c379f7f444b2970736476490d92d5214d4829e864",
+    "assetVersion": "8c772330804b"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-press.blend"
   },
-  "renderedAt": "2026-12-30T18:51:12.725Z"
+  "renderedAt": "2026-12-31T05:05:51.770Z"
 }

@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 168153,
-    "checksum": "b5a3b8995e7811ebb2a48171bdd88fc37e412c180d631c82b4ce44aa09acc987",
-    "posterChecksum": "75f6392390bdfc4f66825b2dbe9151f74e0c7fac40393d6f161db65601c306bc",
-    "assetVersion": "b5a3b8995e78"
+    "bytes": 135830,
+    "checksum": "6afb8d0a8d29e2d6357aa7c4d401f198cc4f8f8cd76f225e0c2b0d9e1f04ffee",
+    "posterChecksum": "4a6722b770a831bdf023659bec0ab168a24c3197e9c7be6ad8e96bca84bb7bd4",
+    "assetVersion": "6afb8d0a8d29"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-kickback.blend"
   },
-  "renderedAt": "2026-12-30T17:08:20.777Z"
+  "renderedAt": "2026-12-31T03:42:59.468Z"
 }

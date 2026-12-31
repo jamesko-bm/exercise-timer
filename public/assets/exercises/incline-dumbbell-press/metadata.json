@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 152063,
-    "checksum": "c2fc6bae9a237d73d6225be0e0b668b16845ba4b424de24a211e9b69f69e3e85",
-    "posterChecksum": "cada5caa4e10e0449c62218b89888c787669d56e29bd89bf5bce00a84f4f1dfd",
-    "assetVersion": "c2fc6bae9a23"
+    "bytes": 116328,
+    "checksum": "4a3e5611cc245e41a552d1ecadfe26bc9c3f2d040a6688a062a5804875f4eb7e",
+    "posterChecksum": "2c3bbc6d3f7bb920a95761241e775a8d0bddda00651f179e96279efe50d26064",
+    "assetVersion": "4a3e5611cc24"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-dumbbell-press.blend"
   },
-  "renderedAt": "2026-12-30T18:20:07.364Z"
+  "renderedAt": "2026-12-31T04:40:51.654Z"
 }

@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 151614,
-    "checksum": "e68052a48cf1c4b65179c4b11401fe0a9c2361bcfcbc4c7793fda28d4a986edb",
-    "posterChecksum": "697a1a4f4a1038b40b1b2aa9a8202f4dbc41b0088a42f64cbc124fc7f87a6f7f",
-    "assetVersion": "e68052a48cf1"
+    "bytes": 114327,
+    "checksum": "c4619773337a99212649b28af14954507fc5114fc4e1a11925ced24b79e88210",
+    "posterChecksum": "36c80a9f11e0b7258252ae79f8effc56a2c4066f8b633ef4ff1c76f3f556693d",
+    "assetVersion": "c4619773337a"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-curl.blend"
   },
-  "renderedAt": "2026-12-30T16:23:32.213Z"
+  "renderedAt": "2026-12-31T03:00:50.043Z"
 }

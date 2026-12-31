@@ -25,10 +25,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 323861,
-    "checksum": "9b243ec51a2f228d3315b0aff0d843e74552f2ad7ba010d761a30471f31441cd",
-    "posterChecksum": "28232c77c76370e17897be18971efcc31cf9eec02584c63c53b46a8b8a4fc97e",
-    "assetVersion": "9b243ec51a2f"
+    "bytes": 294040,
+    "checksum": "44e0e30df17387cdedeb5117bac341c675521afd7f56b6c3d54220c7fc5e5686",
+    "posterChecksum": "00d27c720c3f545a11f51a08a98606f69c94e60885345fadf9549a37441f1208",
+    "assetVersion": "44e0e30df173"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -53,5 +53,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/recumbent-bike.blend"
   },
-  "renderedAt": "2026-12-30T21:00:23.861Z"
+  "renderedAt": "2026-12-31T06:48:46.664Z"
 }

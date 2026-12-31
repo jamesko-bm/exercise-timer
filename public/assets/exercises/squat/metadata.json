@@ -24,10 +24,10 @@
     "height": 1080,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 554382,
-    "checksum": "86afbd5a3c7bce1abc80cbb282bbdcc38ca9488a3198c950af094f6e2884daab",
-    "posterChecksum": "8c0d8eae825ef05348743e4fd9aeb21f7c07e3e6559ab1f2a6e8ad4cbc412229",
-    "assetVersion": "86afbd5a3c7b"
+    "bytes": 442015,
+    "checksum": "9dc92db948361452b774b1b275445b95b80c18e5b04be0b77561dc7196d3480d",
+    "posterChecksum": "8ba54cc02558d058477d28fae1e86f18430ebfe6a379c4656790e53b651187fd",
+    "assetVersion": "9dc92db94836"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/squat.blend"
   },
-  "renderedAt": "2026-12-30T21:33:21.881Z"
+  "renderedAt": "2026-12-31T02:18:38.467Z"
 }

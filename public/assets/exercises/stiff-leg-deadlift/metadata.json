@@ -22,10 +22,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 222726,
-    "checksum": "5e3f5dfcdac2411fa6215f659fdd823bc5c70bde41cd95c8207f9fb4ed847c99",
-    "posterChecksum": "342c650b1ddb31bb5c40dc8eef1606d5f0c33d80fe900f740b77ae29370268da",
-    "assetVersion": "5e3f5dfcdac2"
+    "bytes": 179566,
+    "checksum": "b331525cbda31b09d1112dfc32e7efb5ca751204a2c49981c16d1d0bd62ba778",
+    "posterChecksum": "053265909c9e758c35a8fe1eb1bb8ff3b41e19365f978251e1fa47e96ffcb040",
+    "assetVersion": "b331525cbda3"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -50,5 +50,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/stiff-leg-deadlift.blend"
   },
-  "renderedAt": "2026-12-30T19:01:34.104Z"
+  "renderedAt": "2026-12-31T05:14:31.829Z"
 }

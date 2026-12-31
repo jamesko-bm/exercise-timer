@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 154756,
-    "checksum": "fc712f59210266c9749320745054f92a59fba3141fe1e7a9726b96d095cab07d",
-    "posterChecksum": "302b83c71858a076198d149644a5bf1b0d4d64d0ee8c129803b50636857bd56f",
-    "assetVersion": "fc712f592102"
+    "bytes": 116204,
+    "checksum": "f28334e36a596e0dd6965af092d3785258296db8f890badd531988c22ac9495c",
+    "posterChecksum": "9e3614644779315ab0f06ad449efac9b5f753329f85d033863412bca3b976ddd",
+    "assetVersion": "f28334e36a59"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hanging-leg-raise.blend"
   },
-  "renderedAt": "2026-12-30T20:13:52.101Z"
+  "renderedAt": "2026-12-31T06:13:43.262Z"
 }

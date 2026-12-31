@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 279291,
-    "checksum": "2bc54cdb80903f001f97d5f493e1ab0abcd4c1826ba613b40bd86aed692b77ee",
-    "posterChecksum": "78f9585aebbf3926601e5625fcd395858e61ae2c353276d7ce8c2c2d3366714a",
-    "assetVersion": "2bc54cdb8090"
+    "bytes": 231971,
+    "checksum": "bfb1858fbc4a6d7d5dbabe3bc2344b560df55a3d1ea290e862bf26aaf3bb7b91",
+    "posterChecksum": "030852285045dccda3dfde7efce1a429ebf7e7af4b240441ae5493f977a810f0",
+    "assetVersion": "bfb1858fbc4a"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-push-up.blend"
   },
-  "renderedAt": "2026-12-30T17:44:34.893Z"
+  "renderedAt": "2026-12-31T04:08:21.096Z"
 }

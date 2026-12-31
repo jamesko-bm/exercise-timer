@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 255137,
-    "checksum": "b42a22ffa725de1e8cd2821eeeadf277542eb434a648fd92165bde9bccc2b9d9",
-    "posterChecksum": "7148b241b96bf5598ca1309e1e210f2322737549b107b33c62025ea99b763988",
-    "assetVersion": "b42a22ffa725"
+    "bytes": 204091,
+    "checksum": "3e21646c5bfe8e2d307daf098a5690ef6b7e96016d8df0a4364e25e7d0158e2c",
+    "posterChecksum": "eee6f294f2ef27a3cea5c7f2535cd06049cd75b7096541d2e9c6065531f75de7",
+    "assetVersion": "3e21646c5bfe"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/walking-lunge.blend"
   },
-  "renderedAt": "2026-12-30T19:27:50.273Z"
+  "renderedAt": "2026-12-31T05:32:17.596Z"
 }

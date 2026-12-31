@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 224218,
-    "checksum": "df7b906e40a2dfaea44a7c1f7a00096bf3da56caf069334024ee13a009e75ae8",
-    "posterChecksum": "04137cbedb817b25df81b9a1fd515f976dc057332140dfa1d6984e465c4f4f70",
-    "assetVersion": "df7b906e40a2"
+    "bytes": 183512,
+    "checksum": "18b4e2736f267298e685aee8909e8d685da0e18e888d32a12877ae794338b8b6",
+    "posterChecksum": "d215a91f086893ea0d31d341e5c094ae400e9500c917e34a7d06f09cba4e7267",
+    "assetVersion": "18b4e2736f26"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/deadlift.blend"
   },
-  "renderedAt": "2026-12-30T16:13:37.354Z"
+  "renderedAt": "2026-12-31T02:53:01.278Z"
 }

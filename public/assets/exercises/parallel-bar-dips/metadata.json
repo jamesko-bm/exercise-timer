@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 160568,
-    "checksum": "b6132b57960a9b45f34cf3ffc703165a7bbf4e969eaf9f7c16c23b6485b28cf9",
-    "posterChecksum": "38ba9359163209ab7b325145cbc60f887833940e8d28cf9e904c188833e6fdbe",
-    "assetVersion": "b6132b57960a"
+    "bytes": 117549,
+    "checksum": "d2e8ed35b76f2f4e85aab6de55b522c3e761106ee6a0f9b3065bbd8337fb3684",
+    "posterChecksum": "8a5494c12bc458a6066561eafe9253789d9e922c374a547d0e064747398c24ee",
+    "assetVersion": "d2e8ed35b76f"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/parallel-bar-dips.blend"
   },
-  "renderedAt": "2026-12-30T17:18:39.976Z"
+  "renderedAt": "2026-12-31T03:51:09.277Z"
 }

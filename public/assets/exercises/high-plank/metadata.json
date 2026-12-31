@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 181767,
-    "checksum": "02240ab5cf991a1ea56b103ec5bbaeaecc1fd3d61c7a568545df40e8456e2c30",
-    "posterChecksum": "0c136d52e6569613c8e8c947ec392c620c8d736aa98cb53a2c388d2b15b7ff2f",
-    "assetVersion": "02240ab5cf99"
+    "bytes": 153186,
+    "checksum": "8898f3a16cec0cde6036739907ebb031a5c5d13e56f84d3dc83e81292efbb284",
+    "posterChecksum": "c77df62138210704599d67ece98992fc4b0906795d58b06ee6fc9eaec3146142",
+    "assetVersion": "8898f3a16cec"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/high-plank.blend"
   },
-  "renderedAt": "2026-12-30T19:53:09.037Z"
+  "renderedAt": "2026-12-31T05:56:38.476Z"
 }

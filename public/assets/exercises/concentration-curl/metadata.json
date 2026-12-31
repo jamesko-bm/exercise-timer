@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 138653,
-    "checksum": "6dcf8ad3520aabbc7a993e4c58aa14c4af0a0ce717162c4e7ea73d100afdb1c0",
-    "posterChecksum": "940d2d649e2846439f93b3bb3a7acd49071dc677c022245d6c3662a18879709f",
-    "assetVersion": "6dcf8ad3520a"
+    "bytes": 106639,
+    "checksum": "79c121408f99207755a4cd44e45e1c02fdec5639790a0586815528a1e27a0366",
+    "posterChecksum": "65680a96186eadf3a1176e0f722b077a609291c8715b569c8b332ac703ade53a",
+    "assetVersion": "79c121408f99"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/concentration-curl.blend"
   },
-  "renderedAt": "2026-12-30T16:44:16.568Z"
+  "renderedAt": "2026-12-31T03:18:07.535Z"
 }

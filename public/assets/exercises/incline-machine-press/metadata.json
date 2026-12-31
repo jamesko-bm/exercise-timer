@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 179667,
-    "checksum": "3f1c94be4538a763daa74da4097f448c909df91b4588e0ce99bd74b488534010",
-    "posterChecksum": "4230aad6c4eec8937b087f772ea59765524864e516e764a0820ed2f77189e398",
-    "assetVersion": "3f1c94be4538"
+    "bytes": 146967,
+    "checksum": "2d19e24192ac0ee40e7b739773ef24c679af60c6af6cbef76f64bda6d0c2782b",
+    "posterChecksum": "32089710ddb9364f070e7a8b420a366ad139353da0b81968de829d5d62e8f8e7",
+    "assetVersion": "2d19e24192ac"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/incline-machine-press.blend"
   },
-  "renderedAt": "2026-12-30T18:25:15.814Z"
+  "renderedAt": "2026-12-31T04:41:32.890Z"
 }

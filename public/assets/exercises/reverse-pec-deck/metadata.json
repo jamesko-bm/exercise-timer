@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 228003,
-    "checksum": "1da3b1c8ab5ff4c26fbf2a74434a1ff01facad173ca7103721ebaa43482e7ec7",
-    "posterChecksum": "bc22201849ea1cd30529ff9f44428b15317ab700019011f2edef7412b8dd062a",
-    "assetVersion": "1da3b1c8ab5f"
+    "bytes": 187186,
+    "checksum": "03d1409910a850d2f06246370d237d7b392f8c6436d85fa794183fb59424ea85",
+    "posterChecksum": "d1e8cb11a0fbaa97bd59e139fc466c35c9c93d7cf40632605090ccb7dee3494d",
+    "assetVersion": "03d1409910a8"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-pec-deck.blend"
   },
-  "renderedAt": "2026-12-30T18:30:45.428Z"
+  "renderedAt": "2026-12-31T04:49:12.067Z"
 }

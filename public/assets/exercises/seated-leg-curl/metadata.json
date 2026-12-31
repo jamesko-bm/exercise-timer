@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 180129,
-    "checksum": "8f101b63b31b9f5c0ef744afa27e5c8f29883fc2d7bcae629d0984961ed14a11",
-    "posterChecksum": "17e53c81e5dad86bda43b4c8413b800f9e254bcbd17a1aa348f369428a3ba050",
-    "assetVersion": "8f101b63b31b"
+    "bytes": 144115,
+    "checksum": "5859e043f99b31d8ff2453a55290dddec23af9b1e5fd58598390b728f90c0b47",
+    "posterChecksum": "ae2a71a179b222ea61afd93647e8d736e6bcde56f6aa529cc884a1198937aaa1",
+    "assetVersion": "5859e043f99b"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/seated-leg-curl.blend"
   },
-  "renderedAt": "2026-12-30T18:45:58.468Z"
+  "renderedAt": "2026-12-31T04:57:35.793Z"
 }

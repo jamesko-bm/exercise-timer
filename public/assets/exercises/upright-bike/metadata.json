@@ -25,10 +25,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 253832,
-    "checksum": "97da91d934a5cdb6ebfdccb8f3d1418ad848b25a04b547aebd85b536b03a3064",
-    "posterChecksum": "2dcd1674a6849b6617d0e614e81d96ae8272bd9dce4eb828112cc0cc8d33e49f",
-    "assetVersion": "97da91d934a5"
+    "bytes": 217379,
+    "checksum": "830f17ebc7bce3e9b8aea31a08e2236ae16f2f2f86465b4af1e86cc80c657b9a",
+    "posterChecksum": "91af52ac95ca7c3e5863f6dc325138d53b191e9c0e379cf40b80d82ad27e8b1b",
+    "assetVersion": "830f17ebc7bc"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -53,5 +53,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/upright-bike.blend"
   },
-  "renderedAt": "2026-12-30T20:54:55.590Z"
+  "renderedAt": "2026-12-31T06:46:44.705Z"
 }

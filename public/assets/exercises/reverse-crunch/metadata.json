@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 251822,
-    "checksum": "c441ea1815e2e0c953a6cd78a6ce473f84e87f59935dfd3ed646e02bf96bac5f",
-    "posterChecksum": "5cb90798cb47003c271e600801cb2ca0a8aa330595d869c8c7c46604a861d296",
-    "assetVersion": "c441ea1815e2"
+    "bytes": 203808,
+    "checksum": "d93823668fb030c66e076496f18e432e6fd1c749aec2235d729d7dd00d7180ad",
+    "posterChecksum": "653cd80e3cbe3cde000f0436ab39c4ca135a22f70c41286f9898198d18ae2c79",
+    "assetVersion": "d93823668fb0"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/reverse-crunch.blend"
   },
-  "renderedAt": "2026-12-30T20:03:47.644Z"
+  "renderedAt": "2026-12-31T06:05:07.407Z"
 }

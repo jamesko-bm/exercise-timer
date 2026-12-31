@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 187143,
-    "checksum": "33fe271bba062767b040526edb6675dab518c92b3422711f87f9a952f2b91951",
-    "posterChecksum": "caffbb9b408688cb42f58eb8233846e7b15c8a9083bdc217189b81f7273d17e9",
-    "assetVersion": "33fe271bba06"
+    "bytes": 145218,
+    "checksum": "d420e2f19145606dff50d8c7e6e26ebe934088771c465771379656340f4f8f02",
+    "posterChecksum": "2801c29554275be144a496597c75538d0ee69216ec480ded5aeca6b6ff628ce4",
+    "assetVersion": "d420e2f19145"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/lunge-knee-kick.blend"
   },
-  "renderedAt": "2026-12-30T19:37:45.319Z"
+  "renderedAt": "2026-12-31T05:40:19.325Z"
 }

@@ -22,10 +22,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 146090,
-    "checksum": "22c8b9f09bd35a6890d8fba0f692f0c1ee46cb1ca8db25e04ca94d3be4e19575",
-    "posterChecksum": "3c4579f66abae9e3d2717d959fdebd309dc741ff1af0b9390b6d3185263724bd",
-    "assetVersion": "22c8b9f09bd3"
+    "bytes": 106327,
+    "checksum": "62350a470bc4e62c163eae5fa3f098f0f481e69e4a9e22b3c73007e45ece7c57",
+    "posterChecksum": "c069cc0f4cb0cb50d124246d5e190a4e4f3e2b55e8262a7ade672038d1ea0ad6",
+    "assetVersion": "62350a470bc4"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -50,5 +50,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/chin-up.blend"
   },
-  "renderedAt": "2026-12-30T15:53:52.746Z"
+  "renderedAt": "2026-12-31T02:36:53.533Z"
 }

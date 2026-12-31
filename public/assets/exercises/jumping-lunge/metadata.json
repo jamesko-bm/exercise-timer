@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 245901,
-    "checksum": "e729d75502e7c536185c3dcf706971afb0c119b93cc4ef886fad04dfa0d6a982",
-    "posterChecksum": "f0cb3f9a7a54a336f7e32ad9db3f26ed0bd2f7f07a4397d0d3a937eeaf031dc6",
-    "assetVersion": "e729d75502e7"
+    "bytes": 198822,
+    "checksum": "38791fb17b1ac5801394524d014b790f240a4a3dc4e8a858f3c034c4fb429c47",
+    "posterChecksum": "fbcdaadf4838d829dd8efabc49b5e4b2b9418f968daf2eb90c6ce80b7389864c",
+    "assetVersion": "38791fb17b1a"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/jumping-lunge.blend"
   },
-  "renderedAt": "2026-12-30T19:42:29.281Z"
+  "renderedAt": "2026-12-31T05:47:51.633Z"
 }

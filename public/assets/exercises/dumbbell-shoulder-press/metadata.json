@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 143144,
-    "checksum": "811fb08efe6729ae35583436ebda8c4f59f4fff5e0a28ff72c2a27d0c1d93b39",
-    "posterChecksum": "a9957992814fbe937b17203cfcd1679d3b36873934bff45362d0e533224b5154",
-    "assetVersion": "811fb08efe67"
+    "bytes": 105301,
+    "checksum": "962879c872f32bd5f14991582b7f3c7b3781df5cc0d28c0c17195ebca6ab9648",
+    "posterChecksum": "5a875be048854bd3b7a92b7fd5f21a1e5eacc39ea669519af7fd36478869b8e3",
+    "assetVersion": "962879c872f3"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/dumbbell-shoulder-press.blend"
   },
-  "renderedAt": "2026-12-30T18:05:02.784Z"
+  "renderedAt": "2026-12-31T04:24:53.748Z"
 }

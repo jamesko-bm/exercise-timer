@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 400235,
-    "checksum": "22d6174ec17ccba222990df60f38e16d546cc6cd5f99fdd52368a99e5911db70",
-    "posterChecksum": "1e55d754a8ef072af7022651ae7751656899f18b5f753f62909e3b5fb6ed5370",
-    "assetVersion": "22d6174ec17c"
+    "bytes": 367487,
+    "checksum": "8d11d24347f964f03f2a20424ef21416da512de3ff0c5f2d45270ec8b5b4c864",
+    "posterChecksum": "cb609cc58d2f8e12219f306d668e76f49074d02ed7aca1560d45a0c2e0566919",
+    "assetVersion": "8d11d24347f9"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/hip-thrust.blend"
   },
-  "renderedAt": "2026-12-30T19:06:51.157Z"
+  "renderedAt": "2026-12-31T05:14:33.922Z"
 }

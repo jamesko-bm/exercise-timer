@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 170406,
-    "checksum": "72632135d08d823a6f18dc504e05288fbb806f95500a05e67ff9b4e0db41f4d8",
-    "posterChecksum": "f7271a6a3eb769664279980cf8fc82d486079c9458a67d19654b3268b5de0474",
-    "assetVersion": "72632135d08d"
+    "bytes": 139087,
+    "checksum": "0bc0d5380c756e9aff7d1eaec3a1ab1f9eb7f46b45a6666337ad0c711b7b1f74",
+    "posterChecksum": "1265f5d873bcb57e8465dc9b04ef61fdeae00f37d223b19a02b7e845d5d8e21f",
+    "assetVersion": "0bc0d5380c75"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-fly.blend"
   },
-  "renderedAt": "2026-12-30T17:34:06.366Z"
+  "renderedAt": "2026-12-31T03:59:17.179Z"
 }

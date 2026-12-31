@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 162928,
-    "checksum": "20cd50a891735817b95de2f134e6e475e802c325e6389f5c9aa85433b587bc23",
-    "posterChecksum": "06d4d7bd7f598da4030457b9cce9c6457c6f178123fa5881deb6cedc8cffe070",
-    "assetVersion": "20cd50a89173"
+    "bytes": 123851,
+    "checksum": "0be3ea6ef41acd7b42166c4d73508b601f2bd941735c4fc62621294ef80e1128",
+    "posterChecksum": "845a7f4a0589c3da9f6c1a25d60a71b1720fa1a0e5201e7a526bcb238ff4994f",
+    "assetVersion": "0be3ea6ef41a"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/cable-curl.blend"
   },
-  "renderedAt": "2026-12-30T16:49:12.964Z"
+  "renderedAt": "2026-12-31T03:26:08.670Z"
 }

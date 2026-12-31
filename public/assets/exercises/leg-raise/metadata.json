@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 260543,
-    "checksum": "194d2db34f620e3ef26badbaa00b9ac0ddb0eaa9d79401700a2130a0be3f9c5b",
-    "posterChecksum": "379f4fd1c9e0ce6940f373d9626f20ce870cc84acbd0d2ee65134b4e02b19842",
-    "assetVersion": "194d2db34f62"
+    "bytes": 213984,
+    "checksum": "1e769fcbc4785810e2291d3565908383ccec2e64fd4489cfc370d8c308422e6d",
+    "posterChecksum": "ecb641bd7358823020674344161abc9faced8d6debbe8c3670de44dacc21a7ea",
+    "assetVersion": "1e769fcbc478"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/leg-raise.blend"
   },
-  "renderedAt": "2026-12-30T20:08:47.292Z"
+  "renderedAt": "2026-12-31T06:05:57.041Z"
 }

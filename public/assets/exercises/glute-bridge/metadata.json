@@ -23,10 +23,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 521877,
-    "checksum": "5bfd7101080a654171da081b1e7cc5dd9e43f9d2b7f9466c4ec5cab88226321a",
-    "posterChecksum": "3555f7aace43a9c54aaa572cec105afa7fd3deee26b6f7095085fc8c800a321f",
-    "assetVersion": "5bfd7101080a"
+    "bytes": 479619,
+    "checksum": "aeb96d2efcc71b4e68d1cb3e0ee7242430ad5edef8e4232fbf511174d27c2e3e",
+    "posterChecksum": "fd5a35ea0316895e8e92ac9a10e42408b4242a9818876439a8b7b7de80411326",
+    "assetVersion": "aeb96d2efcc7"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -51,5 +51,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/glute-bridge.blend"
   },
-  "renderedAt": "2026-12-30T19:12:20.744Z"
+  "renderedAt": "2026-12-31T05:23:04.079Z"
 }

@@ -21,10 +21,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 146306,
-    "checksum": "c3fc84fbb9bb77065933871716f33b3e04b7684bc889b2375015f3a9bc39788c",
-    "posterChecksum": "44dd89fd5ac4733e50f5d76d678b58a904d063b1a67c57bdc8544b4ae922043b",
-    "assetVersion": "c3fc84fbb9bb"
+    "bytes": 103224,
+    "checksum": "4cd47a1602bcde884933c1845105cd443aac299bf752303d73355aaeafa45788",
+    "posterChecksum": "bcc8855ea2f4531ff78a583fc506a8d122c6ab21c49163eb1d356121e7ae3447",
+    "assetVersion": "4cd47a1602bc"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -49,5 +49,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/overhead-triceps-extension.blend"
   },
-  "renderedAt": "2026-12-30T17:03:11.272Z"
+  "renderedAt": "2026-12-31T03:33:08.864Z"
 }

@@ -24,10 +24,10 @@
     "height": 720,
     "codec": "h264",
     "pixelFormat": "yuv420p",
-    "bytes": 207077,
-    "checksum": "1dd16ead88cbfc875ec1580cac6a1a76b073a77f20e13d2dbb9794d7fb32803a",
-    "posterChecksum": "6868458302faf1ce77e01f6a9fac857a1c97668e9bfe0a7dc9d5f6b60ef725a7",
-    "assetVersion": "1dd16ead88cb"
+    "bytes": 163280,
+    "checksum": "4efc792ea8709d07a36acda5a5ec871bd7d6e17025ee720513c92019366632e1",
+    "posterChecksum": "1397b440e4a9070d7f88ad787ff77abc25e591abb30a71f0a3482306c039cee4",
+    "assetVersion": "4efc792ea870"
   },
   "animation": {
     "loopDurationSec": 4,
@@ -52,5 +52,5 @@
     "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "notes": "인체 메시를 리깅·변형하고 광배근·복직근 근사 형상, 피부 재질, 기구, 애니메이션을 project 가 추가. Blender 5.3.1. 원본 blender/scenes/front-lunge.blend"
   },
-  "renderedAt": "2026-12-30T16:03:44.531Z"
+  "renderedAt": "2026-12-31T02:44:33.791Z"
 }
